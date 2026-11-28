@@ -30,6 +30,7 @@
       "reload": 2,
       "symbol": "Hpt_MineLauncher_Fixed_Small",
       "thermload": 5,
+      "ukDiscript": null,
       "ukName": "Mine Launcher"
     },
     {
@@ -62,6 +63,7 @@
       "reload": 2,
       "symbol": "Hpt_MineLauncher_Fixed_Small_Impulse",
       "thermload": 5,
+      "ukDiscript": null,
       "ukName": "Shock Mine Launcher"
     },
     {
@@ -94,6 +96,7 @@
       "reload": 6.6,
       "symbol": "Hpt_MineLauncher_Fixed_Medium",
       "thermload": 7.5,
+      "ukDiscript": null,
       "ukName": "Mine Launcher"
     }
   ]

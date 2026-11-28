@@ -32,6 +32,7 @@
       "shotspeed": 350,
       "symbol": "Hpt_Mining_SeismChrgWarhd_Turret_Medium",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Seismic Charge Launcher"
     },
     {
@@ -66,6 +67,7 @@
       "shotspeed": 350,
       "symbol": "Hpt_Mining_SeismChrgWarhd_Fixed_Medium",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Seismic Charge Launcher"
     }
   ]

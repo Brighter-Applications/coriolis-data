@@ -29,6 +29,7 @@
       "shotspeed": 1000,
       "symbol": "Hpt_PlasmaPointDefence_Turret_Tiny",
       "thermload": 0.1,
+      "ukDiscript": null,
       "ukName": "Point Defence"
     }
   ]

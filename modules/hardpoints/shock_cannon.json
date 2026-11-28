@@ -34,6 +34,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Fixed_Large",
       "thermload": 2.66,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     },
     {
@@ -68,6 +69,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Gimbal_Large",
       "thermload": 3.1,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     },
     {
@@ -102,6 +104,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Turret_Large",
       "thermload": 2.2,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     },
     {
@@ -135,6 +138,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Gimbal_Medium",
       "thermload": 2.1,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     },
     {
@@ -169,6 +173,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Fixed_Medium",
       "thermload": 1.8,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     },
     {
@@ -204,6 +209,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Turret_Medium",
       "thermload": 1.2,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     },
     {
@@ -238,6 +244,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Fixed_Small",
       "thermload": 1.1,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     },
     {
@@ -272,6 +279,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Gimbal_Small",
       "thermload": 1.5,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     },
     {
@@ -306,6 +314,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_PlasmaShockCannon_Turret_Small",
       "thermload": 0.7,
+      "ukDiscript": null,
       "ukName": "Shock Cannon"
     }
   ]

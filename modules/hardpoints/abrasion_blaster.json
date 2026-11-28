@@ -31,6 +31,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Mining_AbrBlstr_Fixed_Small",
       "thermload": 1.8,
+      "ukDiscript": null,
       "ukName": "Abrasion Blaster"
     },
     {
@@ -64,6 +65,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Mining_AbrBlstr_Turret_Small",
       "thermload": 1.8,
+      "ukDiscript": null,
       "ukName": "Abrasion Blaster"
     },
     {
@@ -78,6 +80,8 @@
         "T": 1
       },
       "distdraw": 2,
+      "edID": null,
+      "entitlement": "",
       "falloff": 4000,
       "fireint": 0.2,
       "grp": "abl",
@@ -105,7 +109,9 @@
       "reload": 2,
       "shotspeed": 2779,
       "symbol": "Hpt_Mining_AbrBlstr_Fixed_Small",
-      "thermload": 1.8
+      "thermload": 1.8,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "breachdmg": 0.6,
@@ -120,6 +126,8 @@
         "T": 1
       },
       "distdraw": 1.75,
+      "edID": null,
+      "entitlement": "",
       "falloff": 420,
       "fireint": 0.2,
       "grp": "abl",
@@ -149,7 +157,9 @@
       "reload": 2,
       "shotspeed": 933,
       "symbol": "Hpt_Mining_AbrBlstr_Fixed_Small",
-      "thermload": 1.9
+      "thermload": 1.9,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

@@ -31,6 +31,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_DumbfireMissileRack_Fixed_Small_Advanced",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Advanced Missile Rack"
     },
     {
@@ -64,6 +65,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium_Advanced",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Advanced Missile Rack"
     }
   ]

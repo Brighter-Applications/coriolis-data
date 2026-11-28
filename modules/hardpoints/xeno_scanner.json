@@ -18,6 +18,7 @@
       "rating": "E",
       "scantime": 10,
       "symbol": "Hpt_XenoScanner_Basic_Tiny",
+      "ukDiscript": null,
       "ukName": "Xeno Scanner"
     },
     {
@@ -37,6 +38,7 @@
       "rating": "C",
       "scantime": 10,
       "symbol": "Hpt_XenoScannerMk2_Basic_Tiny",
+      "ukDiscript": null,
       "ukName": "Enhanced Xeno Scanner"
     },
     {
@@ -56,6 +58,7 @@
       "rating": "C",
       "scantime": 10,
       "symbol": "Hpt_XenoScanner_Advanced_Tiny",
+      "ukDiscript": null,
       "ukName": "Pulse Wave Xeno Scanner"
     }
   ]

@@ -34,6 +34,7 @@
       "reload": 1,
       "symbol": "Hpt_Railgun_Fixed_Small",
       "thermload": 12,
+      "ukDiscript": null,
       "ukName": "Rail Gun"
     },
     {
@@ -70,6 +71,7 @@
       "reload": 1,
       "symbol": "Hpt_Railgun_Fixed_Medium",
       "thermload": 20,
+      "ukDiscript": null,
       "ukName": "Rail Gun"
     },
     {
@@ -111,6 +113,7 @@
       "special": "Hammer",
       "symbol": "Hpt_Railgun_Fixed_Medium_Burst",
       "thermload": 11,
+      "ukDiscript": null,
       "ukName": "Imperial Hammer Rail Gun"
     },
     {
@@ -129,6 +132,8 @@
         "K": 0.3333333333333333
       },
       "distdraw": 5.11,
+      "edID": null,
+      "entitlement": "",
       "falloff": 1000,
       "fireint": 0.36,
       "grp": "rg",
@@ -158,7 +163,9 @@
       "rating": "B",
       "reload": 1.25,
       "symbol": "Hpt_Railgun_Fixed_Medium",
-      "thermload": 20
+      "thermload": 20,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 88,
@@ -176,6 +183,8 @@
         "K": 0.3333333333333333
       },
       "distdraw": 5.11,
+      "edID": null,
+      "entitlement": "",
       "falloff": 1320,
       "fireint": 0.769,
       "grp": "rg",
@@ -206,7 +215,9 @@
       "rating": "B",
       "reload": 1,
       "symbol": "Hpt_Railgun_Fixed_Medium",
-      "thermload": 19.2
+      "thermload": 19.2,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

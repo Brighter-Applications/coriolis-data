@@ -28,6 +28,7 @@
       "shotspeed": 1000,
       "symbol": "Hpt_ATVentDisruptorPylon_Fixed_Medium",
       "thermload": 35,
+      "ukDiscript": null,
       "ukName": "Guardian Nanite Torpedo Pylon"
     },
     {
@@ -58,6 +59,7 @@
       "shotspeed": 1000,
       "symbol": "Hpt_ATVentDisruptorPylon_Fixed_Large",
       "thermload": 35,
+      "ukDiscript": null,
       "ukName": "Guardian Nanite Torpedo Pylon"
     }
   ]

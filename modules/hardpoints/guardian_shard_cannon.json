@@ -36,6 +36,7 @@
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Fixed_Small",
       "thermload": 0.69,
+      "ukDiscript": null,
       "ukName": "Guardian Shard Cannon"
     },
     {
@@ -74,6 +75,7 @@
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Turret_Small",
       "thermload": 0.58,
+      "ukDiscript": null,
       "ukName": "Guardian Shard Cannon"
     },
     {
@@ -112,6 +114,7 @@
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Fixed_Medium",
       "thermload": 1.2,
+      "ukDiscript": null,
       "ukName": "Guardian Shard Cannon"
     },
     {
@@ -150,6 +153,7 @@
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Turret_Medium",
       "thermload": 1.09,
+      "ukDiscript": null,
       "ukName": "Guardian Shard Cannon"
     },
     {
@@ -188,6 +192,7 @@
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Fixed_Large",
       "thermload": 2.2,
+      "ukDiscript": null,
       "ukName": "Guardian Shard Cannon"
     },
     {
@@ -226,6 +231,7 @@
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Turret_Large",
       "thermload": 1.98,
+      "ukDiscript": null,
       "ukName": "Guardian Shard Cannon"
     },
     {
@@ -243,6 +249,8 @@
       },
       "distdraw": 0.42,
       "eddbID": 0,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 1700,
       "fireint": 0.6,
@@ -286,7 +294,9 @@
       "roundspershot": 12,
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Fixed_Small",
-      "thermload": 0.69
+      "thermload": 0.69,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 180,
@@ -302,6 +312,8 @@
         "AX": 0.5
       },
       "distdraw": 0.65,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 1700,
       "fireint": 0.6,
@@ -345,7 +357,9 @@
       "roundspershot": 12,
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Fixed_Medium",
-      "thermload": 1.2
+      "thermload": 1.2,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 180,
@@ -361,6 +375,8 @@
         "AX": 0.5
       },
       "distdraw": 0.65,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 1700,
       "fireint": 0.6,
@@ -393,7 +409,9 @@
       "roundspershot": 12,
       "shotspeed": 1133,
       "symbol": "Hpt_Guardian_ShardCannon_Fixed_Medium",
-      "thermload": 1.2
+      "thermload": 1.2,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

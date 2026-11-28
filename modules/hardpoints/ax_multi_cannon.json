@@ -34,6 +34,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_ATMultiCannon_Fixed_Medium",
       "thermload": 0.2,
+      "ukDiscript": null,
       "ukName": "AX Multi-Cannon"
     },
     {
@@ -70,6 +71,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_ATMultiCannon_Turret_Medium",
       "thermload": 0.1,
+      "ukDiscript": null,
       "ukName": "AX Multi-Cannon"
     },
     {
@@ -106,6 +108,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_ATMultiCannon_Fixed_Large",
       "thermload": 0.3,
+      "ukDiscript": null,
       "ukName": "AX Multi-Cannon"
     },
     {
@@ -142,6 +145,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_ATMultiCannon_Turret_Large",
       "thermload": 0.1,
+      "ukDiscript": null,
       "ukName": "AX Multi-Cannon"
     }
   ]

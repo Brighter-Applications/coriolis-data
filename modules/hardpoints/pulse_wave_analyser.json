@@ -18,6 +18,7 @@
       "scanrange": 24000,
       "scantime": 3,
       "symbol": "Hpt_MRAScanner_Size0_Class5",
+      "ukDiscript": null,
       "ukName": "Pulse Wave Analyser"
     },
     {
@@ -38,6 +39,7 @@
       "scanrange": 21000,
       "scantime": 3.08,
       "symbol": "Hpt_MRAScanner_Size0_Class4",
+      "ukDiscript": null,
       "ukName": "Pulse Wave Analyser"
     },
     {
@@ -58,6 +60,7 @@
       "scanrange": 18000,
       "scantime": 3,
       "symbol": "Hpt_MRAScanner_Size0_Class3",
+      "ukDiscript": null,
       "ukName": "Pulse Wave Analyser"
     },
     {
@@ -78,6 +81,7 @@
       "scanrange": 15000,
       "scantime": 3,
       "symbol": "Hpt_MRAScanner_Size0_Class2",
+      "ukDiscript": null,
       "ukName": "Pulse Wave Analyser"
     },
     {
@@ -98,6 +102,7 @@
       "scanrange": 12000,
       "scantime": 3,
       "symbol": "Hpt_MRAScanner_Size0_Class1",
+      "ukDiscript": null,
       "ukName": "Pulse Wave Analyser"
     }
   ]

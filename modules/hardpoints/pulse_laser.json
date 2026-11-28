@@ -28,6 +28,7 @@
       "rating": "F",
       "symbol": "Hpt_PulseLaser_Fixed_Small",
       "thermload": 0.33,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -58,6 +59,7 @@
       "rating": "G",
       "symbol": "Hpt_PulseLaser_Gimbal_Small",
       "thermload": 0.31,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -88,6 +90,7 @@
       "rating": "G",
       "symbol": "Hpt_PulseLaser_Turret_Small",
       "thermload": 0.19,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -118,6 +121,7 @@
       "rating": "E",
       "symbol": "Hpt_PulseLaser_Fixed_Medium",
       "thermload": 0.56,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -148,6 +152,7 @@
       "rating": "F",
       "symbol": "Hpt_PulseLaser_Gimbal_Medium",
       "thermload": 0.54,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -178,6 +183,7 @@
       "rating": "F",
       "symbol": "Hpt_PulseLaser_Turret_Medium",
       "thermload": 0.33,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -210,6 +216,7 @@
       "special": "Disruptor",
       "symbol": "Hpt_PulseLaser_Fixed_Medium_Disruptor",
       "thermload": 1,
+      "ukDiscript": null,
       "ukName": "Pulse Disruptor Laser"
     },
     {
@@ -240,6 +247,7 @@
       "rating": "D",
       "symbol": "Hpt_PulseLaser_Fixed_Large",
       "thermload": 0.96,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -270,6 +278,7 @@
       "rating": "E",
       "symbol": "Hpt_PulseLaser_Gimbal_Large",
       "thermload": 0.92,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -300,6 +309,7 @@
       "rating": "F",
       "symbol": "Hpt_PulseLaser_Turret_Large",
       "thermload": 0.56,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -330,6 +340,7 @@
       "rating": "A",
       "symbol": "Hpt_PulseLaser_Fixed_Huge",
       "thermload": 1.64,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     },
     {
@@ -360,6 +371,7 @@
       "rating": "A",
       "symbol": "Hpt_PulseLaser_Gimbal_Huge",
       "thermload": 1.56,
+      "ukDiscript": null,
       "ukName": "Pulse Laser"
     }
   ]

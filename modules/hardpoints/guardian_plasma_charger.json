@@ -36,6 +36,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Small",
       "thermload": 4.21,
+      "ukDiscript": null,
       "ukName": "Guardian Plasma Charger"
     },
     {
@@ -74,6 +75,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Small",
       "thermload": 5.01,
+      "ukDiscript": null,
       "ukName": "Guardian Plasma Charger"
     },
     {
@@ -112,6 +114,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Medium",
       "thermload": 5.21,
+      "ukDiscript": null,
       "ukName": "Guardian Plasma Charger"
     },
     {
@@ -150,6 +153,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Medium",
       "thermload": 5.8,
+      "ukDiscript": null,
       "ukName": "Guardian Plasma Charger"
     },
     {
@@ -188,6 +192,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Large",
       "thermload": 6.15,
+      "ukDiscript": null,
       "ukName": "Guardian Plasma Charger"
     },
     {
@@ -226,6 +231,7 @@
       "shotspeed": 1200,
       "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Large",
       "thermload": 6.4,
+      "ukDiscript": null,
       "ukName": "Guardian Plasma Charger"
     },
     {
@@ -242,6 +248,8 @@
         "AX": 0.5
       },
       "distdraw": 0.68,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 1000,
       "fireint": 0.2,
@@ -279,7 +287,9 @@
       "reload": 3,
       "shotspeed": 1200,
       "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Small",
-      "thermload": 4.21
+      "thermload": 4.21,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 200,
@@ -295,6 +305,8 @@
         "AX": 0.5
       },
       "distdraw": 1.25,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 1000,
       "fireint": 0.2,
@@ -332,7 +344,9 @@
       "reload": 3,
       "shotspeed": 1200,
       "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Medium",
-      "thermload": 5.21
+      "thermload": 5.21,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

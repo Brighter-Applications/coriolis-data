@@ -333,6 +333,8 @@
     {
       "class": 5,
       "cost": 0,
+      "edID": null,
+      "entitlement": "",
       "fuelmul": 0.012,
       "fuelpower": 2.45,
       "grp": "fsd",
@@ -929,6 +931,8 @@
     {
       "boot": 2,
       "class": 7,
+      "edID": null,
+      "entitlement": "",
       "fuelmul": 0.013,
       "fuelpower": 2.75,
       "grp": "fsd",
@@ -1064,6 +1068,8 @@
     {
       "boot": 2,
       "class": 6,
+      "edID": null,
+      "entitlement": "",
       "fuelmul": 0.013,
       "fuelpower": 2.6,
       "grp": "fsd",
@@ -1199,6 +1205,8 @@
     {
       "boot": 2,
       "class": 5,
+      "edID": null,
+      "entitlement": "",
       "fuelmul": 0.013,
       "fuelpower": 2.45,
       "grp": "fsd",
@@ -1334,6 +1342,8 @@
     {
       "boot": 2,
       "class": 4,
+      "edID": null,
+      "entitlement": "",
       "fuelmul": 0.013,
       "fuelpower": 2.3,
       "grp": "fsd",
@@ -1469,6 +1479,8 @@
     {
       "boot": 2,
       "class": 3,
+      "edID": null,
+      "entitlement": "",
       "fuelmul": 0.013,
       "fuelpower": 2.15,
       "grp": "fsd",
@@ -1604,6 +1616,8 @@
     {
       "boot": 2,
       "class": 2,
+      "edID": null,
+      "entitlement": "",
       "fuelmul": 0.013,
       "fuelpower": 2,
       "grp": "fsd",
@@ -1635,6 +1649,7 @@
       "class": 0,
       "cost": 0,
       "edID": 0,
+      "entitlement": "",
       "fuelmul": 0,
       "fuelpower": 0,
       "grp": "fsd",

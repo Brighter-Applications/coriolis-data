@@ -33,6 +33,7 @@
       "shotspeed": 550,
       "symbol": "Hpt_Mining_SubSurfDispMisle_Fixed_Medium",
       "thermload": 2.9,
+      "ukDiscript": null,
       "ukName": "Sub-Surface Displacement Missile"
     },
     {
@@ -68,6 +69,7 @@
       "shotspeed": 550,
       "symbol": "Hpt_Mining_SubSurfDispMisle_Turret_Medium",
       "thermload": 2.9,
+      "ukDiscript": null,
       "ukName": "Sub-Surface Displacement Missile"
     },
     {
@@ -103,6 +105,7 @@
       "shotspeed": 550,
       "symbol": "Hpt_Mining_SubSurfDispMisle_Fixed_Small",
       "thermload": 2.2,
+      "ukDiscript": null,
       "ukName": "Sub-Surface Displacement Missile"
     },
     {
@@ -138,6 +141,7 @@
       "shotspeed": 550,
       "symbol": "Hpt_Mining_SubSurfDispMisle_Turret_Small",
       "thermload": 2.2,
+      "ukDiscript": null,
       "ukName": "Sub-Surface Displacement Missile"
     },
     {
@@ -170,6 +174,7 @@
       "shotspeed": 550,
       "symbol": "Hpt_Human_Extraction_Fixed_Medium",
       "thermload": 2.9,
+      "ukDiscript": null,
       "ukName": "Sub-Surface Extraction Missile"
     }
   ]

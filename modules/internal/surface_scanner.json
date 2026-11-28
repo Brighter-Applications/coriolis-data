@@ -20,6 +20,8 @@
     {
       "class": 1,
       "cost": 0,
+      "edID": null,
+      "entitlement": "",
       "grp": "ss",
       "id": "5V",
       "mass": 0,
@@ -44,6 +46,8 @@
     {
       "class": 1,
       "cost": 0,
+      "edID": null,
+      "entitlement": "",
       "grp": "ss",
       "id": "zS",
       "mass": 0,
@@ -65,7 +69,9 @@
       },
       "proberadius": 0.2,
       "rating": "I",
-      "symbol": "Int_DetailedSurfaceScanner_Tiny"
+      "symbol": "Int_DetailedSurfaceScanner_Tiny",
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

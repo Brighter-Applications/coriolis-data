@@ -19,6 +19,7 @@
       "range": 3000,
       "rating": "F",
       "symbol": "Hpt_AntiUnknownShutdown_Tiny",
+      "ukDiscript": null,
       "ukName": "Shutdown Field Neutraliser"
     },
     {
@@ -39,6 +40,7 @@
       "range": 0,
       "rating": "E",
       "symbol": "Hpt_AntiUnknownShutdown_Tiny_V2",
+      "ukDiscript": null,
       "ukName": "Thargoid Pulse Neutraliser"
     }
   ]

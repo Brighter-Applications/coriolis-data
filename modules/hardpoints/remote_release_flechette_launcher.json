@@ -30,6 +30,7 @@
       "shotspeed": 550,
       "symbol": "Hpt_FlechetteLauncher_Fixed_Medium",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Remote Release Flechette Launcher"
     },
     {
@@ -62,6 +63,7 @@
       "shotspeed": 550,
       "symbol": "Hpt_FlechetteLauncher_Turret_Medium",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Remote Release Flechette Launcher"
     }
   ]

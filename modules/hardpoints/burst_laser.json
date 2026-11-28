@@ -30,6 +30,7 @@
       "rating": "F",
       "symbol": "Hpt_PulseLaserBurst_Fixed_Small",
       "thermload": 0.38,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -62,6 +63,7 @@
       "rating": "G",
       "symbol": "Hpt_PulseLaserBurst_Gimbal_Small",
       "thermload": 0.34,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -94,6 +96,7 @@
       "rating": "G",
       "symbol": "Hpt_PulseLaserBurst_Turret_Small",
       "thermload": 0.19,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -130,6 +133,7 @@
       "special": "Cyto",
       "symbol": "Hpt_PulseLaserBurst_Fixed_Small_Scatter",
       "thermload": 0.3,
+      "ukDiscript": null,
       "ukName": "Cytoscrambler Burst Laser"
     },
     {
@@ -162,6 +166,7 @@
       "rating": "E",
       "symbol": "Hpt_PulseLaserBurst_Fixed_Medium",
       "thermload": 0.78,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -194,6 +199,7 @@
       "rating": "F",
       "symbol": "Hpt_PulseLaserBurst_Gimbal_Medium",
       "thermload": 0.67,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -226,6 +232,7 @@
       "rating": "F",
       "symbol": "Hpt_PulseLaserBurst_Turret_Medium",
       "thermload": 0.38,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -258,6 +265,7 @@
       "rating": "D",
       "symbol": "Hpt_PulseLaserBurst_Fixed_Large",
       "thermload": 1.7,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -290,6 +298,7 @@
       "rating": "E",
       "symbol": "Hpt_PulseLaserBurst_Gimbal_Large",
       "thermload": 1.42,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -322,6 +331,7 @@
       "rating": "E",
       "symbol": "Hpt_PulseLaserBurst_Turret_Large",
       "thermload": 0.78,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -354,6 +364,7 @@
       "rating": "E",
       "symbol": "Hpt_PulseLaserBurst_Fixed_Huge",
       "thermload": 4.53,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -386,6 +397,7 @@
       "rating": "E",
       "symbol": "Hpt_PulseLaserBurst_Gimbal_Huge",
       "thermload": 3.33,
+      "ukDiscript": null,
       "ukName": "Burst Laser"
     },
     {
@@ -433,6 +445,7 @@
       "rating": "F",
       "symbol": "Hpt_PulseLaserBurst_Gimbal_Medium",
       "thermload": 0.67,
+      "ukDiscript": null,
       "ukName": "Regenerative Burst Laser"
     }
   ]

@@ -34,6 +34,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Fixed_Small",
       "thermload": 0.4,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -70,6 +71,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Gimbal_Small",
       "thermload": 0.4,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -106,6 +108,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Turret_Small",
       "thermload": 0.2,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -142,6 +145,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Fixed_Medium",
       "thermload": 0.7,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -178,6 +182,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Gimbal_Medium",
       "thermload": 0.8,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -214,6 +219,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Turret_Medium",
       "thermload": 0.4,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -250,6 +256,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Fixed_Large",
       "thermload": 1.1,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -286,6 +293,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Gimbal_Large",
       "thermload": 1.4,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -322,6 +330,7 @@
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Turret_Large",
       "thermload": 0.7,
+      "ukDiscript": null,
       "ukName": "Fragment Cannon"
     },
     {
@@ -361,6 +370,7 @@
       "special": "Pacifier",
       "symbol": "Hpt_Slugshot_Fixed_Large_Range",
       "thermload": 1.1,
+      "ukDiscript": null,
       "ukName": "Pacifier Frag-Cannon"
     },
     {
@@ -378,6 +388,8 @@
         "K": 1
       },
       "distdraw": 0.26,
+      "edID": null,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.17,
       "grp": "fc",
@@ -411,7 +423,9 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Gimbal_Small",
-      "thermload": 0.4
+      "thermload": 0.4,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 192,
@@ -428,6 +442,8 @@
         "K": 1
       },
       "distdraw": 0.81,
+      "edID": null,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.21,
       "grp": "fc",
@@ -461,7 +477,9 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "symbol": "Hpt_Slugshot_Gimbal_Large",
-      "thermload": 1.4
+      "thermload": 1.4,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

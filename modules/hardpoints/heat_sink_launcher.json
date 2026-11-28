@@ -24,6 +24,7 @@
       "rating": "I",
       "reload": 10,
       "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny",
+      "ukDiscript": null,
       "ukName": "Heat Sink Launcher"
     },
     {
@@ -35,6 +36,8 @@
       "distdraw": 2,
       "drain": 100,
       "duration": 10,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.4,
       "fireint": 5,
       "grp": "hs",
@@ -56,7 +59,9 @@
       },
       "rating": "I",
       "reload": 10,
-      "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny"
+      "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny",
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

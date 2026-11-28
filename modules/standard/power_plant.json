@@ -762,6 +762,7 @@
       "eddbID": 0,
       "edID": 0,
       "eff": 0,
+      "entitlement": "",
       "grp": "pp",
       "id": "4K",
       "info": "Not in Coriolis yet. Check GitHub issues. Add Issue if needed.",

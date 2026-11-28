@@ -16,6 +16,7 @@
       "rating": "E",
       "symbol": "Int_MultiDroneControl_Mining_Size3_Class1",
       "type": "M",
+      "ukDiscript": null,
       "ukName": "Mining Multi Limpet Controller"
     },
     {
@@ -34,6 +35,7 @@
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Mining_Size3_Class3",
       "type": "M",
+      "ukDiscript": null,
       "ukName": "Mining Multi Limpet Controller"
     },
     {
@@ -53,6 +55,7 @@
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Operations_Size3_Class3",
       "type": "O",
+      "ukDiscript": null,
       "ukName": "Operations Multi Limpet Controller"
     },
     {
@@ -72,6 +75,7 @@
       "rating": "B",
       "symbol": "Int_MultiDroneControl_Operations_Size3_Class4",
       "type": "O",
+      "ukDiscript": null,
       "ukName": "Operations Multi Limpet Controller"
     },
     {
@@ -91,6 +95,7 @@
       "rating": "D",
       "symbol": "Int_MultiDroneControl_Rescue_Size3_Class2",
       "type": "R",
+      "ukDiscript": null,
       "ukName": "Rescue Multi Limpet Controller"
     },
     {
@@ -110,6 +115,7 @@
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Rescue_Size3_Class3",
       "type": "R",
+      "ukDiscript": null,
       "ukName": "Rescue Multi Limpet Controller"
     },
     {
@@ -129,6 +135,7 @@
       "symbol": "Int_MultiDroneControl_Xeno_Size3_Class3",
       "time": 300,
       "type": "X",
+      "ukDiscript": null,
       "ukName": "Xeno Multi Limpet Controller"
     },
     {
@@ -148,6 +155,7 @@
       "symbol": "Int_MultiDroneControl_Xeno_Size3_Class4",
       "time": 300,
       "type": "X",
+      "ukDiscript": null,
       "ukName": "Xeno Multi Limpet Controller"
     },
     {
@@ -167,6 +175,7 @@
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Universal_Size7_Class3",
       "type": "U",
+      "ukDiscript": null,
       "ukName": "Universal Multi Limpet Controller"
     },
     {
@@ -186,6 +195,7 @@
       "rating": "A",
       "symbol": "Int_MultiDroneControl_Universal_Size7_Class5",
       "type": "U",
+      "ukDiscript": null,
       "ukName": "Universal Multi Limpet Controller"
     },
     {
@@ -205,6 +215,7 @@
       "ship": "type_11_prospector",
       "symbol": "Int_MultiDroneControl_MiningV2_Size5_Class5",
       "type": "M",
+      "ukDiscript": null,
       "ukName": "Mk II Mining Multi-Limpet Controller"
     }
   ]

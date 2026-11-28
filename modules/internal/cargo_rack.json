@@ -275,6 +275,8 @@
       "cargo": 32,
       "class": 5,
       "cost": 0,
+      "edID": null,
+      "entitlement": "",
       "grp": "cr",
       "id": "zQ",
       "mass": 0,
@@ -294,12 +296,16 @@
         "availability": "MercCoin"
       },
       "rating": "E",
-      "symbol": "Int_CargoRack_Size5_Class1"
+      "symbol": "Int_CargoRack_Size5_Class1",
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "cargo": 64,
       "class": 6,
       "cost": 0,
+      "edID": null,
+      "entitlement": "",
       "grp": "cr",
       "id": "zR",
       "mass": 0,
@@ -319,7 +325,9 @@
         "availability": "MercCoin"
       },
       "rating": "E",
-      "symbol": "Int_CargoRack_Size6_Class1"
+      "symbol": "Int_CargoRack_Size6_Class1",
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

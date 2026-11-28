@@ -34,6 +34,7 @@
       "shotspeed": 4000,
       "symbol": "Hpt_ATMultiCannon_Fixed_Medium_V2",
       "thermload": 0.18,
+      "ukDiscript": null,
       "ukName": "Enhanced AX Multi-Cannon"
     },
     {
@@ -70,6 +71,7 @@
       "shotspeed": 4000,
       "symbol": "Hpt_ATMultiCannon_Gimbal_Medium",
       "thermload": 0.18,
+      "ukDiscript": null,
       "ukName": "Enhanced AX Multi-Cannon"
     },
     {
@@ -106,6 +108,7 @@
       "shotspeed": 4000,
       "symbol": "Hpt_ATMultiCannon_Turret_Medium_V2",
       "thermload": 0.1,
+      "ukDiscript": null,
       "ukName": "Enhanced AX Multi-Cannon"
     },
     {
@@ -142,6 +145,7 @@
       "shotspeed": 4000,
       "symbol": "Hpt_ATMultiCannon_Fixed_Large_V2",
       "thermload": 0.28,
+      "ukDiscript": null,
       "ukName": "Enhanced AX Multi-Cannon"
     },
     {
@@ -178,6 +182,7 @@
       "shotspeed": 4000,
       "symbol": "Hpt_ATMultiCannon_Gimbal_Large",
       "thermload": 0.28,
+      "ukDiscript": null,
       "ukName": "Enhanced AX Multi-Cannon"
     },
     {
@@ -214,6 +219,7 @@
       "shotspeed": 4000,
       "symbol": "Hpt_ATMultiCannon_Turret_Large_V2",
       "thermload": 0.1,
+      "ukDiscript": null,
       "ukName": "Enhanced AX Multi-Cannon"
     },
     {
@@ -230,6 +236,8 @@
         "K": 1
       },
       "distdraw": 0.11,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 2000,
       "fireint": 0.14,
@@ -265,7 +273,9 @@
       "reload": 4,
       "shotspeed": 4000,
       "symbol": "Hpt_ATMultiCannon_Gimbal_Medium",
-      "thermload": 0.18
+      "thermload": 0.18,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 2100,
@@ -281,6 +291,8 @@
         "K": 1
       },
       "distdraw": 0.18,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 2000,
       "fireint": 0.17,
@@ -316,7 +328,9 @@
       "reload": 4,
       "shotspeed": 4000,
       "symbol": "Hpt_ATMultiCannon_Gimbal_Large",
-      "thermload": 0.28
+      "thermload": 0.28,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

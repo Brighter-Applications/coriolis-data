@@ -31,6 +31,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_DumbfireMissileRack_Fixed_Small",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Missile Rack"
     },
     {
@@ -65,6 +66,7 @@
       "special": "Seeker",
       "symbol": "Hpt_BasicMissileRack_Fixed_Small",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Seeker Missile Rack"
     },
     {
@@ -100,6 +102,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Missile Rack"
     },
     {
@@ -136,6 +139,7 @@
       "special": "Seeker",
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Seeker Missile Rack"
     },
     {
@@ -172,6 +176,7 @@
       "special": "Grom\/Containment",
       "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium_Lasso",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Rocket Propelled FSD Disruptor"
     },
     {
@@ -211,6 +216,7 @@
       "special": "Pack-Hound",
       "symbol": "Hpt_DrunkMissileRack_Fixed_Medium",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Pack-Hound Missile Rack"
     },
     {
@@ -244,6 +250,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_DumbfireMissileRack_Fixed_Large",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Missile Rack"
     },
     {
@@ -278,6 +285,7 @@
       "special": "Seeker",
       "symbol": "Hpt_BasicMissileRack_Fixed_Large",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "Seeker Missile Rack"
     },
     {
@@ -293,6 +301,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -324,7 +334,9 @@
       "shotspeed": 625,
       "special": "V1 Seeker (HCap+LW+TC)",
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
-      "thermload": 3.6
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 18,
@@ -339,6 +351,8 @@
         "E": 1
       },
       "distdraw": 0.34,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 5.2,
       "grp": "mr",
@@ -371,7 +385,9 @@
       "shotspeed": 625,
       "special": "Seeker (HCap+RF+Drag)",
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
-      "thermload": 3.6
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 18,
@@ -386,6 +402,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -419,7 +437,9 @@
       "shotspeed": 625,
       "special": "Lockdown Seeker",
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
-      "thermload": 3.6
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 36,
@@ -434,6 +454,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": null,
+      "entitlement": "",
       "fireint": 3,
       "grp": "mr",
       "id": "zH",
@@ -465,7 +487,9 @@
       "shotspeed": 625,
       "special": "Lockdown Seeker",
       "symbol": "Hpt_BasicMissileRack_Fixed_Large",
-      "thermload": 3.6
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 18,
@@ -480,6 +504,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -513,7 +539,9 @@
       "shotspeed": 625,
       "special": "L\/W Thermal Seeker",
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
-      "thermload": 3.6
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 18,
@@ -528,6 +556,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -561,7 +591,9 @@
       "shotspeed": 625,
       "special": "Drag Seeker",
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
-      "thermload": 3.6
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 36,
@@ -577,6 +609,8 @@
       },
       "distdraw": 0.24,
       "edId": "129046190",
+      "edID": null,
+      "entitlement": "",
       "fireint": 3,
       "grp": "mr",
       "id": "8S",
@@ -608,7 +642,9 @@
       "shotspeed": 625,
       "special": "Exposing Seeker",
       "symbol": "Hpt_BasicMissileRack_Fixed_Large",
-      "thermload": 3.6
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

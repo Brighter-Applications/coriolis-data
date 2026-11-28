@@ -27,6 +27,7 @@
       "rating": "D",
       "symbol": "Hpt_MiningLaser_Fixed_Small",
       "thermload": 2,
+      "ukDiscript": null,
       "ukName": "Mining Laser"
     },
     {
@@ -56,6 +57,7 @@
       "rating": "D",
       "symbol": "Hpt_MiningLaser_Turret_Small",
       "thermload": 2,
+      "ukDiscript": null,
       "ukName": "Mining Laser"
     },
     {
@@ -88,6 +90,7 @@
       "special": "Lance",
       "symbol": "Hpt_MiningLaser_Fixed_Small_Advanced",
       "thermload": 6,
+      "ukDiscript": null,
       "ukName": "Mining Lance"
     },
     {
@@ -117,6 +120,7 @@
       "rating": "D",
       "symbol": "Hpt_MiningLaser_Fixed_Medium",
       "thermload": 4,
+      "ukDiscript": null,
       "ukName": "Mining Laser"
     },
     {
@@ -146,6 +150,7 @@
       "rating": "D",
       "symbol": "Hpt_MiningLaser_Turret_Medium",
       "thermload": 4,
+      "ukDiscript": null,
       "ukName": "Mining Laser"
     },
     {
@@ -159,6 +164,8 @@
         "T": 1
       },
       "distdraw": 0.75,
+      "edID": null,
+      "entitlement": "",
       "falloff": 1250,
       "grp": "ml",
       "id": "5Y",
@@ -184,7 +191,9 @@
       "range": 1250,
       "rating": "D",
       "symbol": "Hpt_MiningLaser_Fixed_Small",
-      "thermload": 2
+      "thermload": 2,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "breachdmg": 0.3,
@@ -197,6 +206,8 @@
         "T": 1
       },
       "distdraw": 1.42,
+      "edID": null,
+      "entitlement": "",
       "falloff": 210,
       "grp": "ml",
       "id": "zC",
@@ -225,7 +236,9 @@
       "range": 700,
       "rating": "D",
       "symbol": "Hpt_MiningLaser_Fixed_Small",
-      "thermload": 5.5
+      "thermload": 5.5,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

@@ -31,6 +31,7 @@
       "shotspeed": 250,
       "symbol": "Hpt_AdvancedTorpPylon_Fixed_Small",
       "thermload": 45,
+      "ukDiscript": null,
       "ukName": "Torpedo Pylon"
     },
     {
@@ -64,6 +65,7 @@
       "shotspeed": 250,
       "symbol": "Hpt_AdvancedTorpPylon_Fixed_Medium",
       "thermload": 50,
+      "ukDiscript": null,
       "ukName": "Torpedo Pylon"
     },
     {
@@ -97,6 +99,7 @@
       "shotspeed": 250,
       "symbol": "Hpt_AdvancedTorpPylon_Fixed_Large",
       "thermload": 55,
+      "ukDiscript": null,
       "ukName": "Torpedo Pylon"
     }
   ]

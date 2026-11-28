@@ -32,6 +32,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Fixed_Small",
       "thermload": 0.09,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -66,6 +67,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Gimbal_Small",
       "thermload": 0.1,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -100,6 +102,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Turret_Small",
       "thermload": 0.04,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -137,6 +140,7 @@
       "special": "Enforcer",
       "symbol": "Hpt_MultiCannon_Fixed_Small_Strong",
       "thermload": 0.2,
+      "ukDiscript": null,
       "ukName": "Enforcer Cannon"
     },
     {
@@ -171,6 +175,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Fixed_Medium",
       "thermload": 0.18,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -205,6 +210,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Gimbal_Medium",
       "thermload": 0.2,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -239,6 +245,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Turret_Medium",
       "thermload": 0.09,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -273,6 +280,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Fixed_Large",
       "thermload": 0.28,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -307,6 +315,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Gimbal_Large",
       "thermload": 0.34,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -341,6 +350,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Turret_Large",
       "thermload": 0.2,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -376,6 +386,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Fixed_Huge",
       "thermload": 0.39,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -411,6 +422,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Gimbal_Huge",
       "thermload": 0.51,
+      "ukDiscript": null,
       "ukName": "Multi-Cannon"
     },
     {
@@ -426,6 +438,8 @@
         "K": 1
       },
       "distdraw": 0.11,
+      "edID": null,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.1115,
       "grp": "mc",
@@ -456,7 +470,9 @@
       "reload": 5.33,
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Fixed_Medium",
-      "thermload": 0.18
+      "thermload": 0.18,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 2530,
@@ -471,6 +487,8 @@
         "K": 1
       },
       "distdraw": 0.11,
+      "edID": null,
+      "entitlement": "",
       "falloff": 315,
       "fireint": 0.13,
       "grp": "mc",
@@ -503,7 +521,9 @@
       "reload": 4,
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Fixed_Medium",
-      "thermload": 0.18
+      "thermload": 0.18,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

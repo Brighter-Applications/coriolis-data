@@ -34,6 +34,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_ATDumbfireMissile_Fixed_Medium",
       "thermload": 2.4,
+      "ukDiscript": null,
       "ukName": "AX Missile Rack"
     },
     {
@@ -70,6 +71,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_ATDumbfireMissile_Turret_Medium",
       "thermload": 1.5,
+      "ukDiscript": null,
       "ukName": "AX Missile Rack"
     },
     {
@@ -106,6 +108,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_ATDumbfireMissile_Fixed_Large",
       "thermload": 3.6,
+      "ukDiscript": null,
       "ukName": "AX Missile Rack"
     },
     {
@@ -142,6 +145,7 @@
       "shotspeed": 750,
       "symbol": "Hpt_ATDumbfireMissile_Turret_Large",
       "thermload": 1.9,
+      "ukDiscript": null,
       "ukName": "AX Missile Rack"
     },
     {
@@ -158,6 +162,8 @@
         "E": 1
       },
       "distdraw": 0.112,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 10000,
       "fireint": 3.045,
@@ -197,7 +203,9 @@
       "reload": 7.85,
       "shotspeed": 750,
       "symbol": "Hpt_ATDumbfireMissile_Fixed_Medium",
-      "thermload": 2.4
+      "thermload": 2.4,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 128,
@@ -213,6 +221,8 @@
         "E": 1
       },
       "distdraw": 0.192,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 10000,
       "fireint": 3.045,
@@ -252,7 +262,9 @@
       "reload": 7.85,
       "shotspeed": 750,
       "symbol": "Hpt_ATDumbfireMissile_Fixed_Large",
-      "thermload": 3.6
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

@@ -17,6 +17,7 @@
       "rating": "E",
       "scantime": 10,
       "symbol": "Hpt_CargoScanner_Size0_Class1",
+      "ukDiscript": null,
       "ukName": "Cargo Scanner"
     },
     {
@@ -36,6 +37,7 @@
       "rating": "D",
       "scantime": 10,
       "symbol": "Hpt_CargoScanner_Size0_Class2",
+      "ukDiscript": null,
       "ukName": "Cargo Scanner"
     },
     {
@@ -55,6 +57,7 @@
       "rating": "C",
       "scantime": 10,
       "symbol": "Hpt_CargoScanner_Size0_Class3",
+      "ukDiscript": null,
       "ukName": "Cargo Scanner"
     },
     {
@@ -74,6 +77,7 @@
       "rating": "B",
       "scantime": 10,
       "symbol": "Hpt_CargoScanner_Size0_Class4",
+      "ukDiscript": null,
       "ukName": "Cargo Scanner"
     },
     {
@@ -93,6 +97,7 @@
       "rating": "A",
       "scantime": 10,
       "symbol": "Hpt_CargoScanner_Size0_Class5",
+      "ukDiscript": null,
       "ukName": "Cargo Scanner"
     }
   ]

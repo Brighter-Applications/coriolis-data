@@ -32,6 +32,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Fixed_Small_Advanced",
       "thermload": 0.09,
+      "ukDiscript": null,
       "ukName": "Advanced Multi-Cannon"
     },
     {
@@ -66,6 +67,7 @@
       "shotspeed": 1600,
       "symbol": "Hpt_MultiCannon_Fixed_Medium_Advanced",
       "thermload": 0.18,
+      "ukDiscript": null,
       "ukName": "Advanced Multi-Cannon"
     }
   ]

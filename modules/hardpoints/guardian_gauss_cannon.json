@@ -37,6 +37,7 @@
       },
       "symbol": "Hpt_Guardian_GaussCannon_Fixed_Small",
       "thermload": 15,
+      "ukDiscript": null,
       "ukName": "Guardian Gauss Cannon"
     },
     {
@@ -53,6 +54,8 @@
         "AX": 0.5
       },
       "distdraw": 3.8,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 1200,
       "fireint": 1.15,
@@ -93,7 +96,9 @@
         "horizons": true
       },
       "symbol": "Hpt_Guardian_GaussCannon_Fixed_Small",
-      "thermload": 15
+      "thermload": 15,
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 80,
@@ -133,6 +138,7 @@
       },
       "symbol": "Hpt_Guardian_GaussCannon_Fixed_Medium",
       "thermload": 25,
+      "ukDiscript": null,
       "ukName": "Guardian Gauss Cannon"
     },
     {
@@ -150,6 +156,8 @@
         "AX": 0.5
       },
       "distdraw": 7.2,
+      "edID": null,
+      "entitlement": "",
       "experimental": true,
       "falloff": 1200,
       "fireint": 1.15,
@@ -190,7 +198,9 @@
         "horizons": true
       },
       "symbol": "Hpt_Guardian_GaussCannon_Fixed_Medium",
-      "thermload": 25
+      "thermload": 25,
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

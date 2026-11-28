@@ -5,6 +5,7 @@
       "cost": 0,
       "eddbID": 0,
       "edID": 0,
+      "entitlement": "",
       "grp": "mm",
       "id": "4I",
       "info": "Not in Coriolis yet. Check GitHub issues. Add Issue if needed.",
@@ -13,7 +14,9 @@
       "name": "Unrecognised Module",
       "power": 0,
       "rating": "Z",
-      "symbol": "Int_Missing_Module"
+      "symbol": "Int_Missing_Module",
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

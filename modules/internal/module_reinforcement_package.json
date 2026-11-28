@@ -173,6 +173,8 @@
     {
       "class": 5,
       "cost": 0,
+      "edID": null,
+      "entitlement": "",
       "grp": "mrp",
       "id": "zT",
       "integrity": 350,
@@ -194,7 +196,9 @@
       },
       "protection": 0.6,
       "rating": "D",
-      "symbol": "Int_ModuleReinforcement_Size5_Class2"
+      "symbol": "Int_ModuleReinforcement_Size5_Class2",
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

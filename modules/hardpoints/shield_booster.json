@@ -19,6 +19,7 @@
       "shieldboost": 0.04,
       "symbol": "Hpt_ShieldBooster_Size0_Class1",
       "thermres": 0,
+      "ukDiscript": null,
       "ukName": "Shield Booster"
     },
     {
@@ -40,6 +41,7 @@
       "shieldboost": 0.08,
       "symbol": "Hpt_ShieldBooster_Size0_Class2",
       "thermres": 0,
+      "ukDiscript": null,
       "ukName": "Shield Booster"
     },
     {
@@ -61,6 +63,7 @@
       "shieldboost": 0.12,
       "symbol": "Hpt_ShieldBooster_Size0_Class3",
       "thermres": 0,
+      "ukDiscript": null,
       "ukName": "Shield Booster"
     },
     {
@@ -82,6 +85,7 @@
       "shieldboost": 0.16,
       "symbol": "Hpt_ShieldBooster_Size0_Class4",
       "thermres": 0,
+      "ukDiscript": null,
       "ukName": "Shield Booster"
     },
     {
@@ -103,6 +107,7 @@
       "shieldboost": 0.2,
       "symbol": "Hpt_ShieldBooster_Size0_Class5",
       "thermres": 0,
+      "ukDiscript": null,
       "ukName": "Shield Booster"
     }
   ]
