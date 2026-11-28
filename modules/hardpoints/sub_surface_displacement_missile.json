@@ -13,7 +13,7 @@
         "E": 1
       },
       "distdraw": 0.18,
-      "edID": 128915457,
+      "edID": 128915456,
       "eddbID": 823,
       "falloff": 500,
       "fireint": 2.0,
@@ -45,7 +45,7 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128049381,
+      "edID": 128915457,
       "eddbID": 823,
       "falloff": 500,
       "fireint": 2.0,
@@ -77,7 +77,7 @@
         "E": 1
       },
       "distdraw": 0.18,
-      "edID": 128915455,
+      "edID": 128915454,
       "eddbID": 823,
       "falloff": 500,
       "fireint": 2.0,
@@ -109,7 +109,7 @@
         "E": 1
       },
       "distdraw": 0.16,
-      "edID": 128049381,
+      "edID": 128915455,
       "eddbID": 823,
       "falloff": 500,
       "fireint": 2.0,
