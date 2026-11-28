@@ -13,8 +13,9 @@
         "K": 1
       },
       "distdraw": 0.21,
-      "edID": 128049448,
       "eddbID": 860,
+      "edID": 128049448,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.18,
       "grp": "fc",
@@ -23,6 +24,7 @@
       "jitter": 5,
       "mass": 2,
       "mount": "F",
+      "name": "Fragment Cannon",
       "piercing": 20,
       "power": 0.45,
       "range": 2000,
@@ -30,11 +32,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 0.4,
       "symbol": "Hpt_Slugshot_Fixed_Small",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 0.4,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -49,8 +49,9 @@
         "K": 1
       },
       "distdraw": 0.26,
-      "edID": 128049451,
       "eddbID": 863,
+      "edID": 128049451,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.17,
       "grp": "fc",
@@ -59,6 +60,7 @@
       "jitter": 5,
       "mass": 2,
       "mount": "G",
+      "name": "Fragment Cannon",
       "piercing": 20,
       "power": 0.59,
       "range": 2000,
@@ -66,11 +68,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 0.4,
       "symbol": "Hpt_Slugshot_Gimbal_Small",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 0.4,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -85,8 +85,9 @@
         "K": 1
       },
       "distdraw": 0.1,
-      "edID": 128049453,
       "eddbID": 865,
+      "edID": 128049453,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.21,
       "grp": "fc",
@@ -95,6 +96,7 @@
       "jitter": 5,
       "mass": 2,
       "mount": "T",
+      "name": "Fragment Cannon",
       "piercing": 20,
       "power": 0.42,
       "range": 2000,
@@ -102,11 +104,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 0.2,
       "symbol": "Hpt_Slugshot_Turret_Small",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 0.2,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -121,8 +121,9 @@
         "K": 1
       },
       "distdraw": 0.37,
-      "edID": 128049449,
       "eddbID": 861,
+      "edID": 128049449,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.2,
       "grp": "fc",
@@ -131,6 +132,7 @@
       "jitter": 5,
       "mass": 4,
       "mount": "F",
+      "name": "Fragment Cannon",
       "piercing": 30,
       "power": 0.74,
       "range": 2000,
@@ -138,11 +140,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 0.7,
       "symbol": "Hpt_Slugshot_Fixed_Medium",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 0.7,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -157,8 +157,9 @@
         "K": 1
       },
       "distdraw": 0.49,
-      "edID": 128049452,
       "eddbID": 864,
+      "edID": 128049452,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.19,
       "grp": "fc",
@@ -167,6 +168,7 @@
       "jitter": 5,
       "mass": 4,
       "mount": "G",
+      "name": "Fragment Cannon",
       "piercing": 30,
       "power": 1.03,
       "range": 2000,
@@ -174,11 +176,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 0.8,
       "symbol": "Hpt_Slugshot_Gimbal_Medium",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 0.8,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -193,8 +193,9 @@
         "K": 1
       },
       "distdraw": 0.21,
-      "edID": 128049454,
       "eddbID": 866,
+      "edID": 128049454,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.23,
       "grp": "fc",
@@ -203,6 +204,7 @@
       "jitter": 5,
       "mass": 4,
       "mount": "T",
+      "name": "Fragment Cannon",
       "piercing": 30,
       "power": 0.79,
       "range": 2000,
@@ -210,11 +212,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 0.4,
       "symbol": "Hpt_Slugshot_Turret_Medium",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 0.4,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -229,8 +229,9 @@
         "K": 1
       },
       "distdraw": 0.57,
-      "edID": 128049450,
       "eddbID": 862,
+      "edID": 128049450,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.22,
       "grp": "fc",
@@ -239,6 +240,7 @@
       "jitter": 5,
       "mass": 8,
       "mount": "F",
+      "name": "Fragment Cannon",
       "piercing": 45,
       "power": 1.02,
       "range": 2000,
@@ -246,11 +248,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 1.1,
       "symbol": "Hpt_Slugshot_Fixed_Large",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 1.1,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -265,8 +265,9 @@
         "K": 1
       },
       "distdraw": 0.81,
-      "edID": 128671321,
       "eddbID": 1454,
+      "edID": 128671321,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.21,
       "grp": "fc",
@@ -275,6 +276,7 @@
       "jitter": 5,
       "mass": 8,
       "mount": "G",
+      "name": "Fragment Cannon",
       "piercing": 45,
       "power": 1.55,
       "range": 2000,
@@ -282,11 +284,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 1.4,
       "symbol": "Hpt_Slugshot_Gimbal_Large",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 1.4,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -301,8 +301,9 @@
         "K": 1
       },
       "distdraw": 0.37,
-      "edID": 128671322,
       "eddbID": 1455,
+      "edID": 128671322,
+      "entitlement": "",
       "falloff": 1800,
       "fireint": 0.25,
       "grp": "fc",
@@ -311,6 +312,7 @@
       "jitter": 5,
       "mass": 8,
       "mount": "T",
+      "name": "Fragment Cannon",
       "piercing": 45,
       "power": 1.29,
       "range": 2000,
@@ -318,11 +320,9 @@
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 0.7,
       "symbol": "Hpt_Slugshot_Turret_Large",
-      "name": "Fragment Cannon",
-      "ukName": "Fragment Cannon",
-      "entitlement": ""
+      "thermload": 0.7,
+      "ukName": "Fragment Cannon"
     },
     {
       "ammo": 180,
@@ -337,8 +337,9 @@
         "K": 1
       },
       "distdraw": 0.57,
-      "edID": 128671343,
       "eddbID": 1478,
+      "edID": 128671343,
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200140",
       "falloff": 2800,
       "fireint": 0.22,
       "grp": "fc",
@@ -348,20 +349,19 @@
       "mass": 8,
       "mount": "F",
       "name": "Pacifier",
-      "special": "Pacifier",
       "piercing": 45,
       "power": 1.02,
-      "pp": "Zachary Hudson",
       "powerplay": "True",
+      "pp": "Zachary Hudson",
       "range": 3000,
       "rating": "C",
       "reload": 5,
       "roundspershot": 12,
       "shotspeed": 1000,
-      "thermload": 1.1,
+      "special": "Pacifier",
       "symbol": "Hpt_Slugshot_Fixed_Large_Range",
-      "ukName": "Pacifier Frag-Cannon",
-      "entitlement": "ELITE_SPECIFIC_V_POWER_200140"
+      "thermload": 1.1,
+      "ukName": "Pacifier Frag-Cannon"
     },
     {
       "ammo": 192,
@@ -385,29 +385,33 @@
       "integrity": 40,
       "jitter": 5,
       "mass": 2.3,
-      "mercModule": true,
       "mercCoin": 800,
+      "mercModule": true,
       "mount": "G",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_DoubleScreaming"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_screening_shell"],
-        "description": "Pre-engineered Double Screaming Fragment Cannon with Screening Shell effect. Increased mass and power draw for improved clip size, ammo capacity, reload time and burst fire capability.",
-        "availability": "MercCoin"
-      },
       "name": "Double Screaming",
       "piercing": 20,
       "power": 0.62,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_DoubleScreaming"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_screening_shell"
+        ],
+        "description": "Pre-engineered Double Screaming Fragment Cannon with Screening Shell effect. Increased mass and power draw for improved clip size, ammo capacity, reload time and burst fire capability.",
+        "availability": "MercCoin"
+      },
       "range": 1950,
       "rating": "E",
       "reload": 2.5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 0.4,
-      "symbol": "Hpt_Slugshot_Gimbal_Small"
+      "symbol": "Hpt_Slugshot_Gimbal_Small",
+      "thermload": 0.4
     },
     {
       "ammo": 192,
@@ -431,29 +435,33 @@
       "integrity": 64,
       "jitter": 5,
       "mass": 9.2,
-      "mercModule": true,
       "mercCoin": 950,
+      "mercModule": true,
       "mount": "G",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_DoubleScreaming"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_screening_shell"],
-        "description": "Pre-engineered Double Screaming Fragment Cannon with Screening Shell effect. Increased mass and power draw for improved clip size, ammo capacity, reload time and burst fire capability.",
-        "availability": "MercCoin"
-      },
       "name": "Double Screaming",
       "piercing": 45,
       "power": 1.63,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_DoubleScreaming"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_screening_shell"
+        ],
+        "description": "Pre-engineered Double Screaming Fragment Cannon with Screening Shell effect. Increased mass and power draw for improved clip size, ammo capacity, reload time and burst fire capability.",
+        "availability": "MercCoin"
+      },
       "range": 1950,
       "rating": "C",
       "reload": 2.5,
       "roundspershot": 12,
       "shotspeed": 667,
-      "thermload": 1.4,
-      "symbol": "Hpt_Slugshot_Gimbal_Large"
+      "symbol": "Hpt_Slugshot_Gimbal_Large",
+      "thermload": 1.4
     }
   ]
 }

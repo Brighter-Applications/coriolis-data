@@ -3,14 +3,14 @@
     {
       "class": 0,
       "cost": 0,
-      "edID": 0,
       "eddbID": 0,
+      "edID": 0,
       "grp": "mm",
       "id": "4I",
+      "info": "Not in Coriolis yet. Check GitHub issues. Add Issue if needed.",
       "integrity": 0,
       "mass": 0,
       "name": "Unrecognised Module",
-      "info": "Not in Coriolis yet. Check GitHub issues. Add Issue if needed.",
       "power": 0,
       "rating": "Z",
       "symbol": "Int_Missing_Module"

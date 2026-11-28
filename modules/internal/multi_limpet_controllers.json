@@ -3,8 +3,9 @@
     {
       "class": 3,
       "cost": 15000,
-      "edID": 129001921,
       "eddbID": 1816,
+      "edID": 129001921,
+      "entitlement": "",
       "grp": "mlc",
       "id": "0V",
       "mass": 12,
@@ -15,32 +16,32 @@
       "rating": "E",
       "symbol": "Int_MultiDroneControl_Mining_Size3_Class1",
       "type": "M",
-      "ukName": "Mining Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Mining Multi Limpet Controller"
     },
     {
       "class": 3,
       "cost": 50000,
-      "edID": 129001922,
       "eddbID": 1817,
+      "edID": 129001922,
+      "entitlement": "",
       "grp": "mlc",
       "id": "xA",
       "mass": 10,
       "maximum": 4,
       "name": "Mining Multi Limpet Controller",
       "power": 0.35,
-      "range": 5.0,
+      "range": 5,
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Mining_Size3_Class3",
       "type": "M",
-      "ukName": "Mining Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Mining Multi Limpet Controller"
     },
     {
       "class": 3,
       "cost": 50000,
-      "edID": 129001923,
       "eddbID": 1818,
+      "edID": 129001923,
+      "entitlement": "",
       "grp": "mlc",
       "hacktime": 16,
       "id": "xB",
@@ -52,14 +53,14 @@
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Operations_Size3_Class3",
       "type": "O",
-      "ukName": "Operations Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Operations Multi Limpet Controller"
     },
     {
       "class": 3,
       "cost": 80000,
-      "edID": 129001924,
       "eddbID": 1819,
+      "edID": 129001924,
+      "entitlement": "",
       "grp": "mlc",
       "hacktime": 22,
       "id": "xC",
@@ -71,14 +72,14 @@
       "rating": "B",
       "symbol": "Int_MultiDroneControl_Operations_Size3_Class4",
       "type": "O",
-      "ukName": "Operations Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Operations Multi Limpet Controller"
     },
     {
       "class": 3,
       "cost": 30000,
-      "edID": 129001925,
       "eddbID": 1820,
+      "edID": 129001925,
+      "entitlement": "",
       "grp": "mlc",
       "hacktime": 19,
       "id": "xD",
@@ -90,14 +91,14 @@
       "rating": "D",
       "symbol": "Int_MultiDroneControl_Rescue_Size3_Class2",
       "type": "R",
-      "ukName": "Rescue Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Rescue Multi Limpet Controller"
     },
     {
       "class": 3,
       "cost": 50000,
-      "edID": 129001926,
       "eddbID": 1821,
+      "edID": 129001926,
+      "entitlement": "",
       "grp": "mlc",
       "hacktime": 16,
       "id": "xI",
@@ -109,52 +110,52 @@
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Rescue_Size3_Class3",
       "type": "R",
-      "ukName": "Rescue Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Rescue Multi Limpet Controller"
     },
     {
       "class": 3,
       "cost": 50000,
-      "edID": 129001927,
       "eddbID": 1822,
+      "edID": 129001927,
+      "entitlement": "",
       "grp": "mlc",
       "id": "xH",
       "mass": 10,
       "maximum": 4,
       "name": "Xeno Multi Limpet Controller",
       "power": 0.35,
-      "range": 5.0,
+      "range": 5,
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Xeno_Size3_Class3",
       "time": 300,
       "type": "X",
-      "ukName": "Xeno Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Xeno Multi Limpet Controller"
     },
     {
       "class": 3,
       "cost": 80000,
-      "edID": 129001928,
       "eddbID": 1823,
+      "edID": 129001928,
+      "entitlement": "",
       "grp": "mlc",
       "id": "xE",
       "mass": 15,
       "maximum": 4,
       "name": "Xeno Multi Limpet Controller",
       "power": 0.3,
-      "range": 5.0,
+      "range": 5,
       "rating": "B",
       "symbol": "Int_MultiDroneControl_Xeno_Size3_Class4",
       "time": 300,
       "type": "X",
-      "ukName": "Xeno Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Xeno Multi Limpet Controller"
     },
     {
       "class": 7,
       "cost": 4000000,
-      "edID": 129001929,
       "eddbID": 1824,
+      "edID": 129001929,
+      "entitlement": "",
       "grp": "mlc",
       "hacktime": 8,
       "id": "xF",
@@ -166,14 +167,14 @@
       "rating": "C",
       "symbol": "Int_MultiDroneControl_Universal_Size7_Class3",
       "type": "U",
-      "ukName": "Universal Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Universal Multi Limpet Controller"
     },
     {
       "class": 7,
       "cost": 8000000,
-      "edID": 129001930,
       "eddbID": 1825,
+      "edID": 129001930,
+      "entitlement": "",
       "grp": "mlc",
       "hacktime": 5,
       "id": "xG",
@@ -185,27 +186,26 @@
       "rating": "A",
       "symbol": "Int_MultiDroneControl_Universal_Size7_Class5",
       "type": "U",
-      "ukName": "Universal Multi Limpet Controller",
-      "entitlement": ""
+      "ukName": "Universal Multi Limpet Controller"
     },
     {
       "class": 5,
       "cost": 2332800,
       "edID": 129036138,
+      "entitlement": "",
       "grp": "mlc",
       "id": "7W",
+      "integrity": 105,
       "mass": 64,
       "maximum": 14,
       "name": "Mk II Mining Multi-Limpet Controller",
       "power": 1.4,
       "range": 9.1,
       "rating": "A",
-      "integrity": 105,
       "ship": "type_11_prospector",
       "symbol": "Int_MultiDroneControl_MiningV2_Size5_Class5",
       "type": "M",
-      "ukName": "Mk II Mining Multi-Limpet Controller",
-      "entitlement": ""
+      "ukName": "Mk II Mining Multi-Limpet Controller"
     }
   ]
 }

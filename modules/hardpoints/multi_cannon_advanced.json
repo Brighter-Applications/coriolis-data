@@ -13,8 +13,9 @@
         "K": 1
       },
       "distdraw": 0.06,
-      "edID": 128935981,
       "eddbID": 0,
+      "edID": 128935981,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.13,
       "grp": "advmc",
@@ -22,17 +23,16 @@
       "integrity": 40,
       "mass": 2,
       "mount": "F",
+      "name": "Multi-Cannon (Advanced)",
       "piercing": 22,
       "power": 0.28,
       "range": 4000,
       "rating": "F",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.09,
       "symbol": "Hpt_MultiCannon_Fixed_Small_Advanced",
-      "name": "Multi-Cannon (Advanced)",
-      "ukName": "Advanced Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.09,
+      "ukName": "Advanced Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -47,8 +47,9 @@
         "K": 1
       },
       "distdraw": 0.11,
-      "edID": 128935980,
       "eddbID": 0,
+      "edID": 128935980,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.14,
       "grp": "advmc",
@@ -56,17 +57,16 @@
       "integrity": 51,
       "mass": 4,
       "mount": "F",
+      "name": "Multi-Cannon (Advanced)",
       "piercing": 37,
       "power": 0.46,
       "range": 4000,
       "rating": "E",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.18,
       "symbol": "Hpt_MultiCannon_Fixed_Medium_Advanced",
-      "name": "Multi-Cannon (Advanced)",
-      "ukName": "Advanced Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.18,
+      "ukName": "Advanced Multi-Cannon"
     }
   ]
 }

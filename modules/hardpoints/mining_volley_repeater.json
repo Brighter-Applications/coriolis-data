@@ -3,7 +3,6 @@
     {
       "breachdmg": 0.3,
       "breachmax": 0.2,
-      "shotspeed": 167,
       "breachmin": 0.1,
       "class": 3,
       "cost": 149910,
@@ -13,6 +12,7 @@
       },
       "distdraw": 0.3,
       "edID": 129036137,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.05,
       "grp": "mvr",
@@ -20,16 +20,19 @@
       "integrity": 61,
       "mass": 8,
       "mount": "F",
-      "ship": ["type_11_prospector", "anaconda2"],
+      "name": "Mining Volley Repeater",
       "piercing": 18,
-      "power": 1.50,
+      "power": 1.5,
       "range": 500,
       "rating": "C",
-      "thermload": 0.4,
-      "name": "Mining Volley Repeater",
+      "ship": [
+        "type_11_prospector",
+        "anaconda2"
+      ],
+      "shotspeed": 167,
       "symbol": "Hpt_MiningToolV2_Fixed_Large",
-      "ukName": "Mining Volley Repeater",
-      "entitlement": ""
+      "thermload": 0.4,
+      "ukName": "Mining Volley Repeater"
     }
   ]
 }

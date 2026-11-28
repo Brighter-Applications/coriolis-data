@@ -3,18 +3,18 @@
     {
       "class": 1,
       "cost": 9121,
-      "edID": 128932273,
       "eddbID": 1809,
+      "edID": 128932273,
+      "entitlement": "",
       "grp": "sua",
       "id": "3w",
       "mass": 0,
+      "name": "Supercruise Assist",
       "power": 0.3,
       "rating": "E",
       "symbol": "Int_SupercruiseAssist",
-      "name": "Supercruise Assist",
-      "ukName": "Supercruise Assist",
       "ukDiscript": "Provides additional supercruise guidance to a predetermined destination.",
-      "entitlement": ""
+      "ukName": "Supercruise Assist"
     }
   ]
 }

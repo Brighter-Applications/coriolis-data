@@ -11,23 +11,23 @@
         "T": 1
       },
       "distdraw": 1.5,
-      "edID": 128049525,
       "eddbID": 888,
+      "edID": 128049525,
+      "entitlement": "",
       "falloff": 300,
       "grp": "ml",
       "id": "2l",
       "integrity": 40,
       "mass": 2,
       "mount": "F",
+      "name": "Mining Laser",
       "piercing": 18,
       "power": 0.5,
       "range": 500,
       "rating": "D",
-      "thermload": 2,
       "symbol": "Hpt_MiningLaser_Fixed_Small",
-      "name": "Mining Laser",
-      "ukName": "Mining Laser",
-      "entitlement": ""
+      "thermload": 2,
+      "ukName": "Mining Laser"
     },
     {
       "breachdmg": 0.3,
@@ -40,23 +40,23 @@
         "T": 1
       },
       "distdraw": 1.5,
-      "edID": 128740819,
       "eddbID": 1587,
+      "edID": 128740819,
+      "entitlement": "",
       "falloff": 300,
       "grp": "ml",
       "id": "w0",
       "integrity": 40,
       "mass": 2,
       "mount": "T",
+      "name": "Mining Laser",
       "piercing": 18,
       "power": 0.5,
       "range": 500,
       "rating": "D",
-      "thermload": 2,
       "symbol": "Hpt_MiningLaser_Turret_Small",
-      "name": "Mining Laser",
-      "ukName": "Mining Laser",
-      "entitlement": ""
+      "thermload": 2,
+      "ukName": "Mining Laser"
     },
     {
       "breachdmg": 1.2,
@@ -69,8 +69,9 @@
         "T": 1
       },
       "distdraw": 1.75,
-      "edID": 128671340,
       "eddbID": 1479,
+      "edID": 128671340,
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200120",
       "falloff": 400,
       "grp": "ml",
       "id": "ml",
@@ -78,17 +79,16 @@
       "mass": 2,
       "mount": "F",
       "name": "Mining Lance",
-      "special": "Lance",
       "piercing": 18,
       "power": 0.7,
-      "pp": "Zemina Torval",
       "powerplay": "True",
+      "pp": "Zemina Torval",
       "range": 2000,
       "rating": "D",
-      "thermload": 6,
+      "special": "Lance",
       "symbol": "Hpt_MiningLaser_Fixed_Small_Advanced",
-      "ukName": "Mining Lance",
-      "entitlement": "ELITE_SPECIFIC_V_POWER_200120"
+      "thermload": 6,
+      "ukName": "Mining Lance"
     },
     {
       "breachdmg": 0.6,
@@ -101,23 +101,23 @@
         "T": 1
       },
       "distdraw": 3,
-      "edID": 128049526,
       "eddbID": 889,
+      "edID": 128049526,
+      "entitlement": "",
       "falloff": 300,
       "grp": "ml",
       "id": "2m",
       "integrity": 51,
       "mass": 2,
       "mount": "F",
+      "name": "Mining Laser",
       "piercing": 18,
       "power": 0.75,
       "range": 500,
       "rating": "D",
-      "thermload": 4,
       "symbol": "Hpt_MiningLaser_Fixed_Medium",
-      "name": "Mining Laser",
-      "ukName": "Mining Laser",
-      "entitlement": ""
+      "thermload": 4,
+      "ukName": "Mining Laser"
     },
     {
       "breachdmg": 0.6,
@@ -130,23 +130,23 @@
         "T": 1
       },
       "distdraw": 3,
-      "edID": 128740820,
       "eddbID": 1588,
+      "edID": 128740820,
+      "entitlement": "",
       "falloff": 300,
       "grp": "ml",
       "id": "w1",
       "integrity": 51,
       "mass": 2,
       "mount": "T",
+      "name": "Mining Laser",
       "piercing": 18,
       "power": 0.75,
       "range": 500,
       "rating": "D",
-      "thermload": 4,
       "symbol": "Hpt_MiningLaser_Turret_Medium",
-      "name": "Mining Laser",
-      "ukName": "Mining Laser",
-      "entitlement": ""
+      "thermload": 4,
+      "ukName": "Mining Laser"
     },
     {
       "breachdmg": 0.3,
@@ -165,22 +165,26 @@
       "integrity": 20,
       "mass": 2,
       "mount": "F",
+      "name": "Mining Laser V1",
       "piercing": 18,
       "power": 0.25,
-      "range": 1250,
-      "rating": "D",
-      "thermload": 2,
-      "name": "Mining Laser V1",
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": false,
-        "blueprints": ["Weapon_LongRange"],
+        "blueprints": [
+          "Weapon_LongRange"
+        ],
         "grade": 5,
-        "experimentalEffects": ["special_incendiary_rounds"],
+        "experimentalEffects": [
+          "special_incendiary_rounds"
+        ],
         "canApplyExperimental": true,
         "description": "This module has been pre-engineered with Grade 5 Long Range modifications and Incendiary Rounds Experimental."
       },
-      "symbol": "Hpt_MiningLaser_Fixed_Small"
+      "range": 1250,
+      "rating": "D",
+      "symbol": "Hpt_MiningLaser_Fixed_Small",
+      "thermload": 2
     },
     {
       "breachdmg": 0.3,
@@ -198,26 +202,30 @@
       "id": "zC",
       "integrity": 35,
       "mass": 2,
-      "mercModule": true,
       "mercCoin": 450,
+      "mercModule": true,
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_LongRangeMiningLaser"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_incendiary_rounds"],
-        "description": "Pre-engineered Long Range Mining Laser with Incendiary Rounds effect. Improved power draw, distributor draw and range at the cost of reduced integrity and damage falloff.",
-        "availability": "MercCoin"
-      },
       "name": "Long Range",
       "piercing": 18,
       "power": 0.47,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_LongRangeMiningLaser"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_incendiary_rounds"
+        ],
+        "description": "Pre-engineered Long Range Mining Laser with Incendiary Rounds effect. Improved power draw, distributor draw and range at the cost of reduced integrity and damage falloff.",
+        "availability": "MercCoin"
+      },
       "range": 700,
       "rating": "D",
-      "thermload": 5.5,
-      "symbol": "Hpt_MiningLaser_Fixed_Small"
+      "symbol": "Hpt_MiningLaser_Fixed_Small",
+      "thermload": 5.5
     }
   ]
 }

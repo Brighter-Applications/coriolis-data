@@ -11,8 +11,9 @@
         "T": 1
       },
       "distdraw": 0.3,
-      "edID": 128049381,
       "eddbID": 823,
+      "edID": 128049381,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.26,
       "grp": "pl",
@@ -20,15 +21,14 @@
       "integrity": 40,
       "mass": 2,
       "mount": "F",
+      "name": "Pulse Laser",
       "piercing": 20,
       "power": 0.39,
       "range": 3000,
       "rating": "F",
-      "thermload": 0.33,
       "symbol": "Hpt_PulseLaser_Fixed_Small",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.33,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 1.3,
@@ -41,8 +41,9 @@
         "T": 1
       },
       "distdraw": 0.31,
-      "edID": 128049385,
       "eddbID": 826,
+      "edID": 128049385,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.25,
       "grp": "pl",
@@ -50,15 +51,14 @@
       "integrity": 40,
       "mass": 2,
       "mount": "G",
+      "name": "Pulse Laser",
       "piercing": 20,
       "power": 0.39,
       "range": 3000,
       "rating": "G",
-      "thermload": 0.31,
       "symbol": "Hpt_PulseLaser_Gimbal_Small",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.31,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 1,
@@ -71,8 +71,9 @@
         "T": 1
       },
       "distdraw": 0.19,
-      "edID": 128049388,
       "eddbID": 829,
+      "edID": 128049388,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.3,
       "grp": "pl",
@@ -80,15 +81,14 @@
       "integrity": 40,
       "mass": 2,
       "mount": "T",
+      "name": "Pulse Laser",
       "piercing": 20,
       "power": 0.38,
       "range": 3000,
       "rating": "G",
-      "thermload": 0.19,
       "symbol": "Hpt_PulseLaser_Turret_Small",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.19,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 3,
@@ -101,8 +101,9 @@
         "T": 1
       },
       "distdraw": 0.5,
-      "edID": 128049382,
       "eddbID": 824,
+      "edID": 128049382,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.29,
       "grp": "pl",
@@ -110,15 +111,14 @@
       "integrity": 51,
       "mass": 4,
       "mount": "F",
+      "name": "Pulse Laser",
       "piercing": 35,
       "power": 0.6,
       "range": 3000,
       "rating": "E",
-      "thermload": 0.56,
       "symbol": "Hpt_PulseLaser_Fixed_Medium",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.56,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 2.3,
@@ -131,8 +131,9 @@
         "T": 1
       },
       "distdraw": 0.54,
-      "edID": 128049386,
       "eddbID": 827,
+      "edID": 128049386,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.28,
       "grp": "pl",
@@ -140,15 +141,14 @@
       "integrity": 51,
       "mass": 4,
       "mount": "G",
+      "name": "Pulse Laser",
       "piercing": 35,
       "power": 0.6,
       "range": 3000,
       "rating": "F",
-      "thermload": 0.54,
       "symbol": "Hpt_PulseLaser_Gimbal_Medium",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.54,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 1.7,
@@ -161,8 +161,9 @@
         "T": 1
       },
       "distdraw": 0.33,
-      "edID": 128049389,
       "eddbID": 830,
+      "edID": 128049389,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.33,
       "grp": "pl",
@@ -170,15 +171,14 @@
       "integrity": 51,
       "mass": 4,
       "mount": "T",
+      "name": "Pulse Laser",
       "piercing": 35,
       "power": 0.58,
       "range": 3000,
       "rating": "F",
-      "thermload": 0.33,
       "symbol": "Hpt_PulseLaser_Turret_Medium",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.33,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 2.4,
@@ -191,8 +191,9 @@
         "T": 1
       },
       "distdraw": 0.9,
-      "edID": 128671342,
       "eddbID": 1483,
+      "edID": 128671342,
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200070",
       "falloff": 500,
       "fireint": 0.6,
       "grp": "pl",
@@ -201,16 +202,15 @@
       "mass": 4,
       "mount": "F",
       "name": "Disruptor",
-      "special": "Disruptor",
       "piercing": 35,
       "power": 0.7,
-      "pp": "Felicia Winters",
       "powerplay": "True",
+      "pp": "Felicia Winters",
       "rating": "E",
-      "thermload": 1,
+      "special": "Disruptor",
       "symbol": "Hpt_PulseLaser_Fixed_Medium_Disruptor",
-      "ukName": "Pulse Disruptor Laser",
-      "entitlement": "ELITE_SPECIFIC_V_POWER_200070"
+      "thermload": 1,
+      "ukName": "Pulse Disruptor Laser"
     },
     {
       "breachdmg": 5.1,
@@ -223,8 +223,9 @@
         "T": 1
       },
       "distdraw": 0.86,
-      "edID": 128049383,
       "eddbID": 825,
+      "edID": 128049383,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.33,
       "grp": "pl",
@@ -232,15 +233,14 @@
       "integrity": 64,
       "mass": 8,
       "mount": "F",
+      "name": "Pulse Laser",
       "piercing": 52,
       "power": 0.9,
       "range": 3000,
       "rating": "D",
-      "thermload": 0.96,
       "symbol": "Hpt_PulseLaser_Fixed_Large",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.96,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 3.9,
@@ -253,8 +253,9 @@
         "T": 1
       },
       "distdraw": 0.92,
-      "edID": 128049387,
       "eddbID": 828,
+      "edID": 128049387,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.31,
       "grp": "pl",
@@ -262,15 +263,14 @@
       "integrity": 64,
       "mass": 8,
       "mount": "G",
+      "name": "Pulse Laser",
       "piercing": 52,
       "power": 0.92,
       "range": 3000,
       "rating": "E",
-      "thermload": 0.92,
       "symbol": "Hpt_PulseLaser_Gimbal_Large",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.92,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 3,
@@ -283,8 +283,9 @@
         "T": 1
       },
       "distdraw": 0.56,
-      "edID": 128049390,
       "eddbID": 831,
+      "edID": 128049390,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.37,
       "grp": "pl",
@@ -292,15 +293,14 @@
       "integrity": 64,
       "mass": 8,
       "mount": "T",
+      "name": "Pulse Laser",
       "piercing": 52,
       "power": 0.89,
       "range": 3000,
       "rating": "F",
-      "thermload": 0.56,
       "symbol": "Hpt_PulseLaser_Turret_Large",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 0.56,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 8.7,
@@ -313,8 +313,9 @@
         "T": 1
       },
       "distdraw": 1.48,
-      "edID": 128049384,
       "eddbID": 1539,
+      "edID": 128049384,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.38,
       "grp": "pl",
@@ -322,15 +323,14 @@
       "integrity": 80,
       "mass": 16,
       "mount": "F",
+      "name": "Pulse Laser",
       "piercing": 65,
       "power": 1.33,
       "range": 3000,
       "rating": "A",
-      "thermload": 1.64,
       "symbol": "Hpt_PulseLaser_Fixed_Huge",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 1.64,
+      "ukName": "Pulse Laser"
     },
     {
       "breachdmg": 6.6,
@@ -343,8 +343,9 @@
         "T": 1
       },
       "distdraw": 1.56,
-      "edID": 128681995,
       "eddbID": 1545,
+      "edID": 128681995,
+      "entitlement": "",
       "falloff": 500,
       "fireint": 0.36,
       "grp": "pl",
@@ -352,15 +353,14 @@
       "integrity": 80,
       "mass": 16,
       "mount": "G",
+      "name": "Pulse Laser",
       "piercing": 65,
       "power": 1.37,
       "range": 3000,
       "rating": "A",
-      "thermload": 1.56,
       "symbol": "Hpt_PulseLaser_Gimbal_Huge",
-      "name": "Pulse Laser",
-      "ukName": "Pulse Laser",
-      "entitlement": ""
+      "thermload": 1.56,
+      "ukName": "Pulse Laser"
     }
   ]
 }

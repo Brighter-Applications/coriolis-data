@@ -13,8 +13,9 @@
         "K": 1
       },
       "distdraw": 0.06,
-      "edID": 128049455,
       "eddbID": 867,
+      "edID": 128049455,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.13,
       "grp": "mc",
@@ -22,17 +23,16 @@
       "integrity": 40,
       "mass": 2,
       "mount": "F",
+      "name": "Multi-Cannon",
       "piercing": 22,
       "power": 0.28,
       "range": 4000,
       "rating": "F",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.09,
       "symbol": "Hpt_MultiCannon_Fixed_Small",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.09,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -47,8 +47,9 @@
         "K": 1
       },
       "distdraw": 0.07,
-      "edID": 128049459,
       "eddbID": 869,
+      "edID": 128049459,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.12,
       "grp": "mc",
@@ -56,17 +57,16 @@
       "integrity": 40,
       "mass": 2,
       "mount": "G",
+      "name": "Multi-Cannon",
       "piercing": 22,
       "power": 0.37,
       "range": 4000,
       "rating": "G",
       "reload": 5,
       "shotspeed": 1600,
-      "thermload": 0.1,
       "symbol": "Hpt_MultiCannon_Gimbal_Small",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.1,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -81,8 +81,9 @@
         "K": 1
       },
       "distdraw": 0.03,
-      "edID": 128049462,
       "eddbID": 871,
+      "edID": 128049462,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.14,
       "grp": "mc",
@@ -90,17 +91,16 @@
       "integrity": 40,
       "mass": 2,
       "mount": "T",
+      "name": "Multi-Cannon",
       "piercing": 22,
       "power": 0.26,
       "range": 4000,
       "rating": "G",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.04,
       "symbol": "Hpt_MultiCannon_Turret_Small",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.04,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 1000,
@@ -115,8 +115,9 @@
         "K": 1
       },
       "distdraw": 0.12,
-      "edID": 128671345,
       "eddbID": 1481,
+      "edID": 128671345,
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200090",
       "falloff": 3000,
       "fireint": 0.23,
       "grp": "mc",
@@ -125,19 +126,18 @@
       "mass": 2,
       "mount": "F",
       "name": "Enforcer",
-      "special": "Enforcer",
       "piercing": 30,
       "power": 0.28,
-      "pp": "Pranav Antal",
       "powerplay": "True",
+      "pp": "Pranav Antal",
       "range": 4500,
       "rating": "F",
       "reload": 4,
       "shotspeed": 1800,
-      "thermload": 0.2,
+      "special": "Enforcer",
       "symbol": "Hpt_MultiCannon_Fixed_Small_Strong",
-      "ukName": "Enforcer Cannon",
-      "entitlement": "ELITE_SPECIFIC_V_POWER_200090"
+      "thermload": 0.2,
+      "ukName": "Enforcer Cannon"
     },
     {
       "ammo": 2100,
@@ -152,8 +152,9 @@
         "K": 1
       },
       "distdraw": 0.11,
-      "edID": 128049456,
       "eddbID": 868,
+      "edID": 128049456,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.14,
       "grp": "mc",
@@ -161,17 +162,16 @@
       "integrity": 51,
       "mass": 4,
       "mount": "F",
+      "name": "Multi-Cannon",
       "piercing": 37,
       "power": 0.46,
       "range": 4000,
       "rating": "E",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.18,
       "symbol": "Hpt_MultiCannon_Fixed_Medium",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.18,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -186,8 +186,9 @@
         "K": 1
       },
       "distdraw": 0.14,
-      "edID": 128049460,
       "eddbID": 870,
+      "edID": 128049460,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.13,
       "grp": "mc",
@@ -195,17 +196,16 @@
       "integrity": 51,
       "mass": 4,
       "mount": "G",
+      "name": "Multi-Cannon",
       "piercing": 37,
       "power": 0.64,
       "range": 4000,
       "rating": "F",
       "reload": 5,
       "shotspeed": 1600,
-      "thermload": 0.2,
       "symbol": "Hpt_MultiCannon_Gimbal_Medium",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.2,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -220,8 +220,9 @@
         "K": 1
       },
       "distdraw": 0.06,
-      "edID": 128049463,
       "eddbID": 872,
+      "edID": 128049463,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.16,
       "grp": "mc",
@@ -229,17 +230,16 @@
       "integrity": 51,
       "mass": 4,
       "mount": "T",
+      "name": "Multi-Cannon",
       "piercing": 37,
       "power": 0.5,
       "range": 4000,
       "rating": "F",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.09,
       "symbol": "Hpt_MultiCannon_Turret_Medium",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.09,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -254,8 +254,9 @@
         "K": 1
       },
       "distdraw": 0.18,
-      "edID": 128049457,
       "eddbID": 1541,
+      "edID": 128049457,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.17,
       "grp": "mc",
@@ -263,17 +264,16 @@
       "integrity": 64,
       "mass": 8,
       "mount": "F",
+      "name": "Multi-Cannon",
       "piercing": 54,
       "power": 0.64,
       "range": 4000,
       "rating": "C",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.28,
       "symbol": "Hpt_MultiCannon_Fixed_Large",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.28,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -288,8 +288,9 @@
         "K": 1
       },
       "distdraw": 0.25,
-      "edID": 128049461,
       "eddbID": 1543,
+      "edID": 128049461,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.15,
       "grp": "mc",
@@ -297,17 +298,16 @@
       "integrity": 64,
       "mass": 8,
       "mount": "G",
+      "name": "Multi-Cannon",
       "piercing": 54,
       "power": 0.97,
       "range": 4000,
       "rating": "C",
       "reload": 5,
       "shotspeed": 1600,
-      "thermload": 0.34,
       "symbol": "Hpt_MultiCannon_Gimbal_Large",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.34,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -322,8 +322,9 @@
         "K": 1
       },
       "distdraw": 0.16,
-      "edID": 128049464,
       "eddbID": 1658,
+      "edID": 128049464,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
       "falloff": 2000,
       "fireint": 0.19,
       "grp": "mc",
@@ -331,17 +332,16 @@
       "integrity": 64,
       "mass": 8,
       "mount": "T",
+      "name": "Multi-Cannon",
       "piercing": 54,
       "power": 0.86,
       "range": 4000,
       "rating": "E",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.2,
       "symbol": "Hpt_MultiCannon_Turret_Large",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
+      "thermload": 0.2,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -356,8 +356,9 @@
         "K": 1
       },
       "distdraw": 0.24,
-      "edID": 128049458,
       "eddbID": 1542,
+      "edID": 128049458,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.33,
       "grp": "mc",
@@ -365,6 +366,7 @@
       "integrity": 80,
       "mass": 16,
       "mount": "F",
+      "name": "Multi-Cannon",
       "piercing": 68,
       "power": 0.73,
       "range": 4000,
@@ -372,11 +374,9 @@
       "reload": 4,
       "roundspershot": 2,
       "shotspeed": 1600,
-      "thermload": 0.39,
       "symbol": "Hpt_MultiCannon_Fixed_Huge",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.39,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 2100,
@@ -391,8 +391,9 @@
         "K": 1
       },
       "distdraw": 0.37,
-      "edID": 128681996,
       "eddbID": 1546,
+      "edID": 128681996,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 0.297,
       "grp": "mc",
@@ -400,6 +401,7 @@
       "integrity": 80,
       "mass": 16,
       "mount": "G",
+      "name": "Multi-Cannon",
       "piercing": 68,
       "power": 1.22,
       "range": 4000,
@@ -407,11 +409,9 @@
       "reload": 5,
       "roundspershot": 2,
       "shotspeed": 1600,
-      "thermload": 0.51,
       "symbol": "Hpt_MultiCannon_Gimbal_Huge",
-      "name": "Multi-Cannon",
-      "ukName": "Multi-Cannon",
-      "entitlement": ""
+      "thermload": 0.51,
+      "ukName": "Multi-Cannon"
     },
     {
       "ammo": 4706,
@@ -433,25 +433,30 @@
       "integrity": 51,
       "mass": 3.33,
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_HighCapacity", "Weapon_RapidFire"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_phasing_sequence"],
-        "description": "This module has been pre-engineered with Grade 5 High Cap & Rapid Fire modifications, and Phasing Sequence Experimental Effect.",
-        "availability": "CG"
-      },
       "name": "MC (HCap+RFire+Phase)",
       "piercing": 37,
       "power": 0.46,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_HighCapacity",
+          "Weapon_RapidFire"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_phasing_sequence"
+        ],
+        "description": "This module has been pre-engineered with Grade 5 High Cap & Rapid Fire modifications, and Phasing Sequence Experimental Effect.",
+        "availability": "CG"
+      },
       "range": 2000,
       "rating": "E",
       "reload": 5.33,
       "shotspeed": 1600,
-      "thermload": 0.18,
-      "symbol": "Hpt_MultiCannon_Fixed_Medium"
+      "symbol": "Hpt_MultiCannon_Fixed_Medium",
+      "thermload": 0.18
     },
     {
       "ammo": 2530,
@@ -473,28 +478,32 @@
       "integrity": 51,
       "jitter": 0.75,
       "mass": 4,
-      "mercModule": true,
       "mercCoin": 850,
+      "mercModule": true,
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_RapidPhase"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_phasing_sequence"],
-        "description": "Pre-engineered Rapid Phase Multi-Cannon with Phasing Sequence effect. Increased rate of fire, ammo clip and capacity at the cost of reduced damage, range and damage falloff.",
-        "availability": "MercCoin"
-      },
       "name": "Rapid Phase",
       "piercing": 37,
       "power": 0.46,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_RapidPhase"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_phasing_sequence"
+        ],
+        "description": "Pre-engineered Rapid Phase Multi-Cannon with Phasing Sequence effect. Increased rate of fire, ammo clip and capacity at the cost of reduced damage, range and damage falloff.",
+        "availability": "MercCoin"
+      },
       "range": 3500,
       "rating": "E",
       "reload": 4,
       "shotspeed": 1600,
-      "thermload": 0.18,
-      "symbol": "Hpt_MultiCannon_Fixed_Medium"
+      "symbol": "Hpt_MultiCannon_Fixed_Medium",
+      "thermload": 0.18
     }
   ]
 }

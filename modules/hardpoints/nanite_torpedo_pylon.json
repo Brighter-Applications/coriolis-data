@@ -11,24 +11,24 @@
         "E": 1
       },
       "distdraw": 0,
-      "edID": 129030049,
       "eddbID": 0,
-      "fireint": 2.0,
+      "edID": 129030049,
+      "entitlement": "",
+      "fireint": 2,
       "grp": "ntp",
       "id": "4Q",
       "integrity": 50,
       "mass": 3,
       "missile": "S",
       "mount": "F",
+      "name": "Nanite Torpedo Pylon",
       "power": 0.4,
       "rating": "I",
       "reload": 3,
       "shotspeed": 1000,
-      "thermload": 35,
       "symbol": "Hpt_ATVentDisruptorPylon_Fixed_Medium",
-      "name": "Nanite Torpedo Pylon",
-      "ukName": "Guardian Nanite Torpedo Pylon",
-      "entitlement": ""
+      "thermload": 35,
+      "ukName": "Guardian Nanite Torpedo Pylon"
     },
     {
       "ammo": 125,
@@ -41,24 +41,24 @@
         "E": 1
       },
       "distdraw": 0,
-      "edID": 129030050,
       "eddbID": 0,
-      "fireint": 2.0,
+      "edID": 129030050,
+      "entitlement": "",
+      "fireint": 2,
       "grp": "ntp",
       "id": "4R",
       "integrity": 80,
       "mass": 5,
       "missile": "S",
       "mount": "F",
+      "name": "Nanite Torpedo Pylon",
       "power": 0.7,
       "rating": "I",
       "reload": 3,
       "shotspeed": 1000,
-      "thermload": 35,
       "symbol": "Hpt_ATVentDisruptorPylon_Fixed_Large",
-      "name": "Nanite Torpedo Pylon",
-      "ukName": "Guardian Nanite Torpedo Pylon",
-      "entitlement": ""
+      "thermload": 35,
+      "ukName": "Guardian Nanite Torpedo Pylon"
     }
   ]
 }

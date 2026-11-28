@@ -3,8 +3,9 @@
     {
       "class": 1,
       "cost": 4500,
-      "edID": 128049549,
       "eddbID": 890,
+      "edID": 128049549,
+      "entitlement": "",
       "grp": "dc",
       "id": "24",
       "integrity": 10,
@@ -12,15 +13,15 @@
       "power": 0.39,
       "rating": "E",
       "symbol": "Int_DockingComputer_Standard",
-      "ukName": "Standard Docking Computer",
       "ukDiscript": "Allows assisted docking sequence at all starports and outposts.",
-      "entitlement": ""
+      "ukName": "Standard Docking Computer"
     },
     {
       "class": 1,
       "cost": 13507,
-      "edID": 128935155,
       "eddbID": 1810,
+      "edID": 128935155,
+      "entitlement": "",
       "grp": "dc",
       "id": "3x",
       "integrity": 10,
@@ -28,9 +29,8 @@
       "power": 0.45,
       "rating": "E",
       "symbol": "Int_DockingComputer_Advanced",
-      "ukName": "Advanced Docking Computer",
       "ukDiscript": "Allows assisted docking and launch at all starports and outposts.",
-      "entitlement": ""
+      "ukName": "Advanced Docking Computer"
     }
   ]
 }

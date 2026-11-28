@@ -13,8 +13,9 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128935982,
       "eddbID": 1813,
+      "edID": 128935982,
+      "entitlement": "",
       "fireint": 2,
       "grp": "amr",
       "id": "yT",
@@ -28,10 +29,9 @@
       "rating": "B",
       "reload": 5,
       "shotspeed": 750,
-      "thermload": 3.6,
       "symbol": "Hpt_DumbfireMissileRack_Fixed_Small_Advanced",
-      "ukName": "Advanced Missile Rack",
-      "entitlement": ""
+      "thermload": 3.6,
+      "ukName": "Advanced Missile Rack"
     },
     {
       "ammo": 64,
@@ -46,8 +46,9 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128935983,
       "eddbID": 1814,
+      "edID": 128935983,
+      "entitlement": "",
       "fireint": 2,
       "grp": "amr",
       "id": "yU",
@@ -61,10 +62,9 @@
       "rating": "B",
       "reload": 5,
       "shotspeed": 750,
-      "thermload": 3.6,
       "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium_Advanced",
-      "ukName": "Advanced Missile Rack",
-      "entitlement": ""
+      "thermload": 3.6,
+      "ukName": "Advanced Missile Rack"
     }
   ]
 }

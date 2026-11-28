@@ -1,23 +1,23 @@
 {
   "rsl": [
     {
-      "rating": "E",
       "class": 1,
-      "grp": "rsl",
-      "id": "2w",
+      "cost": 1749600,
       "eddbID": 1617,
       "edID": 128793116,
-      "cost": 1749600,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
+      "grp": "rsl",
+      "id": "2w",
+      "integrity": 20,
       "mass": 1.3,
       "maximum": 1,
+      "name": "Research Limpet Controller",
       "power": 0.4,
       "range": 2,
+      "rating": "E",
       "symbol": "Int_DroneControl_UnkVesselResearch",
       "time": 300,
-      "integrity": 20,
-      "name": "Research Limpet Controller",
-      "ukName": "Research Limpet Controller",
-      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
+      "ukName": "Research Limpet Controller"
     }
   ]
 }
