@@ -13,8 +13,10 @@
       "range": 0.6,
       "rating": "E",
       "symbol": "Int_DroneControl_FuelTransfer_Size1_Class1",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -29,8 +31,10 @@
       "range": 0.8,
       "rating": "D",
       "symbol": "Int_DroneControl_FuelTransfer_Size1_Class2",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -45,8 +49,10 @@
       "range": 1,
       "rating": "C",
       "symbol": "Int_DroneControl_FuelTransfer_Size1_Class3",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -61,8 +67,10 @@
       "range": 1.2,
       "rating": "B",
       "symbol": "Int_DroneControl_FuelTransfer_Size1_Class4",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -77,8 +85,10 @@
       "range": 1.4,
       "rating": "A",
       "symbol": "Int_DroneControl_FuelTransfer_Size1_Class5",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -93,8 +103,10 @@
       "range": 0.66,
       "rating": "E",
       "symbol": "Int_DroneControl_FuelTransfer_Size3_Class1",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -109,8 +121,10 @@
       "range": 0.88,
       "rating": "D",
       "symbol": "Int_DroneControl_FuelTransfer_Size3_Class2",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -125,8 +139,10 @@
       "range": 1.1,
       "rating": "C",
       "symbol": "Int_DroneControl_FuelTransfer_Size3_Class3",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -141,8 +157,10 @@
       "range": 1.32,
       "rating": "B",
       "symbol": "Int_DroneControl_FuelTransfer_Size3_Class4",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -157,8 +175,10 @@
       "range": 1.54,
       "rating": "A",
       "symbol": "Int_DroneControl_FuelTransfer_Size3_Class5",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -173,8 +193,10 @@
       "range": 0.78,
       "rating": "E",
       "symbol": "Int_DroneControl_FuelTransfer_Size5_Class1",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -189,8 +211,10 @@
       "range": 1.04,
       "rating": "D",
       "symbol": "Int_DroneControl_FuelTransfer_Size5_Class2",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -205,8 +229,10 @@
       "range": 1.3,
       "rating": "C",
       "symbol": "Int_DroneControl_FuelTransfer_Size5_Class3",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -221,8 +247,10 @@
       "range": 1.56,
       "rating": "B",
       "symbol": "Int_DroneControl_FuelTransfer_Size5_Class4",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -237,8 +265,10 @@
       "range": 1.82,
       "rating": "A",
       "symbol": "Int_DroneControl_FuelTransfer_Size5_Class5",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -253,8 +283,10 @@
       "range": 1.02,
       "rating": "E",
       "symbol": "Int_DroneControl_FuelTransfer_Size7_Class1",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -269,8 +301,10 @@
       "range": 1.36,
       "rating": "D",
       "symbol": "Int_DroneControl_FuelTransfer_Size7_Class2",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -285,8 +319,10 @@
       "range": 1.7,
       "rating": "C",
       "symbol": "Int_DroneControl_FuelTransfer_Size7_Class3",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -301,8 +337,10 @@
       "range": 2.04,
       "rating": "B",
       "symbol": "Int_DroneControl_FuelTransfer_Size7_Class4",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -317,8 +355,10 @@
       "range": 2.38,
       "rating": "A",
       "symbol": "Int_DroneControl_FuelTransfer_Size7_Class5",
-      "ukName": "Fuel Transfer",
-      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship."
+      "ukName": "Fuel Transfer Limpet Controller",
+      "ukDiscript": "Controls a limpet to transfer 1 ton of fuel to a targeted ship.",
+      "name": "Fuel Transfer Limpet Controller",
+      "entitlement": ""
     }
   ]
 }

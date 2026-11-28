@@ -13,7 +13,8 @@
       "symbol": "Int_LargeCargoRack_Size6_Class1",
       "ukName": "Mk II Cargo Rack",
       "ukDiscript": "MkII storage rack for use in automated cargo transfer system.",
-      "restriction": "Cargo"
+      "restriction": "Cargo",
+      "entitlement": ""
     },
     {
       "cargo": 192,
@@ -28,7 +29,8 @@
       "symbol": "Int_LargeCargoRack_Size7_Class1",
       "ukName": "Mk II Cargo Rack",
       "ukDiscript": "Panther Clipper storage rack for use in automated cargo transfer system.",
-      "restriction": "Cargo"
+      "restriction": "Cargo",
+      "entitlement": ""
     },
     {
       "cargo": 384,
@@ -43,7 +45,8 @@
       "symbol": "Int_LargeCargoRack_Size8_class1",
       "ukName": "Mk II Cargo Rack",
       "ukDiscript": "Panther Clipper storage rack for use in automated cargo transfer system.",
-      "restriction": "Cargo"
+      "restriction": "Cargo",
+      "entitlement": ""
     }
   ]
 }

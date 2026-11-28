@@ -18,7 +18,9 @@
       "rating": "F",
       "reload": 10,
       "thermload": 4,
-      "symbol": "Hpt_ElectronicCountermeasure_Tiny"
+      "symbol": "Hpt_ElectronicCountermeasure_Tiny",
+      "ukName": "Electronic Countermeasure",
+      "entitlement": ""
     }
   ]
 }

@@ -16,7 +16,10 @@
       "explres": 0,
       "kinres": 0,
       "thermres": 0,
-      "symbol": "Hpt_ShieldBooster_Size0_Class1"
+      "symbol": "Hpt_ShieldBooster_Size0_Class1",
+      "name": "Shield Booster",
+      "ukName": "Shield Booster",
+      "entitlement": ""
     },
     {
       "class": 0,
@@ -34,7 +37,10 @@
       "explres": 0,
       "kinres": 0,
       "thermres": 0,
-      "symbol": "Hpt_ShieldBooster_Size0_Class2"
+      "symbol": "Hpt_ShieldBooster_Size0_Class2",
+      "name": "Shield Booster",
+      "ukName": "Shield Booster",
+      "entitlement": ""
     },
     {
       "class": 0,
@@ -52,7 +58,10 @@
       "explres": 0,
       "kinres": 0,
       "thermres": 0,
-      "symbol": "Hpt_ShieldBooster_Size0_Class3"
+      "symbol": "Hpt_ShieldBooster_Size0_Class3",
+      "name": "Shield Booster",
+      "ukName": "Shield Booster",
+      "entitlement": ""
     },
     {
       "class": 0,
@@ -70,7 +79,10 @@
       "explres": 0,
       "kinres": 0,
       "thermres": 0,
-      "symbol": "Hpt_ShieldBooster_Size0_Class4"
+      "symbol": "Hpt_ShieldBooster_Size0_Class4",
+      "name": "Shield Booster",
+      "ukName": "Shield Booster",
+      "entitlement": ""
     },
     {
       "class": 0,
@@ -88,7 +100,10 @@
       "explres": 0,
       "kinres": 0,
       "thermres": 0,
-      "symbol": "Hpt_ShieldBooster_Size0_Class5"
+      "symbol": "Hpt_ShieldBooster_Size0_Class5",
+      "name": "Shield Booster",
+      "ukName": "Shield Booster",
+      "entitlement": ""
     }
   ]
 }

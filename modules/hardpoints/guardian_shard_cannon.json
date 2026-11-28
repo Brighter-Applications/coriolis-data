@@ -33,7 +33,10 @@
         "T": 0.5,
         "AX": 0.5
       },
-      "falloff": 1700
+      "falloff": 1700,
+      "name": "Guardian Shard Cannon",
+      "ukName": "Guardian Shard Cannon",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHARD_FIXED_SMALL"
     },
     {
       "experimental": true,
@@ -68,7 +71,10 @@
         "T": 0.5,
         "AX": 0.5
       },
-      "falloff": 1700
+      "falloff": 1700,
+      "name": "Guardian Shard Cannon",
+      "ukName": "Guardian Shard Cannon",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHARD_TURRET_SMALL"
     },
     {
       "experimental": true,
@@ -103,7 +109,10 @@
         "T": 0.5,
         "AX": 0.5
       },
-      "falloff": 1700
+      "falloff": 1700,
+      "name": "Guardian Shard Cannon",
+      "ukName": "Guardian Shard Cannon",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHARD_FIXED_MEDIUM"
     },
     {
       "experimental": true,
@@ -133,12 +142,15 @@
       "breachmin": 0.6,
       "breachmax": 0.8,
       "jitter": 5,
-      "symbol": "Hpt_Guardian_ShardCannon_Turret_medium",
+      "symbol": "Hpt_Guardian_ShardCannon_Turret_Medium",
       "damagedist": {
         "T": 0.5,
         "AX": 0.5
       },
-      "falloff": 1700
+      "falloff": 1700,
+      "name": "Guardian Shard Cannon",
+      "ukName": "Guardian Shard Cannon",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHARD_TURRET_MEDIUM"
     },
     {
       "experimental": true,
@@ -173,7 +185,10 @@
         "T": 0.5,
         "AX": 0.5
       },
-      "falloff": 1700
+      "falloff": 1700,
+      "name": "Guardian Shard Cannon",
+      "ukName": "Guardian Shard Cannon",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHARD_FIXED_LARGE"
     },
     {
       "experimental": true,
@@ -208,7 +223,10 @@
         "T": 0.5,
         "AX": 0.5
       },
-      "falloff": 1700
+      "falloff": 1700,
+      "name": "Guardian Shard Cannon",
+      "ukName": "Guardian Shard Cannon",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHARD_TURRET_LARGE"
     },
     {
       "experimental": true,

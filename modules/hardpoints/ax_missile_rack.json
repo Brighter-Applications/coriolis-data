@@ -31,7 +31,10 @@
       "reload": 5,
       "shotspeed": 750,
       "thermload": 2.4,
-      "symbol": "Hpt_ATDumbfireMissile_Fixed_Medium"
+      "symbol": "Hpt_ATDumbfireMissile_Fixed_Medium",
+      "name": "AX Missile Rack",
+      "ukName": "AX Missile Rack",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "experimental": true,
@@ -64,7 +67,10 @@
       "reload": 5,
       "shotspeed": 750,
       "thermload": 1.5,
-      "symbol": "Hpt_ATDumbfireMissile_Turret_Medium"
+      "symbol": "Hpt_ATDumbfireMissile_Turret_Medium",
+      "name": "AX Missile Rack",
+      "ukName": "AX Missile Rack",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "experimental": true,
@@ -97,7 +103,10 @@
       "reload": 5,
       "shotspeed": 750,
       "thermload": 3.6,
-      "symbol": "Hpt_ATDumbfireMissile_Fixed_Large"
+      "symbol": "Hpt_ATDumbfireMissile_Fixed_Large",
+      "name": "AX Missile Rack",
+      "ukName": "AX Missile Rack",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "experimental": true,
@@ -130,7 +139,10 @@
       "reload": 5,
       "shotspeed": 750,
       "thermload": 1.9,
-      "symbol": "Hpt_ATDumbfireMissile_Turret_Large"
+      "symbol": "Hpt_ATDumbfireMissile_Turret_Large",
+      "name": "AX Missile Rack",
+      "ukName": "AX Missile Rack",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "experimental": true,

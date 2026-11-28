@@ -31,7 +31,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.2,
-      "symbol": "Hpt_ATMultiCannon_Fixed_Medium"
+      "symbol": "Hpt_ATMultiCannon_Fixed_Medium",
+      "name": "AX Multi-Cannon",
+      "ukName": "AX Multi-Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "experimental": true,
@@ -64,7 +67,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.1,
-      "symbol": "Hpt_ATMultiCannon_Turret_Medium"
+      "symbol": "Hpt_ATMultiCannon_Turret_Medium",
+      "name": "AX Multi-Cannon",
+      "ukName": "AX Multi-Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "experimental": true,
@@ -97,7 +103,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.3,
-      "symbol": "Hpt_ATMultiCannon_Fixed_Large"
+      "symbol": "Hpt_ATMultiCannon_Fixed_Large",
+      "name": "AX Multi-Cannon",
+      "ukName": "AX Multi-Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "experimental": true,
@@ -130,7 +139,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.1,
-      "symbol": "Hpt_ATMultiCannon_Turret_Large"
+      "symbol": "Hpt_ATMultiCannon_Turret_Large",
+      "name": "AX Multi-Cannon",
+      "ukName": "AX Multi-Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     }
   ]
 }

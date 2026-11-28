@@ -26,8 +26,10 @@
       "regen": 1,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size1_Class5_Strong",
-      "ukName": "Prismatic Shield",
-      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance."
+      "ukName": "Prismatic Shield Generator",
+      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance.",
+      "name": "Prismatic Shield Generator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200020"
     },
     {
       "brokenregen": 1.2,
@@ -55,8 +57,10 @@
       "regen": 1,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size2_Class5_Strong",
-      "ukName": "Prismatic Shield",
-      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance."
+      "ukName": "Prismatic Shield Generator",
+      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance.",
+      "name": "Prismatic Shield Generator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200020"
     },
     {
       "brokenregen": 1.3,
@@ -84,8 +88,10 @@
       "regen": 1,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size3_Class5_Strong",
-      "ukName": "Prismatic Shield",
-      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance."
+      "ukName": "Prismatic Shield Generator",
+      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance.",
+      "name": "Prismatic Shield Generator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200020"
     },
     {
       "brokenregen": 1.7,
@@ -113,8 +119,10 @@
       "regen": 1,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size4_Class5_Strong",
-      "ukName": "Prismatic Shield",
-      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance."
+      "ukName": "Prismatic Shield Generator",
+      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance.",
+      "name": "Prismatic Shield Generator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200020"
     },
     {
       "brokenregen": 2.3,
@@ -142,8 +150,10 @@
       "regen": 1,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size5_Class5_Strong",
-      "ukName": "Prismatic Shield",
-      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance."
+      "ukName": "Prismatic Shield Generator",
+      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance.",
+      "name": "Prismatic Shield Generator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200020"
     },
     {
       "brokenregen": 3.2,
@@ -171,8 +181,10 @@
       "regen": 1,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size6_Class5_Strong",
-      "ukName": "Prismatic Shield",
-      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance."
+      "ukName": "Prismatic Shield Generator",
+      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance.",
+      "name": "Prismatic Shield Generator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200020"
     },
     {
       "brokenregen": 4.2,
@@ -200,8 +212,10 @@
       "regen": 1.1,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size7_Class5_Strong",
-      "ukName": "Prismatic Shield",
-      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance."
+      "ukName": "Prismatic Shield Generator",
+      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance.",
+      "name": "Prismatic Shield Generator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200020"
     },
     {
       "brokenregen": 5.4,
@@ -229,8 +243,10 @@
       "regen": 1.4,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size8_Class5_Strong",
-      "ukName": "Prismatic Shield",
-      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance."
+      "ukName": "Prismatic Shield Generator",
+      "ukDiscript": "An alternative shield generator that has higher than normal strength but requires a higher power draw and weight allowance.",
+      "name": "Prismatic Shield Generator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200020"
     }
   ]
 }

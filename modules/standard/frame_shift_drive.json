@@ -17,8 +17,10 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Size7_Class1",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -37,8 +39,10 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Size7_Class2",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -57,8 +61,10 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Size7_Class3",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -77,8 +83,10 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Size7_Class4",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -97,8 +105,10 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Size7_Class5",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -117,8 +127,10 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Size6_Class1",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -137,8 +149,10 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Size6_Class2",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -157,8 +171,10 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Size6_Class3",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -177,8 +193,10 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Size6_Class4",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -197,8 +215,10 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Size6_Class5",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -217,8 +237,10 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Size5_Class1",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -237,8 +259,10 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Size5_Class2",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -257,8 +281,10 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Size5_Class3",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -277,8 +303,10 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Size5_Class4",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -297,8 +325,10 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Size5_Class5",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -344,8 +374,10 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Size4_Class1",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -364,8 +396,10 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Size4_Class2",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -384,8 +418,10 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Size4_Class3",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -404,8 +440,10 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Size4_Class4",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -424,8 +462,10 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Size4_Class5",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -444,8 +484,10 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Size3_Class1",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -464,8 +506,10 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Size3_Class2",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -484,8 +528,10 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Size3_Class3",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -504,8 +550,10 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Size3_Class4",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -524,8 +572,10 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Size3_Class5",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -544,8 +594,10 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Size2_Class1",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -564,8 +616,10 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Size2_Class2",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -584,8 +638,10 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Size2_Class3",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -604,8 +660,10 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Size2_Class4",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -624,8 +682,10 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Size2_Class5",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive",
+      "ukDiscript": "Device that allows supercruise travel and hyperspace jumps between star systems.",
+      "name": "Frame Shift Drive",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -647,7 +707,8 @@
       "ukName": "MkII Frame Shift Drive (SCO)",
       "symbol": "Int_Hyperdrive_Overcharge_Size8_Class5_Overchargebooster_MkII",
       "thermload": 50,
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -667,8 +728,9 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Overcharge_Size8_Class5",
       "thermload": 50,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -687,8 +749,9 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Overcharge_Size8_Class4",
       "thermload": 50,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -707,8 +770,9 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Overcharge_Size8_Class3",
       "thermload": 50,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -727,8 +791,9 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Overcharge_Size8_Class2",
       "thermload": 50,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -747,8 +812,9 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Overcharge_Size8_Class1",
       "thermload": 50,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -767,8 +833,9 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Overcharge_Size7_Class5",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -787,8 +854,9 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Overcharge_Size7_Class4",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -807,8 +875,9 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Overcharge_Size7_Class3",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -827,8 +896,9 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Overcharge_Size7_Class2",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -847,8 +917,9 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Overcharge_Size7_Class1",
       "thermload": 43,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -894,8 +965,9 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Overcharge_Size6_Class5",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -914,8 +986,9 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Overcharge_Size6_Class4",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -934,8 +1007,9 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Overcharge_Size6_Class3",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -954,8 +1028,9 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Overcharge_Size6_Class2",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -974,8 +1049,9 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Overcharge_Size6_Class1",
       "thermload": 37,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -1021,8 +1097,9 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Overcharge_Size5_Class5",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -1041,8 +1118,9 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Overcharge_Size5_Class4",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -1061,8 +1139,9 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Overcharge_Size5_Class3",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -1081,8 +1160,9 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Overcharge_Size5_Class2",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -1101,8 +1181,9 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Overcharge_Size5_Class1",
       "thermload": 27,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -1148,8 +1229,9 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Overcharge_Size4_Class5",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -1168,8 +1250,9 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Overcharge_Size4_Class4",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -1188,8 +1271,9 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Overcharge_Size4_Class3",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -1208,8 +1292,9 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Overcharge_Size4_Class2",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -1228,8 +1313,9 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Overcharge_Size4_Class1",
       "thermload": 18,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -1275,8 +1361,9 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Overcharge_Size3_Class5",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -1295,8 +1382,9 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Overcharge_Size3_Class4",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -1315,8 +1403,9 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Overcharge_Size3_Class3",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -1335,8 +1424,9 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Overcharge_Size3_Class2",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -1355,8 +1445,9 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Overcharge_Size3_Class1",
       "thermload": 14,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -1402,8 +1493,9 @@
       "rating": "A",
       "symbol": "Int_Hyperdrive_Overcharge_Size2_Class5",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -1422,8 +1514,9 @@
       "rating": "B",
       "symbol": "Int_Hyperdrive_Overcharge_Size2_Class4",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -1442,8 +1535,9 @@
       "rating": "C",
       "symbol": "Int_Hyperdrive_Overcharge_Size2_Class3",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -1462,8 +1556,9 @@
       "rating": "D",
       "symbol": "Int_Hyperdrive_Overcharge_Size2_Class2",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -1482,8 +1577,9 @@
       "rating": "E",
       "symbol": "Int_Hyperdrive_Overcharge_Size2_Class1",
       "thermload": 10,
-      "ukName": "FSD",
-      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems."
+      "ukName": "Frame Shift Drive (SCO)",
+      "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
+      "entitlement": ""
     },
     {
       "class": 2,

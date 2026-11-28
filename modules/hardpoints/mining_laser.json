@@ -24,7 +24,10 @@
       "range": 500,
       "rating": "D",
       "thermload": 2,
-      "symbol": "Hpt_MiningLaser_Fixed_Small"
+      "symbol": "Hpt_MiningLaser_Fixed_Small",
+      "name": "Mining Laser",
+      "ukName": "Mining Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.3,
@@ -50,7 +53,10 @@
       "range": 500,
       "rating": "D",
       "thermload": 2,
-      "symbol": "Hpt_MiningLaser_Turret_Small"
+      "symbol": "Hpt_MiningLaser_Turret_Small",
+      "name": "Mining Laser",
+      "ukName": "Mining Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 1.2,
@@ -80,7 +86,9 @@
       "range": 2000,
       "rating": "D",
       "thermload": 6,
-      "symbol": "Hpt_MiningLaser_Fixed_Small_Advanced"
+      "symbol": "Hpt_MiningLaser_Fixed_Small_Advanced",
+      "ukName": "Mining Lance",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200120"
     },
     {
       "breachdmg": 0.6,
@@ -106,7 +114,10 @@
       "range": 500,
       "rating": "D",
       "thermload": 4,
-      "symbol": "Hpt_MiningLaser_Fixed_Medium"
+      "symbol": "Hpt_MiningLaser_Fixed_Medium",
+      "name": "Mining Laser",
+      "ukName": "Mining Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.6,
@@ -132,7 +143,10 @@
       "range": 500,
       "rating": "D",
       "thermload": 4,
-      "symbol": "Hpt_MiningLaser_Turret_Medium"
+      "symbol": "Hpt_MiningLaser_Turret_Medium",
+      "name": "Mining Laser",
+      "ukName": "Mining Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.3,

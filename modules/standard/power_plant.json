@@ -14,7 +14,9 @@
       "rating": "E",
       "symbol": "Int_Powerplant_Size8_Class1",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -30,7 +32,9 @@
       "rating": "D",
       "symbol": "Int_Powerplant_Size8_Class2",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -46,7 +50,9 @@
       "rating": "C",
       "symbol": "Int_Powerplant_Size8_Class3",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -62,7 +68,9 @@
       "rating": "B",
       "symbol": "Int_Powerplant_Size8_Class4",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -78,7 +86,9 @@
       "rating": "A",
       "symbol": "Int_Powerplant_Size8_Class5",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -94,7 +104,9 @@
       "rating": "E",
       "symbol": "Int_Powerplant_Size7_Class1",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -110,7 +122,9 @@
       "rating": "D",
       "symbol": "Int_Powerplant_Size7_Class2",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -126,7 +140,9 @@
       "rating": "C",
       "symbol": "Int_Powerplant_Size7_Class3",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -142,7 +158,9 @@
       "rating": "B",
       "symbol": "Int_Powerplant_Size7_Class4",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -158,7 +176,9 @@
       "rating": "A",
       "symbol": "Int_Powerplant_Size7_Class5",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -174,7 +194,9 @@
       "rating": "E",
       "symbol": "Int_Powerplant_Size6_Class1",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -190,7 +212,9 @@
       "rating": "D",
       "symbol": "Int_Powerplant_Size6_Class2",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -206,7 +230,9 @@
       "rating": "C",
       "symbol": "Int_Powerplant_Size6_Class3",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -222,7 +248,9 @@
       "rating": "B",
       "symbol": "Int_Powerplant_Size6_Class4",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -238,7 +266,9 @@
       "rating": "A",
       "symbol": "Int_Powerplant_Size6_Class5",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -254,7 +284,9 @@
       "rating": "E",
       "symbol": "Int_Powerplant_Size5_Class1",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -270,7 +302,9 @@
       "rating": "D",
       "symbol": "Int_Powerplant_Size5_Class2",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -286,7 +320,9 @@
       "rating": "C",
       "symbol": "Int_Powerplant_Size5_Class3",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -302,7 +338,9 @@
       "rating": "B",
       "symbol": "Int_Powerplant_Size5_Class4",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -318,7 +356,9 @@
       "rating": "A",
       "symbol": "Int_Powerplant_Size5_Class5",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -334,7 +374,9 @@
       "rating": "E",
       "symbol": "Int_Powerplant_Size4_Class1",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -350,7 +392,9 @@
       "rating": "D",
       "symbol": "Int_Powerplant_Size4_Class2",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -366,7 +410,9 @@
       "rating": "C",
       "symbol": "Int_Powerplant_Size4_Class3",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -382,7 +428,9 @@
       "rating": "B",
       "symbol": "Int_Powerplant_Size4_Class4",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -398,7 +446,9 @@
       "rating": "A",
       "symbol": "Int_Powerplant_Size4_Class5",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -414,7 +464,9 @@
       "rating": "E",
       "symbol": "Int_Powerplant_Size3_Class1",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -430,7 +482,9 @@
       "rating": "D",
       "symbol": "Int_Powerplant_Size3_Class2",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -446,7 +500,9 @@
       "rating": "C",
       "symbol": "Int_Powerplant_Size3_Class3",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -462,7 +518,9 @@
       "rating": "B",
       "symbol": "Int_Powerplant_Size3_Class4",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -478,7 +536,9 @@
       "rating": "A",
       "symbol": "Int_Powerplant_Size3_Class5",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -494,7 +554,9 @@
       "rating": "E",
       "symbol": "Int_Powerplant_Size2_Class1",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -510,7 +572,9 @@
       "rating": "D",
       "symbol": "Int_Powerplant_Size2_Class2",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -526,7 +590,9 @@
       "rating": "C",
       "symbol": "Int_Powerplant_Size2_Class3",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -542,7 +608,9 @@
       "rating": "B",
       "symbol": "Int_Powerplant_Size2_Class4",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -558,7 +626,9 @@
       "rating": "A",
       "symbol": "Int_Powerplant_Size2_Class5",
       "ukName": "Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules."
+      "ukDiscript": "Consumes fuel to power all ship modules.",
+      "name": "Power Plant",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -574,8 +644,9 @@
       "rating": "A",
       "name": "Guardian Hybrid Power Plant",
       "symbol": "Int_GuardianPowerplant_Size2",
-      "ukName": "Guardian Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass."
+      "ukName": "Guardian Hybrid Power Plant",
+      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERPLANT"
     },
     {
       "class": 3,
@@ -591,8 +662,9 @@
       "rating": "A",
       "name": "Guardian Hybrid Power Plant",
       "symbol": "Int_GuardianPowerplant_Size3",
-      "ukName": "Guardian Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass."
+      "ukName": "Guardian Hybrid Power Plant",
+      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERPLANT"
     },
     {
       "class": 4,
@@ -608,8 +680,9 @@
       "rating": "A",
       "name": "Guardian Hybrid Power Plant",
       "symbol": "Int_GuardianPowerplant_Size4",
-      "ukName": "Guardian Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass."
+      "ukName": "Guardian Hybrid Power Plant",
+      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERPLANT"
     },
     {
       "class": 5,
@@ -625,8 +698,9 @@
       "rating": "A",
       "name": "Guardian Hybrid Power Plant",
       "symbol": "Int_GuardianPowerplant_Size5",
-      "ukName": "Guardian Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass."
+      "ukName": "Guardian Hybrid Power Plant",
+      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERPLANT"
     },
     {
       "class": 6,
@@ -642,8 +716,9 @@
       "rating": "A",
       "name": "Guardian Hybrid Power Plant",
       "symbol": "Int_GuardianPowerplant_Size6",
-      "ukName": "Guardian Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass."
+      "ukName": "Guardian Hybrid Power Plant",
+      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERPLANT"
     },
     {
       "class": 7,
@@ -659,8 +734,9 @@
       "rating": "A",
       "name": "Guardian Hybrid Power Plant",
       "symbol": "Int_GuardianPowerplant_Size7",
-      "ukName": "Guardian Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass."
+      "ukName": "Guardian Hybrid Power Plant",
+      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERPLANT"
     },
     {
       "class": 8,
@@ -676,8 +752,9 @@
       "rating": "A",
       "name": "Guardian Hybrid Power Plant",
       "symbol": "Int_GuardianPowerplant_Size8",
-      "ukName": "Guardian Power Plant",
-      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass."
+      "ukName": "Guardian Hybrid Power Plant",
+      "ukDiscript": "Consumes fuel to power all ship modules. Enhanced with Guardian technology to produce greater power output, at the cost of heat generated and mass.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERPLANT"
     },
     {
       "class": 0,

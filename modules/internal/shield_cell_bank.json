@@ -22,7 +22,9 @@
       "thermload": 170,
       "symbol": "Int_ShieldCellBank_Size1_Class1",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 0,
@@ -46,7 +48,9 @@
       "thermload": 170,
       "symbol": "Int_ShieldCellBank_Size1_Class2",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 2,
@@ -70,7 +74,9 @@
       "thermload": 170,
       "symbol": "Int_ShieldCellBank_Size1_Class3",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -94,7 +100,9 @@
       "thermload": 170,
       "symbol": "Int_ShieldCellBank_Size1_Class4",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 2,
@@ -118,7 +126,9 @@
       "thermload": 170,
       "symbol": "Int_ShieldCellBank_Size1_Class5",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -142,7 +152,9 @@
       "thermload": 240,
       "symbol": "Int_ShieldCellBank_Size2_Class1",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 2,
@@ -166,7 +178,9 @@
       "thermload": 240,
       "symbol": "Int_ShieldCellBank_Size2_Class2",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -190,7 +204,9 @@
       "thermload": 240,
       "symbol": "Int_ShieldCellBank_Size2_Class3",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -214,7 +230,9 @@
       "thermload": 240,
       "symbol": "Int_ShieldCellBank_Size2_Class4",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -238,7 +256,9 @@
       "thermload": 240,
       "symbol": "Int_ShieldCellBank_Size2_Class5",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -262,7 +282,9 @@
       "thermload": 340,
       "symbol": "Int_ShieldCellBank_Size3_Class1",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 2,
@@ -286,7 +308,9 @@
       "thermload": 340,
       "symbol": "Int_ShieldCellBank_Size3_Class2",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -310,7 +334,9 @@
       "thermload": 340,
       "symbol": "Int_ShieldCellBank_Size3_Class3",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -334,7 +360,9 @@
       "thermload": 340,
       "symbol": "Int_ShieldCellBank_Size3_Class4",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -358,7 +386,9 @@
       "thermload": 340,
       "symbol": "Int_ShieldCellBank_Size3_Class5",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -382,7 +412,9 @@
       "thermload": 410,
       "symbol": "Int_ShieldCellBank_Size4_Class1",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 2,
@@ -406,7 +438,9 @@
       "thermload": 410,
       "symbol": "Int_ShieldCellBank_Size4_Class2",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -430,7 +464,9 @@
       "thermload": 410,
       "symbol": "Int_ShieldCellBank_Size4_Class3",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -454,7 +490,9 @@
       "thermload": 410,
       "symbol": "Int_ShieldCellBank_Size4_Class4",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -478,7 +516,9 @@
       "thermload": 410,
       "symbol": "Int_ShieldCellBank_Size4_Class5",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -502,7 +542,9 @@
       "thermload": 540,
       "symbol": "Int_ShieldCellBank_Size5_Class1",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 2,
@@ -526,7 +568,9 @@
       "thermload": 540,
       "symbol": "Int_ShieldCellBank_Size5_Class2",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -550,7 +594,9 @@
       "thermload": 540,
       "symbol": "Int_ShieldCellBank_Size5_Class3",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -574,7 +620,9 @@
       "thermload": 540,
       "symbol": "Int_ShieldCellBank_Size5_Class4",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -598,7 +646,9 @@
       "thermload": 540,
       "symbol": "Int_ShieldCellBank_Size5_Class5",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 5,
@@ -622,7 +672,9 @@
       "thermload": 640,
       "symbol": "Int_ShieldCellBank_Size6_Class1",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -646,7 +698,9 @@
       "thermload": 640,
       "symbol": "Int_ShieldCellBank_Size6_Class2",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -670,7 +724,9 @@
       "thermload": 640,
       "symbol": "Int_ShieldCellBank_Size6_Class3",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 5,
@@ -694,7 +750,9 @@
       "thermload": 640,
       "symbol": "Int_ShieldCellBank_Size6_Class4",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -718,7 +776,9 @@
       "thermload": 640,
       "symbol": "Int_ShieldCellBank_Size6_Class5",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 5,
@@ -742,7 +802,9 @@
       "thermload": 720,
       "symbol": "Int_ShieldCellBank_Size7_Class1",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -766,7 +828,9 @@
       "thermload": 720,
       "symbol": "Int_ShieldCellBank_Size7_Class2",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -790,7 +854,9 @@
       "thermload": 720,
       "symbol": "Int_ShieldCellBank_Size7_Class3",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 5,
@@ -814,7 +880,9 @@
       "thermload": 720,
       "symbol": "Int_ShieldCellBank_Size7_Class4",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -838,7 +906,9 @@
       "thermload": 720,
       "symbol": "Int_ShieldCellBank_Size7_Class5",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 5,
@@ -862,7 +932,9 @@
       "thermload": 800,
       "symbol": "Int_ShieldCellBank_Size8_Class1",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 3,
@@ -886,7 +958,9 @@
       "thermload": 800,
       "symbol": "Int_ShieldCellBank_Size8_Class2",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -910,7 +984,9 @@
       "thermload": 800,
       "symbol": "Int_ShieldCellBank_Size8_Class3",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 5,
@@ -934,7 +1010,9 @@
       "thermload": 800,
       "symbol": "Int_ShieldCellBank_Size8_Class4",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -958,7 +1036,9 @@
       "thermload": 800,
       "symbol": "Int_ShieldCellBank_Size8_Class5",
       "ukName": "Shield Cell Bank",
-      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields."
+      "ukDiscript": "Device that uses pre-charged cells to rapidly repair active shields. No effect on collapsed shields.",
+      "name": "Shield Cell Bank",
+      "entitlement": ""
     }
   ]
 }

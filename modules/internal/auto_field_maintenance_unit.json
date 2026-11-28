@@ -13,8 +13,10 @@
       "rating": "E",
       "repair": 12,
       "symbol": "Int_Repairer_Size1_Class1",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 900,
@@ -29,8 +31,10 @@
       "rating": "D",
       "repair": 14.4,
       "symbol": "Int_Repairer_Size1_Class2",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 1000,
@@ -45,8 +49,10 @@
       "rating": "C",
       "repair": 20,
       "symbol": "Int_Repairer_Size1_Class3",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 1200,
@@ -61,8 +67,10 @@
       "rating": "B",
       "repair": 27.6,
       "symbol": "Int_Repairer_Size1_Class4",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 1100,
@@ -77,8 +85,10 @@
       "rating": "A",
       "repair": 30.8,
       "symbol": "Int_Repairer_Size1_Class5",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 2300,
@@ -93,8 +103,10 @@
       "rating": "E",
       "repair": 27.6,
       "symbol": "Int_Repairer_Size2_Class1",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -109,8 +121,10 @@
       "rating": "D",
       "repair": 33.6,
       "symbol": "Int_Repairer_Size2_Class2",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 2300,
@@ -125,8 +139,10 @@
       "rating": "C",
       "repair": 46,
       "symbol": "Int_Repairer_Size2_Class3",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 2800,
@@ -141,8 +157,10 @@
       "rating": "B",
       "repair": 64.4,
       "symbol": "Int_Repairer_Size2_Class4",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 2500,
@@ -157,8 +175,10 @@
       "rating": "A",
       "repair": 70,
       "symbol": "Int_Repairer_Size2_Class5",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 3600,
@@ -173,8 +193,10 @@
       "rating": "E",
       "repair": 43.2,
       "symbol": "Int_Repairer_Size3_Class1",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 3200,
@@ -189,8 +211,10 @@
       "rating": "D",
       "repair": 51.2,
       "symbol": "Int_Repairer_Size3_Class2",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 3600,
@@ -205,8 +229,10 @@
       "rating": "C",
       "repair": 72,
       "symbol": "Int_Repairer_Size3_Class3",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 4300,
@@ -221,8 +247,10 @@
       "rating": "B",
       "repair": 98.9,
       "symbol": "Int_Repairer_Size3_Class4",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 4000,
@@ -237,8 +265,10 @@
       "rating": "A",
       "repair": 112,
       "symbol": "Int_Repairer_Size3_Class5",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 4900,
@@ -253,8 +283,10 @@
       "rating": "E",
       "repair": 58.8,
       "symbol": "Int_Repairer_Size4_Class1",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 4400,
@@ -269,8 +301,10 @@
       "rating": "D",
       "repair": 70.4,
       "symbol": "Int_Repairer_Size4_Class2",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 4900,
@@ -285,8 +319,10 @@
       "rating": "C",
       "repair": 98,
       "symbol": "Int_Repairer_Size4_Class3",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 5900,
@@ -301,8 +337,10 @@
       "rating": "B",
       "repair": 135.7,
       "symbol": "Int_Repairer_Size4_Class4",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 5400,
@@ -317,8 +355,10 @@
       "rating": "A",
       "repair": 151.2,
       "symbol": "Int_Repairer_Size4_Class5",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 6100,
@@ -333,8 +373,10 @@
       "rating": "E",
       "repair": 73.2,
       "symbol": "Int_Repairer_Size5_Class1",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 5500,
@@ -349,8 +391,10 @@
       "rating": "D",
       "repair": 88,
       "symbol": "Int_Repairer_Size5_Class2",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 6100,
@@ -365,8 +409,10 @@
       "rating": "C",
       "repair": 122,
       "symbol": "Int_Repairer_Size5_Class3",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 7300,
@@ -381,8 +427,10 @@
       "rating": "B",
       "repair": 167.9,
       "symbol": "Int_Repairer_Size5_Class4",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 6700,
@@ -397,8 +445,10 @@
       "rating": "A",
       "repair": 187.6,
       "symbol": "Int_Repairer_Size5_Class5",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 7400,
@@ -413,8 +463,10 @@
       "rating": "E",
       "repair": 88.8,
       "symbol": "Int_Repairer_Size6_Class1",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 6700,
@@ -429,8 +481,10 @@
       "rating": "D",
       "repair": 107.2,
       "symbol": "Int_Repairer_Size6_Class2",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 7400,
@@ -445,8 +499,10 @@
       "rating": "C",
       "repair": 148,
       "symbol": "Int_Repairer_Size6_Class3",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 8900,
@@ -461,8 +517,10 @@
       "rating": "B",
       "repair": 204.7,
       "symbol": "Int_Repairer_Size6_Class4",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 8100,
@@ -477,8 +535,10 @@
       "rating": "A",
       "repair": 226.8,
       "symbol": "Int_Repairer_Size6_Class5",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 8700,
@@ -493,8 +553,10 @@
       "rating": "E",
       "repair": 104.4,
       "symbol": "Int_Repairer_Size7_Class1",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 7800,
@@ -509,8 +571,10 @@
       "rating": "D",
       "repair": 124.8,
       "symbol": "Int_Repairer_Size7_Class2",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 8700,
@@ -525,8 +589,10 @@
       "rating": "C",
       "repair": 174,
       "symbol": "Int_Repairer_Size7_Class3",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 10400,
@@ -541,8 +607,10 @@
       "rating": "B",
       "repair": 239.2,
       "symbol": "Int_Repairer_Size7_Class4",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 9600,
@@ -557,8 +625,10 @@
       "rating": "A",
       "repair": 268.8,
       "symbol": "Int_Repairer_Size7_Class5",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 10000,
@@ -573,8 +643,10 @@
       "rating": "E",
       "repair": 120,
       "symbol": "Int_Repairer_Size8_Class1",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 9000,
@@ -589,8 +661,10 @@
       "rating": "D",
       "repair": 144,
       "symbol": "Int_Repairer_Size8_Class2",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 10000,
@@ -605,8 +679,10 @@
       "rating": "C",
       "repair": 200,
       "symbol": "Int_Repairer_Size8_Class3",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 12000,
@@ -621,8 +697,10 @@
       "rating": "B",
       "repair": 276,
       "symbol": "Int_Repairer_Size8_Class4",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     },
     {
       "ammo": 11000,
@@ -637,8 +715,10 @@
       "rating": "A",
       "repair": 308,
       "symbol": "Int_Repairer_Size8_Class5",
-      "ukName": "AFM Unit",
-      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition."
+      "ukName": "Auto Field-Maintenance Unit",
+      "ukDiscript": "Allows in-flight repair of internal ship modules. Can restore broken modules. Requires ammunition.",
+      "name": "Auto Field-Maintenance Unit",
+      "entitlement": ""
     }
   ]
 }

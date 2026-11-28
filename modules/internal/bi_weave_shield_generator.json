@@ -24,8 +24,10 @@
       "regen": 1.8,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size1_Class3_Fast",
-      "ukName": "Bi-Weave Shield",
-      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate."
+      "ukName": "Bi-Weave Shield Generator",
+      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate.",
+      "name": "Bi-Weave Shield Generator",
+      "entitlement": ""
     },
     {
       "brokenregen": 2.4,
@@ -51,8 +53,10 @@
       "regen": 1.8,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size2_Class3_Fast",
-      "ukName": "Bi-Weave Shield",
-      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate."
+      "ukName": "Bi-Weave Shield Generator",
+      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate.",
+      "name": "Bi-Weave Shield Generator",
+      "entitlement": ""
     },
     {
       "brokenregen": 2.8,
@@ -78,8 +82,10 @@
       "regen": 1.8,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size3_Class3_Fast",
-      "ukName": "Bi-Weave Shield",
-      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate."
+      "ukName": "Bi-Weave Shield Generator",
+      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate.",
+      "name": "Bi-Weave Shield Generator",
+      "entitlement": ""
     },
     {
       "brokenregen": 3.8,
@@ -105,8 +111,10 @@
       "regen": 1.8,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size4_Class3_Fast",
-      "ukName": "Bi-Weave Shield",
-      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate."
+      "ukName": "Bi-Weave Shield Generator",
+      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate.",
+      "name": "Bi-Weave Shield Generator",
+      "entitlement": ""
     },
     {
       "brokenregen": 5.6,
@@ -132,8 +140,10 @@
       "regen": 2.2,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size5_Class3_Fast",
-      "ukName": "Bi-Weave Shield",
-      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate."
+      "ukName": "Bi-Weave Shield Generator",
+      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate.",
+      "name": "Bi-Weave Shield Generator",
+      "entitlement": ""
     },
     {
       "brokenregen": 8,
@@ -159,8 +169,10 @@
       "regen": 3.2,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size6_Class3_Fast",
-      "ukName": "Bi-Weave Shield",
-      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate."
+      "ukName": "Bi-Weave Shield Generator",
+      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate.",
+      "name": "Bi-Weave Shield Generator",
+      "entitlement": ""
     },
     {
       "brokenregen": 11,
@@ -186,8 +198,10 @@
       "regen": 4.4,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size7_Class3_Fast",
-      "ukName": "Bi-Weave Shield",
-      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate."
+      "ukName": "Bi-Weave Shield Generator",
+      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate.",
+      "name": "Bi-Weave Shield Generator",
+      "entitlement": ""
     },
     {
       "brokenregen": 14.4,
@@ -213,8 +227,10 @@
       "regen": 5.8,
       "thermres": -0.2,
       "symbol": "Int_ShieldGenerator_Size8_Class3_Fast",
-      "ukName": "Bi-Weave Shield",
-      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate."
+      "ukName": "Bi-Weave Shield Generator",
+      "ukDiscript": "An alternative shield generator that sacrifices overall shield strength for a much faster recharge rate.",
+      "name": "Bi-Weave Shield Generator",
+      "entitlement": ""
     }
   ]
 }

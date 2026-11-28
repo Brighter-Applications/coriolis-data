@@ -31,7 +31,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 0.4,
-      "symbol": "Hpt_Slugshot_Fixed_Small"
+      "symbol": "Hpt_Slugshot_Fixed_Small",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -64,7 +67,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 0.4,
-      "symbol": "Hpt_Slugshot_Gimbal_Small"
+      "symbol": "Hpt_Slugshot_Gimbal_Small",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -97,7 +103,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 0.2,
-      "symbol": "Hpt_Slugshot_Turret_Small"
+      "symbol": "Hpt_Slugshot_Turret_Small",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -130,7 +139,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 0.7,
-      "symbol": "Hpt_Slugshot_Fixed_Medium"
+      "symbol": "Hpt_Slugshot_Fixed_Medium",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -163,7 +175,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 0.8,
-      "symbol": "Hpt_Slugshot_Gimbal_Medium"
+      "symbol": "Hpt_Slugshot_Gimbal_Medium",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -196,7 +211,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 0.4,
-      "symbol": "Hpt_Slugshot_Turret_Medium"
+      "symbol": "Hpt_Slugshot_Turret_Medium",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -229,7 +247,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 1.1,
-      "symbol": "Hpt_Slugshot_Fixed_Large"
+      "symbol": "Hpt_Slugshot_Fixed_Large",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -262,7 +283,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 1.4,
-      "symbol": "Hpt_Slugshot_Gimbal_Large"
+      "symbol": "Hpt_Slugshot_Gimbal_Large",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -295,7 +319,10 @@
       "roundspershot": 12,
       "shotspeed": 667,
       "thermload": 0.7,
-      "symbol": "Hpt_Slugshot_Turret_Large"
+      "symbol": "Hpt_Slugshot_Turret_Large",
+      "name": "Fragment Cannon",
+      "ukName": "Fragment Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 180,
@@ -332,7 +359,9 @@
       "roundspershot": 12,
       "shotspeed": 1000,
       "thermload": 1.1,
-      "symbol": "Hpt_Slugshot_Fixed_Large_Range"
+      "symbol": "Hpt_Slugshot_Fixed_Large_Range",
+      "ukName": "Pacifier Frag-Cannon",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200140"
     },
     {
       "ammo": 192,

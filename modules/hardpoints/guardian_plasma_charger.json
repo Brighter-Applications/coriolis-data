@@ -33,7 +33,10 @@
       "reload": 3,
       "shotspeed": 1200,
       "thermload": 4.21,
-      "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Small"
+      "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Small",
+      "name": "Guardian Plasma Charger",
+      "ukName": "Guardian Plasma Charger",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_PLASMA_FIXED_SMALL"
     },
     {
       "experimental": true,
@@ -68,7 +71,10 @@
       "reload": 3,
       "shotspeed": 1200,
       "thermload": 5.01,
-      "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Small"
+      "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Small",
+      "name": "Guardian Plasma Charger",
+      "ukName": "Guardian Plasma Charger",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_PLASMA_TURRET_SMALL"
     },
     {
       "experimental": true,
@@ -103,7 +109,10 @@
       "reload": 3,
       "shotspeed": 1200,
       "thermload": 5.21,
-      "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Medium"
+      "symbol": "Hpt_Guardian_PlasmaLauncher_Fixed_Medium",
+      "name": "Guardian Plasma Charger",
+      "ukName": "Guardian Plasma Charger",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_PLASMA_FIXED_MEDIUM"
     },
     {
       "experimental": true,
@@ -138,7 +147,10 @@
       "reload": 3,
       "shotspeed": 1200,
       "thermload": 5.8,
-      "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Medium"
+      "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Medium",
+      "name": "Guardian Plasma Charger",
+      "ukName": "Guardian Plasma Charger",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_PLASMA_TURRET_MEDIUM"
     },
     {
       "experimental": true,
@@ -173,7 +185,10 @@
         "A": 0.5,
         "AX": 0.5
       },
-      "falloff": 1000
+      "falloff": 1000,
+      "name": "Guardian Plasma Charger",
+      "ukName": "Guardian Plasma Charger",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_PLASMA_FIXED_LARGE"
     },
     {
       "experimental": true,
@@ -208,7 +223,10 @@
       "reload": 3,
       "shotspeed": 1200,
       "thermload": 6.4,
-      "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Large"
+      "symbol": "Hpt_Guardian_PlasmaLauncher_Turret_Large",
+      "name": "Guardian Plasma Charger",
+      "ukName": "Guardian Plasma Charger",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_PLASMA_TURRET_LARGE"
     },
     {
       "experimental": true,
@@ -235,7 +253,10 @@
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": false,
-        "blueprints": ["Weapon_Overcharged", "Weapon_Focused"],
+        "blueprints": [
+          "Weapon_Overcharged",
+          "Weapon_Focused"
+        ],
         "grade": 1,
         "experimentalEffects": [],
         "canApplyExperimental": false,
@@ -285,7 +306,10 @@
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": false,
-        "blueprints": ["Weapon_Overcharged", "Weapon_Focused"],
+        "blueprints": [
+          "Weapon_Overcharged",
+          "Weapon_Focused"
+        ],
         "grade": 1,
         "experimentalEffects": [],
         "canApplyExperimental": false,

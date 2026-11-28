@@ -29,7 +29,10 @@
       "range": 3000,
       "rating": "B",
       "thermload": 3.6,
-      "symbol": "Hpt_Mining_SeismChrgWarhd_Turret_Medium"
+      "symbol": "Hpt_Mining_SeismChrgWarhd_Turret_Medium",
+      "name": "Seismic Charge Launcher",
+      "ukName": "Seismic Charge Launcher",
+      "entitlement": ""
     },
     {
       "breachdmg": 3,
@@ -60,7 +63,10 @@
       "range": 3000,
       "rating": "B",
       "thermload": 3.6,
-      "symbol": "Hpt_Mining_SeismChrgWarhd_Fixed_Medium"
+      "symbol": "Hpt_Mining_SeismChrgWarhd_Fixed_Medium",
+      "name": "Seismic Charge Launcher",
+      "ukName": "Seismic Charge Launcher",
+      "entitlement": ""
     }
   ]
 }

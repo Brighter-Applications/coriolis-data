@@ -20,7 +20,9 @@
       "symbol": "Int_Engine_Size8_Class1",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -42,7 +44,9 @@
       "symbol": "Int_Engine_Size8_Class2",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -64,7 +68,9 @@
       "symbol": "Int_Engine_Size8_Class3",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -86,7 +92,9 @@
       "symbol": "Int_Engine_Size8_Class4",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -108,7 +116,9 @@
       "symbol": "Int_Engine_Size8_Class5",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -130,7 +140,9 @@
       "symbol": "Int_Engine_Size7_Class1",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -152,7 +164,9 @@
       "symbol": "Int_Engine_Size7_Class2",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -174,7 +188,9 @@
       "symbol": "Int_Engine_Size7_Class3",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -196,7 +212,9 @@
       "symbol": "Int_Engine_Size7_Class4",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -218,7 +236,9 @@
       "symbol": "Int_Engine_Size7_Class5",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -240,8 +260,9 @@
       "name": "MkII Gravity Optimised Thrusters",
       "symbol": "Int_Engine_Size7_Class5_GravityOptimised_MkII",
       "thermload": 1.3,
-      "ukName": "MkII Gravity Optimised Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukName": "Mk II Gravity Optimised Thrusters",
+      "ukDiscript": "Normal-space propulsion system. ",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -263,7 +284,9 @@
       "symbol": "Int_Engine_Size6_Class1",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -285,7 +308,9 @@
       "symbol": "Int_Engine_Size6_Class2",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -307,7 +332,9 @@
       "symbol": "Int_Engine_Size6_Class3",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -329,7 +356,9 @@
       "symbol": "Int_Engine_Size6_Class4",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -351,7 +380,9 @@
       "symbol": "Int_Engine_Size6_Class5",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -373,7 +404,9 @@
       "symbol": "Int_Engine_Size5_Class1",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -395,7 +428,9 @@
       "symbol": "Int_Engine_Size5_Class2",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -417,7 +452,9 @@
       "symbol": "Int_Engine_Size5_Class3",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -439,7 +476,9 @@
       "symbol": "Int_Engine_Size5_Class4",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -461,7 +500,9 @@
       "symbol": "Int_Engine_Size5_Class5",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -483,8 +524,9 @@
       "name": "MkII Agile Boost Thrusters",
       "symbol": "Int_MkIIAgileBoost_Engine_Size5_Class5",
       "thermload": 1.3,
-      "ukName": "MkII Agile Boost Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukName": "Mk II Agile Boost Thrusters",
+      "ukDiscript": "Normal-space propulsion system. ",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -506,7 +548,9 @@
       "symbol": "Int_Engine_Size4_Class1",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -528,7 +572,9 @@
       "symbol": "Int_Engine_Size4_Class2",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -550,7 +596,9 @@
       "symbol": "Int_Engine_Size4_Class3",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -572,7 +620,9 @@
       "symbol": "Int_Engine_Size4_Class4",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -594,7 +644,9 @@
       "symbol": "Int_Engine_Size4_Class5",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -616,7 +668,9 @@
       "symbol": "Int_Engine_Size3_Class1",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -638,7 +692,9 @@
       "symbol": "Int_Engine_Size3_Class2",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -660,7 +716,9 @@
       "symbol": "Int_Engine_Size3_Class3",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -682,7 +740,9 @@
       "symbol": "Int_Engine_Size3_Class4",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -704,7 +764,9 @@
       "symbol": "Int_Engine_Size3_Class5",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -726,7 +788,9 @@
       "symbol": "Int_Engine_Size2_Class1",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -748,7 +812,9 @@
       "symbol": "Int_Engine_Size2_Class2",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -770,7 +836,9 @@
       "symbol": "Int_Engine_Size2_Class3",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -792,7 +860,9 @@
       "symbol": "Int_Engine_Size2_Class4",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -814,7 +884,9 @@
       "symbol": "Int_Engine_Size2_Class5",
       "thermload": 1.3,
       "ukName": "Thrusters",
-      "ukDiscript": "Normal-space propulsion system. "
+      "ukDiscript": "Normal-space propulsion system. ",
+      "name": "Thrusters",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -845,8 +917,9 @@
       "rating": "A",
       "symbol": "Int_Engine_Size3_Class5_Fast",
       "thermload": 1.3,
-      "ukName": "Thrusters",
-      "ukDiscript": "Enhanced performance normal-space propulsion system."
+      "ukName": "Enhanced Performance Thrusters",
+      "ukDiscript": "Enhanced performance normal-space propulsion system.",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -877,8 +950,9 @@
       "rating": "A",
       "symbol": "Int_Engine_Size2_Class5_Fast",
       "thermload": 2,
-      "ukName": "Thrusters",
-      "ukDiscript": "Enhanced performance normal-space propulsion system."
+      "ukName": "Enhanced Performance Thrusters",
+      "ukDiscript": "Enhanced performance normal-space propulsion system.",
+      "entitlement": ""
     },
     {
       "class": 2,

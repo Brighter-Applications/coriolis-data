@@ -13,8 +13,9 @@
       "proberadius": 0.2,
       "rating": "I",
       "symbol": "Int_DetailedSurfaceScanner_Tiny",
-      "ukName": "Surface Scanner",
-      "ukDiscript": "Advanced stellar body scanner used during exploration."
+      "ukName": "Detailed Surface Scanner",
+      "ukDiscript": "Advanced stellar body scanner used during exploration.",
+      "entitlement": ""
     },
     {
       "class": 1,

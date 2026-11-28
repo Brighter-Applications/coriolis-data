@@ -27,7 +27,10 @@
       "symbol": "Hpt_FlechetteLauncher_Fixed_Medium",
       "damagedist": {
         "K": 1
-      }
+      },
+      "name": "Remote Release Flechette Launcher",
+      "ukName": "Remote Release Flechette Launcher",
+      "entitlement": "ELITE_HORIZONS_V_FLECHETTE_FIXED_MEDIUM"
     },
     {
       "rating": "B",
@@ -56,7 +59,10 @@
       "symbol": "Hpt_FlechetteLauncher_Turret_Medium",
       "damagedist": {
         "K": 1
-      }
+      },
+      "name": "Remote Release Flechette Launcher",
+      "ukName": "Remote Release Flechette Launcher",
+      "entitlement": "ELITE_HORIZONS_V_FLECHETTE_TURRET_MEDIUM"
     }
   ]
 }

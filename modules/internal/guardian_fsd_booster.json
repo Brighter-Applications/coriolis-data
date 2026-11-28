@@ -14,7 +14,9 @@
       "rating": "H",
       "symbol": "Int_GuardianFSDBooster_Size1",
       "ukName": "Guardian FSD Booster",
-      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency."
+      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency.",
+      "name": "Guardian Frame Shift Drive Booster",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_FSDBOOSTER"
     },
     {
       "jumpboost": 6,
@@ -30,7 +32,9 @@
       "rating": "H",
       "symbol": "Int_GuardianFSDBooster_Size2",
       "ukName": "Guardian FSD Booster",
-      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency."
+      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency.",
+      "name": "Guardian Frame Shift Drive Booster",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_FSDBOOSTER"
     },
     {
       "jumpboost": 7.75,
@@ -46,7 +50,9 @@
       "rating": "H",
       "symbol": "Int_GuardianFSDBooster_Size3",
       "ukName": "Guardian FSD Booster",
-      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency."
+      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency.",
+      "name": "Guardian Frame Shift Drive Booster",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_FSDBOOSTER"
     },
     {
       "jumpboost": 9.25,
@@ -62,7 +68,9 @@
       "rating": "H",
       "symbol": "Int_GuardianFSDBooster_Size4",
       "ukName": "Guardian FSD Booster",
-      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency."
+      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency.",
+      "name": "Guardian Frame Shift Drive Booster",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_FSDBOOSTER"
     },
     {
       "jumpboost": 10.5,
@@ -78,7 +86,9 @@
       "rating": "H",
       "symbol": "Int_GuardianFSDBooster_Size5",
       "ukName": "Guardian FSD Booster",
-      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency."
+      "ukDiscript": "Used to boost the output of Frame Shift Drives, but at the cost of overall fuel efficiency.",
+      "name": "Guardian Frame Shift Drive Booster",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_FSDBOOSTER"
     }
   ]
 }

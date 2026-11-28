@@ -16,7 +16,9 @@
       "boot": 2,
       "scantime": 10,
       "angle": 23,
-      "symbol": "Hpt_XenoScanner_Basic_Tiny"
+      "symbol": "Hpt_XenoScanner_Basic_Tiny",
+      "ukName": "Xeno Scanner",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "class": 0,
@@ -33,7 +35,9 @@
       "boot": 2,
       "scantime": 10,
       "angle": 23,
-      "symbol": "Hpt_XenoScannerMk2_Basic_Tiny"
+      "symbol": "Hpt_XenoScannerMk2_Basic_Tiny",
+      "ukName": "Enhanced Xeno Scanner",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "class": 0,
@@ -50,7 +54,9 @@
       "boot": 2,
       "scantime": 10,
       "angle": 23,
-      "symbol": "Hpt_XenoScanner_Advanced_Tiny"
+      "symbol": "Hpt_XenoScanner_Advanced_Tiny",
+      "ukName": "Pulse Wave Xeno Scanner",
+      "entitlement": ""
     }
   ]
 }

@@ -13,7 +13,9 @@
       "symbol": "Int_CargoRack_Size1_Class1",
       "ukName": "Cargo Rack",
       "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
-      "engineering": false
+      "engineering": false,
+      "name": "Cargo Rack",
+      "entitlement": ""
     },
     {
       "cargo": 4,
@@ -28,7 +30,9 @@
       "symbol": "Int_CargoRack_Size2_Class1",
       "ukName": "Cargo Rack",
       "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
-      "engineering": false
+      "engineering": false,
+      "name": "Cargo Rack",
+      "entitlement": ""
     },
     {
       "cargo": 8,
@@ -43,7 +47,9 @@
       "symbol": "Int_CargoRack_Size3_Class1",
       "ukName": "Cargo Rack",
       "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
-      "engineering": false
+      "engineering": false,
+      "name": "Cargo Rack",
+      "entitlement": ""
     },
     {
       "cargo": 16,
@@ -58,7 +64,9 @@
       "symbol": "Int_CargoRack_Size4_Class1",
       "ukName": "Cargo Rack",
       "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
-      "engineering": false
+      "engineering": false,
+      "name": "Cargo Rack",
+      "entitlement": ""
     },
     {
       "cargo": 32,
@@ -73,7 +81,9 @@
       "symbol": "Int_CargoRack_Size5_Class1",
       "ukName": "Cargo Rack",
       "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
-      "engineering": false
+      "engineering": false,
+      "name": "Cargo Rack",
+      "entitlement": ""
     },
     {
       "cargo": 64,
@@ -88,7 +98,9 @@
       "symbol": "Int_CargoRack_Size6_Class1",
       "ukName": "Cargo Rack",
       "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
-      "engineering": false
+      "engineering": false,
+      "name": "Cargo Rack",
+      "entitlement": ""
     },
     {
       "cargo": 128,
@@ -103,7 +115,9 @@
       "symbol": "Int_CargoRack_Size7_Class1",
       "ukName": "Cargo Rack",
       "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
-      "engineering": false
+      "engineering": false,
+      "name": "Cargo Rack",
+      "entitlement": ""
     },
     {
       "cargo": 256,
@@ -118,7 +132,9 @@
       "symbol": "Int_CargoRack_Size8_Class1",
       "ukName": "Cargo Rack",
       "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
-      "engineering": false
+      "engineering": false,
+      "name": "Cargo Rack",
+      "entitlement": ""
     },
     {
       "cargo": 1,
@@ -134,7 +150,8 @@
       "symbol": "Int_CorrosionProofCargoRack_Size1_Class1",
       "ukName": "Corrosion Resistant Cargo Rack",
       "ukDiscript": "Specialised storage rack for use in automated cargo transfer system that can resist the effects of corrosive cargo.",
-      "engineering": false
+      "engineering": false,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "cargo": 2,
@@ -150,7 +167,8 @@
       "symbol": "Int_CorrosionProofCargoRack_Size1_Class2",
       "ukName": "Corrosion Resistant Cargo Rack",
       "ukDiscript": "Specialised storage rack for use in automated cargo transfer system that can resist the effects of corrosive cargo.",
-      "engineering": false
+      "engineering": false,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "cargo": 16,
@@ -166,7 +184,8 @@
       "symbol": "Int_CorrosionProofCargoRack_Size4_Class1",
       "ukName": "Corrosion Resistant Cargo Rack",
       "ukDiscript": "Specialised storage rack for use in automated cargo transfer system that can resist the effects of corrosive cargo.",
-      "engineering": false
+      "engineering": false,
+      "entitlement": "ELITE_HORIZONS_V_CORROSIONCARGO_SIZE4"
     },
     {
       "cargo": 32,
@@ -181,7 +200,8 @@
       "symbol": "Int_CorrosionProofCargoRack_Size5_Class1",
       "ukName": "Corrosion Resistant Cargo Rack",
       "ukDiscript": "Specialised storage rack for use in automated cargo transfer system that can resist the effects of corrosive cargo.",
-      "engineering": false
+      "engineering": false,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "cargo": 64,
@@ -196,7 +216,8 @@
       "symbol": "Int_CorrosionProofCargoRack_Size6_Class1",
       "ukName": "Corrosion Resistant Cargo Rack",
       "ukDiscript": "Specialised storage rack for use in automated cargo transfer system that can resist the effects of corrosive cargo.",
-      "engineering": false
+      "engineering": false,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "cargo": 32,
@@ -219,9 +240,10 @@
       },
       "mass": 0,
       "symbol": "Int_CargoRack_Size5_Class1",
-      "name": "Expanded Capacity Cargo Rack",
-      "ukName": "Expanded Capacity Cargo Rack",
-      "ukDiscript": "Standardised storage rack for use in automated cargo transfer system."
+      "name": "Cargo Rack",
+      "ukName": "Cargo Rack",
+      "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
+      "entitlement": ""
     },
     {
       "cargo": 64,
@@ -244,9 +266,10 @@
       },
       "mass": 0,
       "symbol": "Int_CargoRack_Size6_Class1",
-      "name": "Expanded Capacity Cargo Rack",
-      "ukName": "Expanded Capacity Cargo Rack",
-      "ukDiscript": "Standardised storage rack for use in automated cargo transfer system."
+      "name": "Cargo Rack",
+      "ukName": "Cargo Rack",
+      "ukDiscript": "Standardised storage rack for use in automated cargo transfer system.",
+      "entitlement": ""
     },
     {
       "cargo": 32,

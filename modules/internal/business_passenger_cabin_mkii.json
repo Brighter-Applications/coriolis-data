@@ -10,9 +10,11 @@
       "passengers": 4,
       "ship": "lynx_highliner",
       "rating": "C",
-      "symbol": "Int_MKII_PassengerCabin_Size3_Class2",
-      "ukName": "MKII BC Passenger Cabin",
-      "ukDiscript": "MKII Business Class Passenger Cabin."
+      "symbol": "Int_MkII_PassengerCabin_Size3_Class2",
+      "ukName": "MkII Business Class Passenger Cabin",
+      "ukDiscript": "MKII Business Class Passenger Cabin.",
+      "name": "Mk II Bus Class Passenger Cabin",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -24,9 +26,11 @@
       "passengers": 9,
       "ship": "lynx_highliner",
       "rating": "C",
-      "symbol": "Int_MKII_PassengerCabin_Size4_Class2",
-      "ukName": "MKII BC Passenger Cabin",
-      "ukDiscript": "MKII Business Class Passenger Cabin."
+      "symbol": "Int_MkII_PassengerCabin_Size4_Class2",
+      "ukName": "MkII Business Class Passenger Cabin",
+      "ukDiscript": "MKII Business Class Passenger Cabin.",
+      "name": "Mk II Bus Class Passenger Cabin",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -38,9 +42,11 @@
       "passengers": 15,
       "ship": "lynx_highliner",
       "rating": "C",
-      "symbol": "Int_MKII_PassengerCabin_Size5_Class2",
-      "ukName": "MKII BC Passenger Cabin",
-      "ukDiscript": "MKII Business Class Passenger Cabin."
+      "symbol": "Int_MkII_PassengerCabin_Size5_Class2",
+      "ukName": "MkII Business Class Passenger Cabin",
+      "ukDiscript": "MKII Business Class Passenger Cabin.",
+      "name": "Mk II Bus Class Passenger Cabin",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -52,9 +58,11 @@
       "passengers": 24,
       "ship": "lynx_highliner",
       "rating": "C",
-      "symbol": "Int_MKII_PassengerCabin_Size6_Class2",
-      "ukName": "MKII BC Passenger Cabin",
-      "ukDiscript": "MKII Business Class Passenger Cabin."
+      "symbol": "Int_MkII_PassengerCabin_Size6_Class2",
+      "ukName": "MkII Business Class Passenger Cabin",
+      "ukDiscript": "MKII Business Class Passenger Cabin.",
+      "name": "Mk II Bus Class Passenger Cabin",
+      "entitlement": ""
     }
   ]
 }

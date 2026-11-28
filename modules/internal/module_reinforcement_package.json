@@ -12,8 +12,10 @@
       "protection": 0.3,
       "rating": "E",
       "symbol": "Int_ModuleReinforcement_Size1_Class1",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -27,8 +29,10 @@
       "protection": 0.6,
       "rating": "D",
       "symbol": "Int_ModuleReinforcement_Size1_Class2",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -42,8 +46,10 @@
       "protection": 0.3,
       "rating": "E",
       "symbol": "Int_ModuleReinforcement_Size2_Class1",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -57,8 +63,10 @@
       "protection": 0.6,
       "rating": "D",
       "symbol": "Int_ModuleReinforcement_Size2_Class2",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -72,8 +80,10 @@
       "protection": 0.3,
       "rating": "E",
       "symbol": "Int_ModuleReinforcement_Size3_Class1",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -87,8 +97,10 @@
       "protection": 0.6,
       "rating": "D",
       "symbol": "Int_ModuleReinforcement_Size3_Class2",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -102,8 +114,10 @@
       "protection": 0.3,
       "rating": "E",
       "symbol": "Int_ModuleReinforcement_Size4_Class1",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -117,8 +131,10 @@
       "protection": 0.6,
       "rating": "D",
       "symbol": "Int_ModuleReinforcement_Size4_Class2",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -132,8 +148,10 @@
       "protection": 0.3,
       "rating": "E",
       "symbol": "Int_ModuleReinforcement_Size5_Class1",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has high damage capacity but low absorption of module damage. I.e. it can absorb a small proportion of module damage each time over a long period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -147,8 +165,10 @@
       "protection": 0.6,
       "rating": "D",
       "symbol": "Int_ModuleReinforcement_Size5_Class2",
-      "ukName": "Module Reinforcement",
-      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity."
+      "ukName": "Module Reinforcement Package",
+      "ukDiscript": "Protects modules against weapons fire that penetrates the hull. This version of the module has low damage capacity but high absorption of module damage. I.e. it can absorb a large proportion of module damage each time over a short period before running out of damage capacity.",
+      "name": "Module Reinforcement Package",
+      "entitlement": ""
     },
     {
       "class": 5,

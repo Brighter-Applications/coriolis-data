@@ -11,8 +11,10 @@
       "passengers": 4,
       "rating": "B",
       "symbol": "Int_PassengerCabin_Size5_Class4",
-      "ukName": "LC Passenger Cabin",
-      "ukDiscript": "Luxury Class Passenger Cabin."
+      "ukName": "Luxury Class Passenger Cabin",
+      "ukDiscript": "Luxury Class Passenger Cabin.",
+      "name": "Luxury Passenger Cabin",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -25,8 +27,10 @@
       "passengers": 8,
       "rating": "B",
       "symbol": "Int_PassengerCabin_Size6_Class4",
-      "ukName": "LC Passenger Cabin",
-      "ukDiscript": "Luxury Class Passenger Cabin."
+      "ukName": "Luxury Class Passenger Cabin",
+      "ukDiscript": "Luxury Class Passenger Cabin.",
+      "name": "Luxury Passenger Cabin",
+      "entitlement": ""
     }
   ]
 }

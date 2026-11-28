@@ -30,7 +30,10 @@
       "range": 3000,
       "rating": "B",
       "thermload": 2.9,
-      "symbol": "Hpt_Mining_SubSurfDispMisle_Fixed_Medium"
+      "symbol": "Hpt_Mining_SubSurfDispMisle_Fixed_Medium",
+      "name": "Sub-Surface Displacement Missile",
+      "ukName": "Sub-Surface Displacement Missile",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.5,
@@ -62,7 +65,10 @@
       "range": 3000,
       "rating": "B",
       "thermload": 2.9,
-      "symbol": "Hpt_Mining_Subsurfdispmisle_Turret_Medium"
+      "symbol": "Hpt_Mining_SubSurfDispMisle_Turret_Medium",
+      "name": "Sub-Surface Displacement Missile",
+      "ukName": "Sub-Surface Displacement Missile",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.5,
@@ -94,7 +100,10 @@
       "range": 3000,
       "rating": "B",
       "thermload": 2.2,
-      "symbol": "Hpt_Mining_SubSurfDispMisle_Fixed_Small"
+      "symbol": "Hpt_Mining_SubSurfDispMisle_Fixed_Small",
+      "name": "Sub-Surface Displacement Missile",
+      "ukName": "Sub-Surface Displacement Missile",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.5,
@@ -126,7 +135,10 @@
       "range": 3000,
       "rating": "B",
       "thermload": 2.2,
-      "symbol": "Hpt_Mining_Subsurfdispmisle_Turret_Small"
+      "symbol": "Hpt_Mining_SubSurfDispMisle_Turret_Small",
+      "name": "Sub-Surface Displacement Missile",
+      "ukName": "Sub-Surface Displacement Missile",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.5,
@@ -156,7 +168,9 @@
       "power": 1,
       "rating": "B",
       "thermload": 2.9,
-      "symbol": "Hpt_Human_Extraction_Fixed_Medium"
+      "symbol": "Hpt_Human_Extraction_Fixed_Medium",
+      "ukName": "Sub-Surface Extraction Missile",
+      "entitlement": ""
     }
   ]
 }

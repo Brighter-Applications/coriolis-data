@@ -12,8 +12,9 @@
       "power": 0.39,
       "rating": "E",
       "symbol": "Int_DockingComputer_Standard",
-      "ukName": "Docking Computer",
-      "ukDiscript": "Allows assisted docking sequence at all starports and outposts."
+      "ukName": "Standard Docking Computer",
+      "ukDiscript": "Allows assisted docking sequence at all starports and outposts.",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -28,7 +29,8 @@
       "rating": "E",
       "symbol": "Int_DockingComputer_Advanced",
       "ukName": "Advanced Docking Computer",
-      "ukDiscript": "Allows assisted docking and launch at all starports and outposts."
+      "ukDiscript": "Allows assisted docking and launch at all starports and outposts.",
+      "entitlement": ""
     }
   ]
 }

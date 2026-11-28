@@ -24,7 +24,10 @@
       "range": 3000,
       "rating": "E",
       "thermload": 3.5,
-      "symbol": "Hpt_BeamLaser_Fixed_Small"
+      "symbol": "Hpt_BeamLaser_Fixed_Small",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 6.1,
@@ -50,7 +53,10 @@
       "range": 3000,
       "rating": "E",
       "thermload": 3.6,
-      "symbol": "Hpt_BeamLaser_Gimbal_Small"
+      "symbol": "Hpt_BeamLaser_Gimbal_Small",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 4.3,
@@ -78,7 +84,10 @@
       "range": 3000,
       "rating": "F",
       "thermload": 2.4,
-      "symbol": "Hpt_BeamLaser_Turret_Small"
+      "symbol": "Hpt_BeamLaser_Turret_Small",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 3.9,
@@ -108,7 +117,9 @@
       "range": 3000,
       "rating": "E",
       "thermload": 2.7,
-      "symbol": "Hpt_BeamLaser_Fixed_Small_Heat"
+      "symbol": "Hpt_BeamLaser_Fixed_Small_Heat",
+      "ukName": "Retributor Beam Laser",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200060"
     },
     {
       "breachdmg": 12.8,
@@ -134,7 +145,10 @@
       "range": 3000,
       "rating": "D",
       "thermload": 5.1,
-      "symbol": "Hpt_BeamLaser_Fixed_Medium"
+      "symbol": "Hpt_BeamLaser_Fixed_Medium",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 10,
@@ -160,7 +174,10 @@
       "range": 3000,
       "rating": "D",
       "thermload": 5.3,
-      "symbol": "Hpt_BeamLaser_Gimbal_Medium"
+      "symbol": "Hpt_BeamLaser_Gimbal_Medium",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 7.1,
@@ -186,7 +203,10 @@
       "range": 3000,
       "rating": "E",
       "thermload": 3.5,
-      "symbol": "Hpt_BeamLaser_Turret_Medium"
+      "symbol": "Hpt_BeamLaser_Turret_Medium",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 20.6,
@@ -212,7 +232,10 @@
       "range": 3000,
       "rating": "C",
       "thermload": 7.2,
-      "symbol": "Hpt_BeamLaser_Fixed_Large"
+      "symbol": "Hpt_BeamLaser_Fixed_Large",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 16.2,
@@ -238,7 +261,10 @@
       "range": 3000,
       "rating": "C",
       "thermload": 7.6,
-      "symbol": "Hpt_BeamLaser_Gimbal_Large"
+      "symbol": "Hpt_BeamLaser_Gimbal_Large",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 11.5,
@@ -264,7 +290,10 @@
       "range": 3000,
       "rating": "D",
       "thermload": 5.1,
-      "symbol": "Hpt_BeamLaser_Turret_Large"
+      "symbol": "Hpt_BeamLaser_Turret_Large",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 33.1,
@@ -290,7 +319,10 @@
       "range": 3000,
       "rating": "A",
       "thermload": 9.9,
-      "symbol": "Hpt_BeamLaser_Fixed_Huge"
+      "symbol": "Hpt_BeamLaser_Fixed_Huge",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 26.1,
@@ -316,7 +348,10 @@
       "range": 3000,
       "rating": "A",
       "thermload": 10.6,
-      "symbol": "Hpt_BeamLaser_Gimbal_Huge"
+      "symbol": "Hpt_BeamLaser_Gimbal_Huge",
+      "name": "Beam Laser",
+      "ukName": "Beam Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 33.1,
@@ -353,7 +388,9 @@
       "range": 3000,
       "rating": "A",
       "thermload": 9.9,
-      "symbol": "Hpt_BeamLaser_Fixed_Huge"
+      "symbol": "Hpt_BeamLaser_Fixed_Huge",
+      "ukName": "Overloaded Beam Laser",
+      "entitlement": ""
     }
   ]
 }

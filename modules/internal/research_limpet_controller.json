@@ -14,7 +14,10 @@
       "range": 2,
       "symbol": "Int_DroneControl_UnkVesselResearch",
       "time": 300,
-      "integrity": 20
+      "integrity": 20,
+      "name": "Research Limpet Controller",
+      "ukName": "Research Limpet Controller",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     }
   ]
 }

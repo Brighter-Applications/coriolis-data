@@ -28,7 +28,10 @@
       "symbol": "Hpt_CausticMissile_Fixed_Medium",
       "damagedist": {
         "E": 1
-      }
+      },
+      "name": "Enzyme Missile Rack",
+      "ukName": "Enzyme Missile Rack",
+      "entitlement": "ELITE_HORIZONS_V_CAUSTIC_MEDIUM"
     },
     {
       "experimental": true,

@@ -16,7 +16,7 @@
       "distdraw": 0,
       "edID": 128049500,
       "eddbID": 880,
-      "fireint": 1.0,
+      "fireint": 1,
       "grp": "nl",
       "id": "2j",
       "integrity": 40,
@@ -27,7 +27,10 @@
       "rating": "I",
       "reload": 2,
       "thermload": 5,
-      "symbol": "Hpt_MineLauncher_Fixed_Small"
+      "symbol": "Hpt_MineLauncher_Fixed_Small",
+      "name": "Mine Launcher",
+      "ukName": "Mine Launcher",
+      "entitlement": ""
     },
     {
       "ammo": 36,
@@ -57,7 +60,9 @@
       "rating": "I",
       "reload": 2,
       "thermload": 5,
-      "symbol": "Hpt_MineLauncher_Fixed_Small_Impulse"
+      "symbol": "Hpt_MineLauncher_Fixed_Small_Impulse",
+      "ukName": "Shock Mine Launcher",
+      "entitlement": ""
     },
     {
       "ammo": 72,
@@ -86,7 +91,10 @@
       "rating": "I",
       "reload": 6.6,
       "thermload": 7.5,
-      "symbol": "Hpt_MineLauncher_Fixed_Medium"
+      "symbol": "Hpt_MineLauncher_Fixed_Medium",
+      "name": "Mine Launcher",
+      "ukName": "Mine Launcher",
+      "entitlement": ""
     }
   ]
 }

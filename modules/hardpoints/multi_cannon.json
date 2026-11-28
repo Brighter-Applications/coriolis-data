@@ -29,7 +29,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.09,
-      "symbol": "Hpt_MultiCannon_Fixed_Small"
+      "symbol": "Hpt_MultiCannon_Fixed_Small",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -60,7 +63,10 @@
       "reload": 5,
       "shotspeed": 1600,
       "thermload": 0.1,
-      "symbol": "Hpt_MultiCannon_Gimbal_Small"
+      "symbol": "Hpt_MultiCannon_Gimbal_Small",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -91,7 +97,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.04,
-      "symbol": "Hpt_MultiCannon_Turret_Small"
+      "symbol": "Hpt_MultiCannon_Turret_Small",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 1000,
@@ -126,7 +135,9 @@
       "reload": 4,
       "shotspeed": 1800,
       "thermload": 0.2,
-      "symbol": "Hpt_MultiCannon_Fixed_Small_Strong"
+      "symbol": "Hpt_MultiCannon_Fixed_Small_Strong",
+      "ukName": "Enforcer Cannon",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200090"
     },
     {
       "ammo": 2100,
@@ -157,7 +168,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.18,
-      "symbol": "Hpt_MultiCannon_Fixed_Medium"
+      "symbol": "Hpt_MultiCannon_Fixed_Medium",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -188,7 +202,10 @@
       "reload": 5,
       "shotspeed": 1600,
       "thermload": 0.2,
-      "symbol": "Hpt_MultiCannon_Gimbal_Medium"
+      "symbol": "Hpt_MultiCannon_Gimbal_Medium",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -219,7 +236,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.09,
-      "symbol": "Hpt_MultiCannon_Turret_Medium"
+      "symbol": "Hpt_MultiCannon_Turret_Medium",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -250,7 +270,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.28,
-      "symbol": "Hpt_MultiCannon_Fixed_Large"
+      "symbol": "Hpt_MultiCannon_Fixed_Large",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -281,7 +304,10 @@
       "reload": 5,
       "shotspeed": 1600,
       "thermload": 0.34,
-      "symbol": "Hpt_MultiCannon_Gimbal_Large"
+      "symbol": "Hpt_MultiCannon_Gimbal_Large",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -312,7 +338,10 @@
       "reload": 4,
       "shotspeed": 1600,
       "thermload": 0.2,
-      "symbol": "Hpt_MultiCannon_Turret_Large"
+      "symbol": "Hpt_MultiCannon_Turret_Large",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "ammo": 2100,
@@ -344,7 +373,10 @@
       "roundspershot": 2,
       "shotspeed": 1600,
       "thermload": 0.39,
-      "symbol": "Hpt_MultiCannon_Fixed_Huge"
+      "symbol": "Hpt_MultiCannon_Fixed_Huge",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 2100,
@@ -376,7 +408,10 @@
       "roundspershot": 2,
       "shotspeed": 1600,
       "thermload": 0.51,
-      "symbol": "Hpt_MultiCannon_Gimbal_Huge"
+      "symbol": "Hpt_MultiCannon_Gimbal_Huge",
+      "name": "Multi-Cannon",
+      "ukName": "Multi-Cannon",
+      "entitlement": ""
     },
     {
       "ammo": 4706,

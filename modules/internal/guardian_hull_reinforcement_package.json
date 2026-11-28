@@ -17,7 +17,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size1_Class2",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "E",
@@ -36,7 +38,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size1_Class1",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "D",
@@ -55,7 +59,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size2_Class2",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "E",
@@ -74,7 +80,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size2_Class1",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "D",
@@ -93,7 +101,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size3_Class2",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "E",
@@ -112,7 +122,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size3_Class1",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "D",
@@ -131,7 +143,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size4_Class2",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "E",
@@ -150,7 +164,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size4_Class1",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "D",
@@ -169,7 +185,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size5_Class2",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     },
     {
       "rating": "E",
@@ -188,7 +206,9 @@
       "symbol": "Int_GuardianHullReinforcement_Size5_Class1",
       "grp": "ghrp",
       "ukName": "Guardian Hull Reinforcement",
-      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage."
+      "ukDiscript": "Powered module that increases the ship's hull integrity and resistance to Thargoid, caustic and thermic damage.",
+      "name": "Guardian Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_HULLREINFORCEMENT"
     }
   ]
 }

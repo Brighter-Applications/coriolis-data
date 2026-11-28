@@ -14,7 +14,10 @@
       "range": 2000,
       "rating": "E",
       "scantime": 10,
-      "symbol": "Hpt_CargoScanner_Size0_Class1"
+      "symbol": "Hpt_CargoScanner_Size0_Class1",
+      "name": "Manifest Scanner",
+      "ukName": "Cargo Scanner",
+      "entitlement": ""
     },
     {
       "angle": 15,
@@ -30,7 +33,10 @@
       "range": 2500,
       "rating": "D",
       "scantime": 10,
-      "symbol": "Hpt_CargoScanner_Size0_Class2"
+      "symbol": "Hpt_CargoScanner_Size0_Class2",
+      "name": "Manifest Scanner",
+      "ukName": "Cargo Scanner",
+      "entitlement": ""
     },
     {
       "angle": 15,
@@ -46,7 +52,10 @@
       "range": 3000,
       "rating": "C",
       "scantime": 10,
-      "symbol": "Hpt_CargoScanner_Size0_Class3"
+      "symbol": "Hpt_CargoScanner_Size0_Class3",
+      "name": "Manifest Scanner",
+      "ukName": "Cargo Scanner",
+      "entitlement": ""
     },
     {
       "angle": 15,
@@ -62,7 +71,10 @@
       "range": 3500,
       "rating": "B",
       "scantime": 10,
-      "symbol": "Hpt_CargoScanner_Size0_Class4"
+      "symbol": "Hpt_CargoScanner_Size0_Class4",
+      "name": "Manifest Scanner",
+      "ukName": "Cargo Scanner",
+      "entitlement": ""
     },
     {
       "angle": 15,
@@ -78,7 +90,10 @@
       "range": 4000,
       "rating": "A",
       "scantime": 10,
-      "symbol": "Hpt_CargoScanner_Size0_Class5"
+      "symbol": "Hpt_CargoScanner_Size0_Class5",
+      "name": "Manifest Scanner",
+      "ukName": "Cargo Scanner",
+      "entitlement": ""
     }
   ]
 }

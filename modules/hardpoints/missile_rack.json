@@ -28,7 +28,10 @@
       "reload": 5,
       "shotspeed": 750,
       "thermload": 3.6,
-      "symbol": "Hpt_DumbfireMissileRack_Fixed_Small"
+      "symbol": "Hpt_DumbfireMissileRack_Fixed_Small",
+      "name": "Missile Rack",
+      "ukName": "Missile Rack",
+      "entitlement": ""
     },
     {
       "ammo": 6,
@@ -59,7 +62,10 @@
       "reload": 12,
       "shotspeed": 625,
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Small"
+      "symbol": "Hpt_BasicMissileRack_Fixed_Small",
+      "name": "Missile Rack",
+      "ukName": "Seeker Missile Rack",
+      "entitlement": ""
     },
     {
       "ammo": 48,
@@ -91,7 +97,10 @@
       "reload": 5,
       "shotspeed": 750,
       "thermload": 3.6,
-      "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium"
+      "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium",
+      "name": "Missile Rack",
+      "ukName": "Missile Rack",
+      "entitlement": ""
     },
     {
       "ammo": 18,
@@ -124,7 +133,10 @@
       "reload": 12,
       "shotspeed": 625,
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Medium"
+      "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
+      "name": "Missile Rack",
+      "ukName": "Seeker Missile Rack",
+      "entitlement": ""
     },
     {
       "ammo": 48,
@@ -158,7 +170,9 @@
       "reload": 5,
       "shotspeed": 750,
       "thermload": 3.6,
-      "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium_Lasso"
+      "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium_Lasso",
+      "ukName": "Rocket Propelled FSD Disruptor",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200100"
     },
     {
       "ammo": 120,
@@ -195,7 +209,9 @@
       "shotspeed": 600,
       "thermload": 3.6,
       "special": "Pack-Hound",
-      "symbol": "Hpt_DrunkMissileRack_Fixed_Medium"
+      "symbol": "Hpt_DrunkMissileRack_Fixed_Medium",
+      "ukName": "Pack-Hound Missile Rack",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200080"
     },
     {
       "ammo": 96,
@@ -225,7 +241,10 @@
       "reload": 5,
       "shotspeed": 750,
       "thermload": 3.6,
-      "symbol": "Hpt_DumbfireMissileRack_Fixed_Large"
+      "symbol": "Hpt_DumbfireMissileRack_Fixed_Large",
+      "name": "Missile Rack",
+      "ukName": "Missile Rack",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "ammo": 36,
@@ -256,7 +275,10 @@
       "reload": 12,
       "shotspeed": 625,
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Large"
+      "symbol": "Hpt_BasicMissileRack_Fixed_Large",
+      "name": "Missile Rack",
+      "ukName": "Seeker Missile Rack",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "ammo": 18,

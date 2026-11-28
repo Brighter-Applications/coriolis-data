@@ -11,8 +11,10 @@
       "cost": 2000000,
       "symbol": "Int_ExpModuleStabiliser_Size3_Class3",
       "grp": "ews",
-      "ukName": "Experimental Weapon Stabilizer",
-      "ukDiscript": "Stabilises the stress typically applied to a ship's structural integrity by experimental weapons"
+      "ukName": "Experimental Weapon Stabiliser",
+      "ukDiscript": "Stabilises the stress typically applied to a ship's structural integrity by experimental weapons",
+      "name": "Experimental Weapon Stabilizer",
+      "entitlement": ""
     },
     {
       "rating": "F",
@@ -25,8 +27,10 @@
       "cost": 4000000,
       "symbol": "Int_ExpModuleStabiliser_Size5_Class3",
       "grp": "ews",
-      "ukName": "Experimental Weapon Stabilizer",
-      "ukDiscript": "Stabilises the stress typically applied to a ship's structural integrity by experimental weapons"
+      "ukName": "Experimental Weapon Stabiliser",
+      "ukDiscript": "Stabilises the stress typically applied to a ship's structural integrity by experimental weapons",
+      "name": "Experimental Weapon Stabilizer",
+      "entitlement": "ELITE_HORIZONS_V_EXPERIMENTALSTABILISER_SIZE5"
     }
   ]
 }

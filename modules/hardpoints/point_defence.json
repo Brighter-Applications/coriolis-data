@@ -27,7 +27,9 @@
       "reload": 0.4,
       "shotspeed": 1000,
       "thermload": 0.1,
-      "symbol": "Hpt_PlasmaPointDefence_Turret_Tiny"
+      "symbol": "Hpt_PlasmaPointDefence_Turret_Tiny",
+      "ukName": "Point Defence",
+      "entitlement": ""
     }
   ]
 }

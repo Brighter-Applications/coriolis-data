@@ -14,7 +14,9 @@
       "rating": "E",
       "symbol": "Int_GuardianShieldReinforcement_Size1_Class1",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 61,
@@ -30,7 +32,9 @@
       "rating": "D",
       "symbol": "Int_GuardianShieldReinforcement_Size1_Class2",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 83,
@@ -46,7 +50,9 @@
       "rating": "E",
       "symbol": "Int_GuardianShieldReinforcement_Size2_Class1",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 105,
@@ -62,7 +68,9 @@
       "rating": "D",
       "symbol": "Int_GuardianShieldReinforcement_Size2_Class2",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 143,
@@ -78,7 +86,9 @@
       "rating": "D",
       "symbol": "Int_GuardianShieldReinforcement_Size3_Class2",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 127,
@@ -94,7 +104,9 @@
       "rating": "E",
       "symbol": "Int_GuardianShieldReinforcement_Size3_Class1",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 165,
@@ -110,7 +122,9 @@
       "rating": "E",
       "symbol": "Int_GuardianShieldReinforcement_Size4_Class1",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 182,
@@ -126,7 +140,9 @@
       "rating": "D",
       "symbol": "Int_GuardianShieldReinforcement_Size4_Class2",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 215,
@@ -142,7 +158,9 @@
       "rating": "D",
       "symbol": "Int_GuardianShieldReinforcement_Size5_Class2",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     },
     {
       "shieldaddition": 198,
@@ -158,7 +176,9 @@
       "rating": "E",
       "symbol": "Int_GuardianShieldReinforcement_Size5_Class1",
       "ukName": "Guardian Shield Reinforcement",
-      "ukDiscript": ""
+      "ukDiscript": "",
+      "name": "Guardian Shield Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_SHIELDREINFORCEMENT"
     }
   ]
 }

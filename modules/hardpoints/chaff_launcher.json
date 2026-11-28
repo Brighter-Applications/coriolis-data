@@ -21,7 +21,9 @@
       "rating": "I",
       "reload": 10,
       "thermload": 4,
-      "symbol": "Hpt_ChaffLauncher_Tiny"
+      "symbol": "Hpt_ChaffLauncher_Tiny",
+      "ukName": "Chaff Launcher",
+      "entitlement": ""
     }
   ]
 }

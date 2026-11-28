@@ -19,7 +19,9 @@
       "power": 0.6,
       "rating": "I",
       "reload": 10,
-      "symbol": "Hpt_CausticSinkLauncher_Turret_Tiny"
+      "symbol": "Hpt_CausticSinkLauncher_Turret_Tiny",
+      "ukName": "Caustic Sink Launcher",
+      "entitlement": "?"
     }
   ]
 }

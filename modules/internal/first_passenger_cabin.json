@@ -11,8 +11,10 @@
       "passengers": 3,
       "rating": "C",
       "symbol": "Int_PassengerCabin_Size4_Class3",
-      "ukName": "FC Passenger Cabin",
-      "ukDiscript": "First Class Passenger Cabin."
+      "ukName": "First Class Passenger Cabin",
+      "ukDiscript": "First Class Passenger Cabin.",
+      "name": "First Class Passenger Cabin",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -25,8 +27,10 @@
       "passengers": 6,
       "rating": "C",
       "symbol": "Int_PassengerCabin_Size5_Class3",
-      "ukName": "FC Passenger Cabin",
-      "ukDiscript": "First Class Passenger Cabin."
+      "ukName": "First Class Passenger Cabin",
+      "ukDiscript": "First Class Passenger Cabin.",
+      "name": "First Class Passenger Cabin",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -39,8 +43,10 @@
       "passengers": 12,
       "rating": "C",
       "symbol": "Int_PassengerCabin_Size6_Class3",
-      "ukName": "FC Passenger Cabin",
-      "ukDiscript": "First Class Passenger Cabin."
+      "ukName": "First Class Passenger Cabin",
+      "ukDiscript": "First Class Passenger Cabin.",
+      "name": "First Class Passenger Cabin",
+      "entitlement": ""
     }
   ]
 }

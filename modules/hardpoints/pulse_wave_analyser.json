@@ -15,7 +15,10 @@
       "grp": "pwa",
       "boot": 3,
       "edID": 128915722,
-      "symbol": "Hpt_MRAScanner_Size0_Class5"
+      "symbol": "Hpt_MRAScanner_Size0_Class5",
+      "name": "Pulse Wave Analyser",
+      "ukName": "Pulse Wave Analyser",
+      "entitlement": ""
     },
     {
       "rating": "B",
@@ -32,7 +35,10 @@
       "scantime": 3.08,
       "grp": "pwa",
       "edID": 128915721,
-      "symbol": "hpt_mrascanner_size0_class4"
+      "symbol": "Hpt_MRAScanner_Size0_Class4",
+      "name": "Pulse Wave Analyser",
+      "ukName": "Pulse Wave Analyser",
+      "entitlement": ""
     },
     {
       "rating": "C",
@@ -49,7 +55,10 @@
       "scantime": 3,
       "grp": "pwa",
       "edID": 128915720,
-      "symbol": "hpt_mrascanner_size0_class3"
+      "symbol": "Hpt_MRAScanner_Size0_Class3",
+      "name": "Pulse Wave Analyser",
+      "ukName": "Pulse Wave Analyser",
+      "entitlement": ""
     },
     {
       "rating": "D",
@@ -66,7 +75,10 @@
       "scantime": 3,
       "grp": "pwa",
       "edID": 128915719,
-      "symbol": "hpt_mrascanner_size0_class2"
+      "symbol": "Hpt_MRAScanner_Size0_Class2",
+      "name": "Pulse Wave Analyser",
+      "ukName": "Pulse Wave Analyser",
+      "entitlement": ""
     },
     {
       "rating": "E",
@@ -83,7 +95,10 @@
       "scantime": 3,
       "grp": "pwa",
       "edID": 128915718,
-      "symbol": "hpt_mrascanner_size0_class1"
+      "symbol": "Hpt_MRAScanner_Size0_Class1",
+      "name": "Pulse Wave Analyser",
+      "ukName": "Pulse Wave Analyser",
+      "entitlement": ""
     }
   ]
 }

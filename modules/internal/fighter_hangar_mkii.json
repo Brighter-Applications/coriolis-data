@@ -15,7 +15,9 @@
       "rebuildsperbay": 6,
       "symbol": "Int_FighterBayMk2_Size5_Class1",
       "ukName": "Mk II Vessel Hangar",
-      "ukDiscript": "Mk II internal bay designed to house ship-launched vehicles."
+      "ukDiscript": "Mk II internal bay designed to house ship-launched vehicles.",
+      "name": "Mk II Vessel Hangar",
+      "entitlement": "ELITE_V_MKIIFIGHTERBAY"
     },
     {
       "bays": 2,
@@ -32,7 +34,9 @@
       "rebuildsperbay": 8,
       "symbol": "Int_FighterBayMk2_Size6_Class1",
       "ukName": "Mk II Vessel Hangar",
-      "ukDiscript": "Mk II internal bay designed to house ship-launched vehicles."
+      "ukDiscript": "Mk II internal bay designed to house ship-launched vehicles.",
+      "name": "Mk II Vessel Hangar",
+      "entitlement": "ELITE_V_MKIIFIGHTERBAY"
     },
     {
       "bays": 2,
@@ -49,7 +53,9 @@
       "rebuildsperbay": 15,
       "symbol": "Int_FighterBayMk2_Size7_Class1",
       "ukName": "Mk II Vessel Hangar",
-      "ukDiscript": "Mk II internal bay designed to house ship-launched vehicles. Vessel Hangar variant that can reproduce 30 vessels, a significantly larger number than other models."
+      "ukDiscript": "Mk II internal bay designed to house ship-launched vehicles. Vessel Hangar variant that can reproduce 30 vessels, a significantly larger number than other models.",
+      "name": "Mk II Vessel Hangar",
+      "entitlement": "ELITE_V_MKIIFIGHTERBAY"
     }
   ]
 }

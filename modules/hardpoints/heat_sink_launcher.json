@@ -22,7 +22,9 @@
       "power": 0.2,
       "rating": "I",
       "reload": 10,
-      "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny"
+      "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny",
+      "ukName": "Heat Sink Launcher",
+      "entitlement": ""
     },
     {
       "ammo": 3,

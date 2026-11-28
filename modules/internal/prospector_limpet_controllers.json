@@ -13,8 +13,10 @@
       "range": 3,
       "rating": "E",
       "symbol": "Int_DroneControl_Prospector_Size1_Class1",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -29,8 +31,10 @@
       "range": 4,
       "rating": "D",
       "symbol": "Int_DroneControl_Prospector_Size1_Class2",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -45,8 +49,10 @@
       "range": 5,
       "rating": "C",
       "symbol": "Int_DroneControl_Prospector_Size1_Class3",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -61,8 +67,10 @@
       "range": 6,
       "rating": "B",
       "symbol": "Int_DroneControl_Prospector_Size1_Class4",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -77,8 +85,10 @@
       "range": 7,
       "rating": "A",
       "symbol": "Int_DroneControl_Prospector_Size1_Class5",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -93,8 +103,10 @@
       "range": 3.3,
       "rating": "E",
       "symbol": "Int_DroneControl_Prospector_Size3_Class1",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -109,8 +121,10 @@
       "range": 4.4,
       "rating": "D",
       "symbol": "Int_DroneControl_Prospector_Size3_Class2",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -125,8 +139,10 @@
       "range": 5.5,
       "rating": "C",
       "symbol": "Int_DroneControl_Prospector_Size3_Class3",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -141,8 +157,10 @@
       "range": 6.6,
       "rating": "B",
       "symbol": "Int_DroneControl_Prospector_Size3_Class4",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -157,8 +175,10 @@
       "range": 7.7,
       "rating": "A",
       "symbol": "Int_DroneControl_Prospector_Size3_Class5",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -173,8 +193,10 @@
       "range": 3.9,
       "rating": "E",
       "symbol": "Int_DroneControl_Prospector_Size5_Class1",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -189,8 +211,10 @@
       "range": 5.2,
       "rating": "D",
       "symbol": "Int_DroneControl_Prospector_Size5_Class2",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -205,8 +229,10 @@
       "range": 6.5,
       "rating": "C",
       "symbol": "Int_DroneControl_Prospector_Size5_Class3",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -221,8 +247,10 @@
       "range": 7.8,
       "rating": "B",
       "symbol": "Int_DroneControl_Prospector_Size5_Class4",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -237,8 +265,10 @@
       "range": 9.1,
       "rating": "A",
       "symbol": "Int_DroneControl_Prospector_Size5_Class5",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -253,8 +283,10 @@
       "range": 5.1,
       "rating": "E",
       "symbol": "Int_DroneControl_Prospector_Size7_Class1",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -269,8 +301,10 @@
       "range": 6.8,
       "rating": "D",
       "symbol": "Int_DroneControl_Prospector_Size7_Class2",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -285,8 +319,10 @@
       "range": 8.5,
       "rating": "C",
       "symbol": "Int_DroneControl_Prospector_Size7_Class3",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -301,8 +337,10 @@
       "range": 10.2,
       "rating": "B",
       "symbol": "Int_DroneControl_Prospector_Size7_Class4",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -317,8 +355,10 @@
       "range": 11.9,
       "rating": "A",
       "symbol": "Int_DroneControl_Prospector_Size7_Class5",
-      "ukName": "Prospector",
-      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition."
+      "ukName": "Prospector Limpet Controller",
+      "ukDiscript": "Controls a limpet to prospect an asteroid to discover its composition.",
+      "name": "Prospector Limpet Controller",
+      "entitlement": ""
     }
   ]
 }

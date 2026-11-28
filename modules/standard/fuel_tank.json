@@ -12,7 +12,9 @@
       "rating": "C",
       "symbol": "Int_FuelTank_Size1_Class3",
       "ukName": "Fuel Tank",
-      "ukDiscript": "Storage container for fuel used by ship's power plant."
+      "ukDiscript": "Storage container for fuel used by ship's power plant.",
+      "name": "Fuel Tank",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -26,7 +28,9 @@
       "rating": "C",
       "symbol": "Int_FuelTank_Size2_Class3",
       "ukName": "Fuel Tank",
-      "ukDiscript": "Storage container for fuel used by ship's power plant."
+      "ukDiscript": "Storage container for fuel used by ship's power plant.",
+      "name": "Fuel Tank",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -40,7 +44,9 @@
       "rating": "C",
       "symbol": "Int_FuelTank_Size3_Class3",
       "ukName": "Fuel Tank",
-      "ukDiscript": "Storage container for fuel used by ship's power plant."
+      "ukDiscript": "Storage container for fuel used by ship's power plant.",
+      "name": "Fuel Tank",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -54,7 +60,9 @@
       "rating": "C",
       "symbol": "Int_FuelTank_Size4_Class3",
       "ukName": "Fuel Tank",
-      "ukDiscript": "Storage container for fuel used by ship's power plant."
+      "ukDiscript": "Storage container for fuel used by ship's power plant.",
+      "name": "Fuel Tank",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -68,7 +76,9 @@
       "rating": "C",
       "symbol": "Int_FuelTank_Size5_Class3",
       "ukName": "Fuel Tank",
-      "ukDiscript": "Storage container for fuel used by ship's power plant."
+      "ukDiscript": "Storage container for fuel used by ship's power plant.",
+      "name": "Fuel Tank",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -82,7 +92,9 @@
       "rating": "C",
       "symbol": "Int_FuelTank_Size6_Class3",
       "ukName": "Fuel Tank",
-      "ukDiscript": "Storage container for fuel used by ship's power plant."
+      "ukDiscript": "Storage container for fuel used by ship's power plant.",
+      "name": "Fuel Tank",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -96,7 +108,9 @@
       "rating": "C",
       "symbol": "Int_FuelTank_Size7_Class3",
       "ukName": "Fuel Tank",
-      "ukDiscript": "Storage container for fuel used by ship's power plant."
+      "ukDiscript": "Storage container for fuel used by ship's power plant.",
+      "name": "Fuel Tank",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -110,7 +124,9 @@
       "rating": "C",
       "symbol": "Int_FuelTank_Size8_Class3",
       "ukName": "Fuel Tank",
-      "ukDiscript": "Storage container for fuel used by ship's power plant."
+      "ukDiscript": "Storage container for fuel used by ship's power plant.",
+      "name": "Fuel Tank",
+      "entitlement": ""
     },
     {
       "class": 1,

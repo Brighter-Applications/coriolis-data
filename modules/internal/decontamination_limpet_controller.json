@@ -13,8 +13,10 @@
       "range": 0.6,
       "rating": "E",
       "symbol": "Int_DroneControl_Decontamination_Size1_Class1",
-      "ukName": "Decontamination",
-      "ukDiscript": "Controls a limpet that removes caustic chemicals affecting a ship's hull, as well as applying a small amount of hull repair."
+      "ukName": "Decontamination Limpet Controller",
+      "ukDiscript": "Controls a limpet that removes caustic chemicals affecting a ship's hull, as well as applying a small amount of hull repair.",
+      "name": "Decontamination Limpet Controller",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "class": 3,
@@ -29,8 +31,10 @@
       "range": 0.88,
       "rating": "E",
       "symbol": "Int_DroneControl_Decontamination_Size3_Class1",
-      "ukName": "Decontamination",
-      "ukDiscript": "Controls a limpet that removes caustic chemicals affecting a ship's hull, as well as applying a small amount of hull repair."
+      "ukName": "Decontamination Limpet Controller",
+      "ukDiscript": "Controls a limpet that removes caustic chemicals affecting a ship's hull, as well as applying a small amount of hull repair.",
+      "name": "Decontamination Limpet Controller",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "class": 5,
@@ -45,8 +49,10 @@
       "range": 1.3,
       "rating": "E",
       "symbol": "Int_DroneControl_Decontamination_Size5_Class1",
-      "ukName": "Decontamination",
-      "ukDiscript": "Controls a limpet that removes caustic chemicals affecting a ship's hull, as well as applying a small amount of hull repair."
+      "ukName": "Decontamination Limpet Controller",
+      "ukDiscript": "Controls a limpet that removes caustic chemicals affecting a ship's hull, as well as applying a small amount of hull repair.",
+      "name": "Decontamination Limpet Controller",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "class": 7,
@@ -61,8 +67,10 @@
       "range": 2.04,
       "rating": "E",
       "symbol": "Int_DroneControl_Decontamination_Size7_Class1",
-      "ukName": "Decontamination",
-      "ukDiscript": "Controls a limpet that removes caustic chemicals affecting a ship's hull, as well as applying a small amount of hull repair."
+      "ukName": "Decontamination Limpet Controller",
+      "ukDiscript": "Controls a limpet that removes caustic chemicals affecting a ship's hull, as well as applying a small amount of hull repair.",
+      "name": "Decontamination Limpet Controller",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     }
   ]
 }

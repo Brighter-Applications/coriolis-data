@@ -31,7 +31,10 @@
       "damagedist": {
         "K": 1
       },
-      "falloff": 2500
+      "falloff": 2500,
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_FIXED_LARGE"
     },
     {
       "rating": "C",
@@ -62,7 +65,10 @@
       "reload": 6,
       "id": "2N",
       "edID": 128834781,
-      "symbol": "Hpt_PlasmaShockCannon_Gimbal_Large"
+      "symbol": "Hpt_PlasmaShockCannon_Gimbal_Large",
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_GIMBAL_LARGE"
     },
     {
       "rating": "D",
@@ -93,7 +99,10 @@
       "damagedist": {
         "K": 1
       },
-      "falloff": 2500
+      "falloff": 2500,
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_TURRET_LARGE"
     },
     {
       "rating": "D",
@@ -123,7 +132,10 @@
       "cost": 565200,
       "id": "2O",
       "edID": 128834003,
-      "symbol": "Hpt_PlasmaShockCannon_Gimbal_Medium"
+      "symbol": "Hpt_PlasmaShockCannon_Gimbal_Medium",
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_GIMBAL_MEDIUM"
     },
     {
       "grp": "tbsc",
@@ -154,7 +166,10 @@
       "damagedist": {
         "K": 1
       },
-      "falloff": 2500
+      "falloff": 2500,
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_FIXED_MEDIUM"
     },
     {
       "rating": "E",
@@ -186,7 +201,10 @@
       "damagedist": {
         "K": 1
       },
-      "falloff": 2500
+      "falloff": 2500,
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_TURRET_MEDIUM"
     },
     {
       "rating": "D",
@@ -217,7 +235,10 @@
       "damagedist": {
         "K": 1
       },
-      "falloff": 2500
+      "falloff": 2500,
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_FIXED_SMALL"
     },
     {
       "rating": "E",
@@ -248,7 +269,10 @@
       "reload": 6,
       "id": "yR",
       "edID": 128891604,
-      "symbol": "Hpt_PlasmaShockCannon_Gimbal_Small"
+      "symbol": "Hpt_PlasmaShockCannon_Gimbal_Small",
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_GIMBAL_SMALL"
     },
     {
       "rating": "F",
@@ -279,7 +303,10 @@
       "damagedist": {
         "K": 1
       },
-      "falloff": 2500
+      "falloff": 2500,
+      "name": "Shock Cannon",
+      "ukName": "Shock Cannon",
+      "entitlement": "ELITE_HORIZONS_V_PLASMASHOCK_TURRET_SMALL"
     }
   ]
 }

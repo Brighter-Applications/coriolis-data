@@ -16,7 +16,9 @@
       "rebuildsperbay": 6,
       "symbol": "Int_FighterBay_Size5_Class1",
       "ukName": "Vessel Hangar",
-      "ukDiscript": "Internal bay designed to house ship-launched vehicles."
+      "ukDiscript": "Internal bay designed to house ship-launched vehicles.",
+      "name": "Vessel Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 2,
@@ -34,7 +36,9 @@
       "rebuildsperbay": 8,
       "symbol": "Int_FighterBay_Size6_Class1",
       "ukName": "Vessel Hangar",
-      "ukDiscript": "Internal bay designed to house ship-launched vehicles."
+      "ukDiscript": "Internal bay designed to house ship-launched vehicles.",
+      "name": "Vessel Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 2,
@@ -52,7 +56,9 @@
       "rebuildsperbay": 15,
       "symbol": "Int_FighterBay_Size7_Class1",
       "ukName": "Vessel Hangar",
-      "ukDiscript": "Internal bay designed to house ship-launched vehicles."
+      "ukDiscript": "Internal bay designed to house ship-launched vehicles.",
+      "name": "Vessel Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     }
   ]
 }

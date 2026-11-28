@@ -14,7 +14,9 @@
       "rating": "H",
       "symbol": "Int_BuggyBay_Size2_Class1",
       "ukName": "Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 1,
@@ -30,7 +32,9 @@
       "rating": "G",
       "symbol": "Int_BuggyBay_Size2_Class2",
       "ukName": "Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 2,
@@ -46,7 +50,9 @@
       "rating": "H",
       "symbol": "Int_BuggyBay_Size4_Class1",
       "ukName": "Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 2,
@@ -62,7 +68,9 @@
       "rating": "G",
       "symbol": "Int_BuggyBay_Size4_Class2",
       "ukName": "Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 4,
@@ -78,7 +86,9 @@
       "rating": "H",
       "symbol": "Int_BuggyBay_Size6_Class1",
       "ukName": "Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 4,
@@ -94,7 +104,9 @@
       "rating": "G",
       "symbol": "Int_BuggyBay_Size6_Class2",
       "ukName": "Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     }
   ]
 }

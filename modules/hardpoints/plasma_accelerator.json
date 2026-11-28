@@ -31,7 +31,10 @@
       "reload": 6,
       "shotspeed": 875,
       "thermload": 15.6,
-      "symbol": "Hpt_PlasmaAccelerator_Fixed_Medium"
+      "symbol": "Hpt_PlasmaAccelerator_Fixed_Medium",
+      "name": "Plasma Accelerator",
+      "ukName": "Plasma Accelerator",
+      "entitlement": ""
     },
     {
       "ammo": 100,
@@ -64,7 +67,10 @@
       "reload": 6,
       "shotspeed": 875,
       "thermload": 21.75,
-      "symbol": "Hpt_PlasmaAccelerator_Fixed_Large"
+      "symbol": "Hpt_PlasmaAccelerator_Fixed_Large",
+      "name": "Plasma Accelerator",
+      "ukName": "Plasma Accelerator",
+      "entitlement": ""
     },
     {
       "ammo": 300,
@@ -101,7 +107,9 @@
       "reload": 6,
       "shotspeed": 875,
       "thermload": 11,
-      "symbol": "Hpt_PlasmaAccelerator_Fixed_Large_Advanced"
+      "symbol": "Hpt_PlasmaAccelerator_Fixed_Large_Advanced",
+      "ukName": "Advanced Plasma Accelerator",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200050"
     },
     {
       "ammo": 100,
@@ -134,7 +142,10 @@
       "reload": 6,
       "shotspeed": 875,
       "thermload": 29.5,
-      "symbol": "Hpt_PlasmaAccelerator_Fixed_Huge"
+      "symbol": "Hpt_PlasmaAccelerator_Fixed_Huge",
+      "name": "Plasma Accelerator",
+      "ukName": "Plasma Accelerator",
+      "entitlement": ""
     },
     {
       "ammo": 0,
@@ -170,7 +181,9 @@
       "reload": 5,
       "shotspeed": 1200,
       "thermload": 1.7,
-      "symbol": "Hpt_MkIIPlasmaShockAutocannon_Fixed_Large"
+      "symbol": "Hpt_MkIIPlasmaShockAutocannon_Fixed_Large",
+      "ukName": "Mk II Plasma Shock Accelerator",
+      "entitlement": ""
     }
   ]
 }

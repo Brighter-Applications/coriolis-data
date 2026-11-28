@@ -27,7 +27,10 @@
       "range": 3000,
       "rating": "F",
       "thermload": 0.38,
-      "symbol": "Hpt_PulseLaserBurst_Fixed_Small"
+      "symbol": "Hpt_PulseLaserBurst_Fixed_Small",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 1,
@@ -56,7 +59,10 @@
       "range": 3000,
       "rating": "G",
       "thermload": 0.34,
-      "symbol": "Hpt_PulseLaserBurst_Gimbal_Small"
+      "symbol": "Hpt_PulseLaserBurst_Gimbal_Small",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.4,
@@ -85,7 +91,10 @@
       "range": 3000,
       "rating": "G",
       "thermload": 0.19,
-      "symbol": "Hpt_PulseLaserBurst_Turret_Small"
+      "symbol": "Hpt_PulseLaserBurst_Turret_Small",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 3.1,
@@ -119,7 +128,9 @@
       "range": 1000,
       "rating": "F",
       "thermload": 0.3,
-      "symbol": "Hpt_PulseLaserBurst_Fixed_Small_Scatter"
+      "symbol": "Hpt_PulseLaserBurst_Fixed_Small_Scatter",
+      "ukName": "Cytoscrambler Burst Laser",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200030"
     },
     {
       "breachdmg": 3,
@@ -148,7 +159,10 @@
       "range": 3000,
       "rating": "E",
       "thermload": 0.78,
-      "symbol": "Hpt_PulseLaserBurst_Fixed_Medium"
+      "symbol": "Hpt_PulseLaserBurst_Fixed_Medium",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 2.1,
@@ -177,7 +191,10 @@
       "range": 3000,
       "rating": "F",
       "thermload": 0.67,
-      "symbol": "Hpt_PulseLaserBurst_Gimbal_Medium"
+      "symbol": "Hpt_PulseLaserBurst_Gimbal_Medium",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 0.9,
@@ -206,7 +223,10 @@
       "range": 3000,
       "rating": "F",
       "thermload": 0.38,
-      "symbol": "Hpt_PulseLaserBurst_Turret_Medium"
+      "symbol": "Hpt_PulseLaserBurst_Turret_Medium",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 3.9,
@@ -235,7 +255,10 @@
       "range": 3000,
       "rating": "D",
       "thermload": 1.7,
-      "symbol": "Hpt_PulseLaserBurst_Fixed_Large"
+      "symbol": "Hpt_PulseLaserBurst_Fixed_Large",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 4.4,
@@ -264,7 +287,10 @@
       "range": 3000,
       "rating": "E",
       "thermload": 1.42,
-      "symbol": "Hpt_PulseLaserBurst_Gimbal_Large"
+      "symbol": "Hpt_PulseLaserBurst_Gimbal_Large",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 1.8,
@@ -293,7 +319,10 @@
       "range": 3000,
       "rating": "E",
       "thermload": 0.78,
-      "symbol": "Hpt_PulseLaserBurst_Turret_Large"
+      "symbol": "Hpt_PulseLaserBurst_Turret_Large",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 17.5,
@@ -322,7 +351,10 @@
       "range": 3000,
       "rating": "E",
       "thermload": 4.53,
-      "symbol": "Hpt_PulseLaserBurst_Fixed_Huge"
+      "symbol": "Hpt_PulseLaserBurst_Fixed_Huge",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 10.3,
@@ -351,7 +383,10 @@
       "range": 3000,
       "rating": "E",
       "thermload": 3.33,
-      "symbol": "Hpt_PulseLaserBurst_Gimbal_Huge"
+      "symbol": "Hpt_PulseLaserBurst_Gimbal_Huge",
+      "name": "Burst Laser",
+      "ukName": "Burst Laser",
+      "entitlement": ""
     },
     {
       "breachdmg": 2.1,
@@ -392,7 +427,9 @@
       "range": 3000,
       "rating": "F",
       "thermload": 0.67,
-      "symbol": "Hpt_PulseLaserBurst_Gimbal_Medium"
+      "symbol": "Hpt_PulseLaserBurst_Gimbal_Medium",
+      "ukName": "Regenerative Burst Laser",
+      "entitlement": ""
     }
   ]
 }

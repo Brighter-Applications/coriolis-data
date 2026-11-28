@@ -28,7 +28,10 @@
       "reload": 5,
       "shotspeed": 250,
       "thermload": 45,
-      "symbol": "Hpt_AdvancedTorpPylon_Fixed_Small"
+      "symbol": "Hpt_AdvancedTorpPylon_Fixed_Small",
+      "name": "Torpedo Pylon",
+      "ukName": "Torpedo Pylon",
+      "entitlement": ""
     },
     {
       "ammo": 2,
@@ -58,7 +61,10 @@
       "reload": 5,
       "shotspeed": 250,
       "thermload": 50,
-      "symbol": "Hpt_AdvancedTorpPylon_Fixed_Medium"
+      "symbol": "Hpt_AdvancedTorpPylon_Fixed_Medium",
+      "name": "Torpedo Pylon",
+      "ukName": "Torpedo Pylon",
+      "entitlement": ""
     },
     {
       "ammo": 4,
@@ -88,7 +94,10 @@
       "reload": 5,
       "shotspeed": 250,
       "thermload": 55,
-      "symbol": "Hpt_AdvancedTorpPylon_Fixed_Large"
+      "symbol": "Hpt_AdvancedTorpPylon_Fixed_Large",
+      "name": "Torpedo Pylon",
+      "ukName": "Torpedo Pylon",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     }
   ]
 }

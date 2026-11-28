@@ -19,7 +19,9 @@
       "weprate": 4.8,
       "symbol": "Int_PowerDistributor_Size8_Class1",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -40,7 +42,9 @@
       "weprate": 5.4,
       "symbol": "Int_PowerDistributor_Size8_Class2",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -61,7 +65,9 @@
       "weprate": 6,
       "symbol": "Int_PowerDistributor_Size8_Class3",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -82,7 +88,9 @@
       "weprate": 6.6,
       "symbol": "Int_PowerDistributor_Size8_Class4",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 8,
@@ -103,7 +111,9 @@
       "weprate": 7.2,
       "symbol": "Int_PowerDistributor_Size8_Class5",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -124,7 +134,9 @@
       "weprate": 4.1,
       "symbol": "Int_PowerDistributor_Size7_Class1",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -145,7 +157,9 @@
       "weprate": 4.6,
       "symbol": "Int_PowerDistributor_Size7_Class2",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -166,7 +180,9 @@
       "weprate": 5.1,
       "symbol": "Int_PowerDistributor_Size7_Class3",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -187,7 +203,9 @@
       "weprate": 5.6,
       "symbol": "Int_PowerDistributor_Size7_Class4",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -208,7 +226,9 @@
       "weprate": 6.1,
       "symbol": "Int_PowerDistributor_Size7_Class5",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -229,7 +249,9 @@
       "weprate": 3.4,
       "symbol": "Int_PowerDistributor_Size6_Class1",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -250,7 +272,9 @@
       "weprate": 3.9,
       "symbol": "Int_PowerDistributor_Size6_Class2",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -271,7 +295,9 @@
       "weprate": 4.3,
       "symbol": "Int_PowerDistributor_Size6_Class3",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -292,7 +318,9 @@
       "weprate": 4.7,
       "symbol": "Int_PowerDistributor_Size6_Class4",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 6,
@@ -313,7 +341,9 @@
       "weprate": 5.2,
       "symbol": "Int_PowerDistributor_Size6_Class5",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -334,7 +364,9 @@
       "weprate": 2.9,
       "symbol": "Int_PowerDistributor_Size5_Class1",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -355,7 +387,9 @@
       "weprate": 3.2,
       "symbol": "Int_PowerDistributor_Size5_Class2",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -376,7 +410,9 @@
       "weprate": 3.6,
       "symbol": "Int_PowerDistributor_Size5_Class3",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -397,7 +433,9 @@
       "weprate": 4,
       "symbol": "Int_PowerDistributor_Size5_Class4",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -418,7 +456,9 @@
       "weprate": 4.3,
       "symbol": "Int_PowerDistributor_Size5_Class5",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -439,7 +479,9 @@
       "weprate": 2.3,
       "symbol": "Int_PowerDistributor_Size4_Class1",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -460,7 +502,9 @@
       "weprate": 2.6,
       "symbol": "Int_PowerDistributor_Size4_Class2",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -481,7 +525,9 @@
       "weprate": 2.9,
       "symbol": "Int_PowerDistributor_Size4_Class3",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -502,7 +548,9 @@
       "weprate": 3.2,
       "symbol": "Int_PowerDistributor_Size4_Class4",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 4,
@@ -523,7 +571,9 @@
       "weprate": 3.5,
       "symbol": "Int_PowerDistributor_Size4_Class5",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -544,7 +594,9 @@
       "weprate": 1.8,
       "symbol": "Int_PowerDistributor_Size3_Class1",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -565,7 +617,9 @@
       "weprate": 2.1,
       "symbol": "Int_PowerDistributor_Size3_Class2",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -586,7 +640,9 @@
       "weprate": 2.3,
       "symbol": "Int_PowerDistributor_Size3_Class3",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -607,7 +663,9 @@
       "weprate": 2.5,
       "symbol": "Int_PowerDistributor_Size3_Class4",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -628,7 +686,9 @@
       "weprate": 2.8,
       "symbol": "Int_PowerDistributor_Size3_Class5",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -649,7 +709,9 @@
       "weprate": 1.4,
       "symbol": "Int_PowerDistributor_Size2_Class1",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -670,7 +732,9 @@
       "weprate": 1.6,
       "symbol": "Int_PowerDistributor_Size2_Class2",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -691,7 +755,9 @@
       "weprate": 1.8,
       "symbol": "Int_PowerDistributor_Size2_Class3",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -712,7 +778,9 @@
       "weprate": 2,
       "symbol": "Int_PowerDistributor_Size2_Class4",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 2,
@@ -733,7 +801,9 @@
       "weprate": 2.2,
       "symbol": "Int_PowerDistributor_Size2_Class5",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -754,7 +824,9 @@
       "weprate": 1.2,
       "symbol": "Int_PowerDistributor_Size1_Class1",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -775,7 +847,9 @@
       "weprate": 1.4,
       "symbol": "Int_PowerDistributor_Size1_Class2",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -796,7 +870,9 @@
       "weprate": 1.5,
       "symbol": "Int_PowerDistributor_Size1_Class3",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -817,7 +893,9 @@
       "weprate": 1.7,
       "symbol": "Int_PowerDistributor_Size1_Class4",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -838,7 +916,9 @@
       "weprate": 1.8,
       "symbol": "Int_PowerDistributor_Size1_Class5",
       "ukName": "Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors."
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors.",
+      "name": "Power Distributor",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -859,8 +939,9 @@
       "weprate": 2.5,
       "name": "Guardian Power Distributor",
       "symbol": "Int_GuardianPowerDistributor_Size1",
-      "ukName": "Guardian Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into."
+      "ukName": "Guardian Hybrid Power Distributor",
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERDISTRIBUTOR"
     },
     {
       "class": 2,
@@ -881,8 +962,9 @@
       "weprate": 3.1,
       "name": "Guardian Power Distributor",
       "symbol": "Int_GuardianPowerDistributor_Size2",
-      "ukName": "Guardian Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into."
+      "ukName": "Guardian Hybrid Power Distributor",
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERDISTRIBUTOR"
     },
     {
       "class": 3,
@@ -903,8 +985,9 @@
       "weprate": 3.1,
       "name": "Guardian Power Distributor",
       "symbol": "Int_GuardianPowerDistributor_Size3",
-      "ukName": "Guardian Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into."
+      "ukName": "Guardian Hybrid Power Distributor",
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERDISTRIBUTOR"
     },
     {
       "class": 4,
@@ -925,8 +1008,9 @@
       "weprate": 4.9,
       "name": "Guardian Power Distributor",
       "symbol": "Int_GuardianPowerDistributor_Size4",
-      "ukName": "Guardian Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into."
+      "ukName": "Guardian Hybrid Power Distributor",
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERDISTRIBUTOR"
     },
     {
       "class": 5,
@@ -947,8 +1031,9 @@
       "weprate": 6,
       "name": "Guardian Power Distributor",
       "symbol": "Int_GuardianPowerDistributor_Size5",
-      "ukName": "Guardian Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into."
+      "ukName": "Guardian Hybrid Power Distributor",
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERDISTRIBUTOR"
     },
     {
       "class": 6,
@@ -969,8 +1054,9 @@
       "weprate": 7.3,
       "name": "Guardian Power Distributor",
       "symbol": "Int_GuardianPowerDistributor_Size6",
-      "ukName": "Guardian Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into."
+      "ukName": "Guardian Hybrid Power Distributor",
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERDISTRIBUTOR"
     },
     {
       "class": 7,
@@ -991,8 +1077,9 @@
       "weprate": 8.5,
       "name": "Guardian Power Distributor",
       "symbol": "Int_GuardianPowerDistributor_Size7",
-      "ukName": "Guardian Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into."
+      "ukName": "Guardian Hybrid Power Distributor",
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERDISTRIBUTOR"
     },
     {
       "class": 8,
@@ -1013,8 +1100,9 @@
       "weprate": 10.1,
       "name": "Guardian Power Distributor",
       "symbol": "Int_GuardianPowerDistributor_Size8",
-      "ukName": "Guardian Power Distributor",
-      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into."
+      "ukName": "Guardian Hybrid Power Distributor",
+      "ukDiscript": "Distribution system for ENG, SYS and WEP capacitors. Enhanced with Guardian technology to speed up capacitor recharge rates, at the cost of smaller capacitors and increased heat generation. Also boosts overall power output of any power plant it is hooked into.",
+      "entitlement": "ELITE_HORIZONS_V_GUARDIAN_POWERDISTRIBUTOR"
     },
     {
       "class": 6,
@@ -1037,7 +1125,9 @@
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": true,
-        "blueprints": ["PowerDistributor_SupportFocused"],
+        "blueprints": [
+          "PowerDistributor_SupportFocused"
+        ],
         "grade": 1,
         "canApplyExperimental": false,
         "experimentalEffects": [],

@@ -28,7 +28,10 @@
       "reload": 2,
       "shotspeed": 550,
       "thermload": 3.6,
-      "symbol": "Hpt_FlakMortar_Fixed_Medium"
+      "symbol": "Hpt_FlakMortar_Fixed_Medium",
+      "name": "Remote Release Flak Launcher",
+      "ukName": "Remote Release Flak Launcher",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "ammo": 32,
@@ -58,7 +61,10 @@
       "reload": 2,
       "shotspeed": 550,
       "thermload": 3.6,
-      "symbol": "Hpt_FlakMortar_Turret_Medium"
+      "symbol": "Hpt_FlakMortar_Turret_Medium",
+      "name": "Remote Release Flak Launcher",
+      "ukName": "Remote Release Flak Launcher",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     }
   ]
 }

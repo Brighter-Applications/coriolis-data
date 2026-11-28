@@ -17,7 +17,9 @@
       "cooldown": 10,
       "duration": 1,
       "range": 3000,
-      "symbol": "Hpt_AntiUnknownShutdown_Tiny"
+      "symbol": "Hpt_AntiUnknownShutdown_Tiny",
+      "ukName": "Shutdown Field Neutraliser",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "class": 0,
@@ -35,7 +37,9 @@
       "cooldown": 10,
       "duration": 1,
       "range": 0,
-      "symbol": "Hpt_AntiUnknownShutdown_Tiny_V2"
+      "symbol": "Hpt_AntiUnknownShutdown_Tiny_V2",
+      "ukName": "Thargoid Pulse Neutraliser",
+      "entitlement": "?"
     }
   ]
 }

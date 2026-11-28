@@ -15,7 +15,9 @@
       "time": 300,
       "symbol": "Int_LifeSupport_Size8_Class1",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -32,7 +34,9 @@
       "time": 450,
       "symbol": "Int_LifeSupport_Size8_Class2",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -49,7 +53,9 @@
       "time": 600,
       "symbol": "Int_LifeSupport_Size8_Class3",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -66,7 +72,9 @@
       "time": 900,
       "symbol": "Int_LifeSupport_Size8_Class4",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -83,7 +91,9 @@
       "time": 1500,
       "symbol": "Int_LifeSupport_Size8_Class5",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -100,7 +110,9 @@
       "time": 300,
       "symbol": "Int_LifeSupport_Size7_Class1",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -117,7 +129,9 @@
       "time": 450,
       "symbol": "Int_LifeSupport_Size7_Class2",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -134,7 +148,9 @@
       "time": 600,
       "symbol": "Int_LifeSupport_Size7_Class3",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -151,7 +167,9 @@
       "time": 900,
       "symbol": "Int_LifeSupport_Size7_Class4",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -168,7 +186,9 @@
       "time": 1500,
       "symbol": "Int_LifeSupport_Size7_Class5",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -185,7 +205,9 @@
       "time": 300,
       "symbol": "Int_LifeSupport_Size6_Class1",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -202,7 +224,9 @@
       "time": 450,
       "symbol": "Int_LifeSupport_Size6_Class2",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -219,7 +243,9 @@
       "time": 600,
       "symbol": "Int_LifeSupport_Size6_Class3",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -236,7 +262,9 @@
       "time": 900,
       "symbol": "Int_LifeSupport_Size6_Class4",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -253,7 +281,9 @@
       "time": 1500,
       "symbol": "Int_LifeSupport_Size6_Class5",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -270,7 +300,9 @@
       "time": 300,
       "symbol": "Int_LifeSupport_Size5_Class1",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -287,7 +319,9 @@
       "time": 450,
       "symbol": "Int_LifeSupport_Size5_Class2",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -304,7 +338,9 @@
       "time": 600,
       "symbol": "Int_LifeSupport_Size5_Class3",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -321,7 +357,9 @@
       "time": 900,
       "symbol": "Int_LifeSupport_Size5_Class4",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -338,7 +376,9 @@
       "time": 1500,
       "symbol": "Int_LifeSupport_Size5_Class5",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -355,7 +395,9 @@
       "time": 300,
       "symbol": "Int_LifeSupport_Size4_Class1",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -372,7 +414,9 @@
       "time": 450,
       "symbol": "Int_LifeSupport_Size4_Class2",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -389,7 +433,9 @@
       "time": 600,
       "symbol": "Int_LifeSupport_Size4_Class3",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -406,7 +452,9 @@
       "time": 900,
       "symbol": "Int_LifeSupport_Size4_Class4",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -423,7 +471,9 @@
       "time": 1500,
       "symbol": "Int_LifeSupport_Size4_Class5",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -440,7 +490,9 @@
       "time": 300,
       "symbol": "Int_LifeSupport_Size3_Class1",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -457,7 +509,9 @@
       "time": 450,
       "symbol": "Int_LifeSupport_Size3_Class2",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -474,7 +528,9 @@
       "time": 600,
       "symbol": "Int_LifeSupport_Size3_Class3",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -491,7 +547,9 @@
       "time": 900,
       "symbol": "Int_LifeSupport_Size3_Class4",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -508,7 +566,9 @@
       "time": 1500,
       "symbol": "Int_LifeSupport_Size3_Class5",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -525,7 +585,9 @@
       "time": 300,
       "symbol": "Int_LifeSupport_Size2_Class1",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -542,7 +604,9 @@
       "time": 450,
       "symbol": "Int_LifeSupport_Size2_Class2",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -559,7 +623,9 @@
       "time": 600,
       "symbol": "Int_LifeSupport_Size2_Class3",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -576,7 +642,9 @@
       "time": 900,
       "symbol": "Int_LifeSupport_Size2_Class4",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -593,7 +661,9 @@
       "time": 1500,
       "symbol": "Int_LifeSupport_Size2_Class5",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -610,7 +680,9 @@
       "time": 300,
       "symbol": "Int_LifeSupport_Size1_Class1",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -627,7 +699,9 @@
       "time": 450,
       "symbol": "Int_LifeSupport_Size1_Class2",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -644,7 +718,9 @@
       "time": 600,
       "symbol": "Int_LifeSupport_Size1_Class3",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -661,7 +737,9 @@
       "time": 900,
       "symbol": "Int_LifeSupport_Size1_Class4",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 1,
@@ -678,7 +756,9 @@
       "time": 1500,
       "symbol": "Int_LifeSupport_Size1_Class5",
       "ukName": "Life Support",
-      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. "
+      "ukDiscript": "Regulates habitable ship atmosphere and provides emergency reservoir for pilot's Remlock system. ",
+      "name": "Life Support",
+      "entitlement": ""
     },
     {
       "boot": 0,

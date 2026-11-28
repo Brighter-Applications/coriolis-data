@@ -13,7 +13,8 @@
       "symbol": "Int_SupercruiseAssist",
       "name": "Supercruise Assist",
       "ukName": "Supercruise Assist",
-      "ukDiscript": "Provides additional supercruise guidance to a predetermined destination."
+      "ukDiscript": "Provides additional supercruise guidance to a predetermined destination.",
+      "entitlement": ""
     }
   ]
 }

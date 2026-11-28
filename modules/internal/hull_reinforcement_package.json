@@ -15,8 +15,10 @@
       "rating": "E",
       "thermres": 0.005,
       "symbol": "Int_HullReinforcement_Size1_Class1",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 110,
@@ -33,8 +35,10 @@
       "rating": "D",
       "thermres": 0.005,
       "symbol": "Int_HullReinforcement_Size1_Class2",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 150,
@@ -51,8 +55,10 @@
       "rating": "E",
       "thermres": 0.01,
       "symbol": "Int_HullReinforcement_Size2_Class1",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 190,
@@ -69,8 +75,10 @@
       "rating": "D",
       "thermres": 0.01,
       "symbol": "Int_HullReinforcement_Size2_Class2",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 230,
@@ -87,8 +95,10 @@
       "rating": "E",
       "thermres": 0.015,
       "symbol": "Int_HullReinforcement_Size3_Class1",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 260,
@@ -105,8 +115,10 @@
       "rating": "D",
       "thermres": 0.015,
       "symbol": "Int_HullReinforcement_Size3_Class2",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 300,
@@ -123,8 +135,10 @@
       "rating": "E",
       "thermres": 0.02,
       "symbol": "Int_HullReinforcement_Size4_Class1",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 330,
@@ -141,8 +155,10 @@
       "rating": "D",
       "thermres": 0.02,
       "symbol": "Int_HullReinforcement_Size4_Class2",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 360,
@@ -159,8 +175,10 @@
       "rating": "E",
       "thermres": 0.025,
       "symbol": "Int_HullReinforcement_Size5_Class1",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     },
     {
       "hullreinforcement": 390,
@@ -177,8 +195,10 @@
       "rating": "D",
       "thermres": 0.025,
       "symbol": "Int_HullReinforcement_Size5_Class2",
-      "ukName": "Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to damage."
+      "ukName": "Hull Reinforcement Package",
+      "ukDiscript": "Increases the ship's hull integrity and resistance to damage.",
+      "name": "Hull Reinforcement Package",
+      "entitlement": ""
     }
   ]
 }

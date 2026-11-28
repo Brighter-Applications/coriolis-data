@@ -13,7 +13,10 @@
       "range": 2000,
       "rating": "E",
       "scantime": 10,
-      "symbol": "Hpt_CloudScanner_Size0_Class1"
+      "symbol": "Hpt_CloudScanner_Size0_Class1",
+      "name": "Frame Shift Wake Scanner",
+      "ukName": "Frame Shift Wake Scanner",
+      "entitlement": ""
     },
     {
       "class": 0,
@@ -28,7 +31,10 @@
       "range": 2500,
       "rating": "D",
       "scantime": 10,
-      "symbol": "Hpt_CloudScanner_Size0_Class2"
+      "symbol": "Hpt_CloudScanner_Size0_Class2",
+      "name": "Frame Shift Wake Scanner",
+      "ukName": "Frame Shift Wake Scanner",
+      "entitlement": ""
     },
     {
       "class": 0,
@@ -43,7 +49,10 @@
       "range": 3000,
       "rating": "C",
       "scantime": 10,
-      "symbol": "Hpt_CloudScanner_Size0_Class3"
+      "symbol": "Hpt_CloudScanner_Size0_Class3",
+      "name": "Frame Shift Wake Scanner",
+      "ukName": "Frame Shift Wake Scanner",
+      "entitlement": ""
     },
     {
       "class": 0,
@@ -58,7 +67,10 @@
       "range": 3500,
       "rating": "B",
       "scantime": 10,
-      "symbol": "Hpt_CloudScanner_Size0_Class4"
+      "symbol": "Hpt_CloudScanner_Size0_Class4",
+      "name": "Frame Shift Wake Scanner",
+      "ukName": "Frame Shift Wake Scanner",
+      "entitlement": ""
     },
     {
       "class": 0,
@@ -73,7 +85,10 @@
       "range": 4000,
       "rating": "A",
       "scantime": 10,
-      "symbol": "Hpt_CloudScanner_Size0_Class5"
+      "symbol": "Hpt_CloudScanner_Size0_Class5",
+      "name": "Frame Shift Wake Scanner",
+      "ukName": "Frame Shift Wake Scanner",
+      "entitlement": ""
     }
   ]
 }

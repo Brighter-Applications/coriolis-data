@@ -31,7 +31,10 @@
       "rating": "D",
       "reload": 1,
       "thermload": 12,
-      "symbol": "Hpt_Railgun_Fixed_Small"
+      "symbol": "Hpt_Railgun_Fixed_Small",
+      "name": "Rail Gun",
+      "ukName": "Rail Gun",
+      "entitlement": ""
     },
     {
       "ammo": 80,
@@ -64,7 +67,10 @@
       "rating": "B",
       "reload": 1,
       "thermload": 20,
-      "symbol": "Hpt_Railgun_Fixed_Medium"
+      "symbol": "Hpt_Railgun_Fixed_Medium",
+      "name": "Rail Gun",
+      "ukName": "Rail Gun",
+      "entitlement": ""
     },
     {
       "ammo": 240,
@@ -103,7 +109,9 @@
       "rating": "B",
       "reload": 1.2,
       "thermload": 11,
-      "symbol": "Hpt_Railgun_Fixed_Medium_Burst"
+      "symbol": "Hpt_Railgun_Fixed_Medium_Burst",
+      "ukName": "Imperial Hammer Rail Gun",
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200010"
     },
     {
       "ammo": 80,

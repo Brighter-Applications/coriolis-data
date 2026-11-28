@@ -14,8 +14,10 @@
       "rating": "E",
       "time": 300,
       "symbol": "Int_DroneControl_Collection_Size1_Class1",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -31,8 +33,10 @@
       "rating": "D",
       "time": 600,
       "symbol": "Int_DroneControl_Collection_Size1_Class2",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -48,8 +52,10 @@
       "rating": "C",
       "time": 510,
       "symbol": "Int_DroneControl_Collection_Size1_Class3",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -65,8 +71,10 @@
       "rating": "B",
       "time": 420,
       "symbol": "Int_DroneControl_Collection_Size1_Class4",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 1,
@@ -82,8 +90,10 @@
       "rating": "A",
       "time": 720,
       "symbol": "Int_DroneControl_Collection_Size1_Class5",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -99,8 +109,10 @@
       "rating": "E",
       "time": 300,
       "symbol": "Int_DroneControl_Collection_Size3_Class1",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -116,8 +128,10 @@
       "rating": "D",
       "time": 600,
       "symbol": "Int_DroneControl_Collection_Size3_Class2",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -133,8 +147,10 @@
       "rating": "C",
       "time": 510,
       "symbol": "Int_DroneControl_Collection_Size3_Class3",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -150,8 +166,10 @@
       "rating": "B",
       "time": 420,
       "symbol": "Int_DroneControl_Collection_Size3_Class4",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 3,
@@ -167,8 +185,10 @@
       "rating": "A",
       "time": 720,
       "symbol": "Int_DroneControl_Collection_Size3_Class5",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -184,8 +204,10 @@
       "rating": "E",
       "time": 300,
       "symbol": "Int_DroneControl_Collection_Size5_Class1",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -201,8 +223,10 @@
       "rating": "D",
       "time": 600,
       "symbol": "Int_DroneControl_Collection_Size5_Class2",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -218,8 +242,10 @@
       "rating": "C",
       "time": 510,
       "symbol": "Int_DroneControl_Collection_Size5_Class3",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -235,8 +261,10 @@
       "rating": "B",
       "time": 420,
       "symbol": "Int_DroneControl_Collection_Size5_Class4",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 5,
@@ -252,8 +280,10 @@
       "rating": "A",
       "time": 720,
       "symbol": "Int_DroneControl_Collection_Size5_Class5",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -269,8 +299,10 @@
       "rating": "E",
       "time": 300,
       "symbol": "Int_DroneControl_Collection_Size7_Class1",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -286,8 +318,10 @@
       "rating": "D",
       "time": 600,
       "symbol": "Int_DroneControl_Collection_Size7_Class2",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -303,8 +337,10 @@
       "rating": "C",
       "time": 510,
       "symbol": "Int_DroneControl_Collection_Size7_Class3",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -320,8 +356,10 @@
       "rating": "B",
       "time": 420,
       "symbol": "Int_DroneControl_Collection_Size7_Class4",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     },
     {
       "class": 7,
@@ -337,8 +375,10 @@
       "rating": "A",
       "time": 720,
       "symbol": "Int_DroneControl_Collection_Size7_Class5",
-      "ukName": "Collector",
-      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically."
+      "ukName": "Collector Limpet Controller",
+      "ukDiscript": "Controls limpets to collect canisters and asteroid chunks automatically.",
+      "name": "Collector Limpet Controller",
+      "entitlement": ""
     }
   ]
 }

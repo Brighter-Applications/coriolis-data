@@ -16,7 +16,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size1_Class1",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 99,
@@ -34,7 +36,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size1_Class2",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 135,
@@ -52,7 +56,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size2_Class1",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 171,
@@ -70,7 +76,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size2_Class2",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 207,
@@ -88,7 +96,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size3_Class1",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 234,
@@ -106,7 +116,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size3_Class2",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 270,
@@ -124,7 +136,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size4_Class1",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 297,
@@ -142,7 +156,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size4_Class2",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 324,
@@ -160,7 +176,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size5_Class1",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     },
     {
       "hullreinforcement": 351,
@@ -178,7 +196,9 @@
       "causres": 0.03,
       "symbol": "Int_MetaAlloyHullReinforcement_Size5_Class2",
       "ukName": "Meta Alloy Hull Reinforcement",
-      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage."
+      "ukDiscript": "Increases the ship's hull integrity and resistance to caustic damage.",
+      "name": "Meta Alloy Hull Reinforcement Package",
+      "entitlement": "ELITE_HORIZONS_V_METAHULL"
     }
   ]
 }

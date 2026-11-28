@@ -11,9 +11,11 @@
       "mass": 9,
       "power": 0.5,
       "rating": "F",
-      "symbol": "Int_MKIILargeBuggyBay_Size2_Class3",
-      "ukName": "MkII Large Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "symbol": "Int_MkIILargeBuggyBay_Size2_Class3",
+      "ukName": "Mk II Large Planetary Vehicle Hangar",
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Mk II Large Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 2,
@@ -26,9 +28,11 @@
       "mass": 15,
       "power": 0.8,
       "rating": "F",
-      "symbol": "Int_MKIILargeBuggyBay_Size4_Class3",
-      "ukName": "MkII Large Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "symbol": "Int_MkIILargeBuggyBay_Size4_Class3",
+      "ukName": "Mk II Large Planetary Vehicle Hangar",
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Mk II Large Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 4,
@@ -41,9 +45,11 @@
       "mass": 25.5,
       "power": 1.2,
       "rating": "F",
-      "symbol": "Int_MKIILargeBuggyBay_Size6_Class3",
-      "ukName": "MkII Large Planetary Vehicle Hangar",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "symbol": "Int_MkIILargeBuggyBay_Size6_Class3",
+      "ukName": "Mk II Large Planetary Vehicle Hangar",
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Mk II Large Planetary Vehicle Hangar",
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS"
     },
     {
       "bays": 1,
@@ -56,9 +62,11 @@
       "mass": 9,
       "power": 0.5,
       "rating": "F",
-      "symbol": "Int_MKIILargeBuggyBay_Size2_Class3_Free",
-      "ukName": "MkII Large Planetary Vehicle Hangar FREE",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "symbol": "Int_MkIILargeBuggyBay_Size2_Class3_Free",
+      "ukName": "Mk II Large Planetary Vehicle Hangar",
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Mk II Large Planetary Vehicle Hangar",
+      "entitlement": "ELITE_V_LARGEBUGGYBAY_FREE"
     },
     {
       "bays": 2,
@@ -71,9 +79,11 @@
       "mass": 15,
       "power": 0.8,
       "rating": "F",
-      "symbol": "Int_MKIILargeBuggyBay_Size4_Class3_Free",
-      "ukName": "MkII Large Planetary Vehicle Hangar FREE",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "symbol": "Int_MkIILargeBuggyBay_Size4_Class3_Free",
+      "ukName": "Mk II Large Planetary Vehicle Hangar",
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Mk II Large Planetary Vehicle Hangar",
+      "entitlement": "ELITE_V_LARGEBUGGYBAY_FREE"
     },
     {
       "bays": 4,
@@ -86,9 +96,11 @@
       "mass": 25.5,
       "power": 1.2,
       "rating": "F",
-      "symbol": "Int_MKIILargeBuggyBay_Size6_Class3_Free",
-      "ukName": "MkII Large Planetary Vehicle Hangar FREE",
-      "ukDiscript": "A module designed to house ground-based vehicles."
+      "symbol": "Int_MkIILargeBuggyBay_Size6_Class3_Free",
+      "ukName": "Mk II Large Planetary Vehicle Hangar",
+      "ukDiscript": "A module designed to house ground-based vehicles.",
+      "name": "Mk II Large Planetary Vehicle Hangar",
+      "entitlement": "ELITE_V_LARGEBUGGYBAY_FREE"
     }
   ]
 }
