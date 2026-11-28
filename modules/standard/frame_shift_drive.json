@@ -652,6 +652,7 @@
     {
       "class": 8,
       "cost": 61546940,
+      "edID": 129036580,
       "boot": 10,
       "fuelmul": 0.013,
       "fuelpower": 2.90,
@@ -672,6 +673,7 @@
     {
       "class": 8,
       "cost": 20515650,
+      "edID": 129036579,
       "fuelmul": 0.012,
       "fuelpower": 2.90,
       "grp": "fsd",
@@ -691,6 +693,7 @@
     {
       "class": 8,
       "cost": 20515650,
+      "edID": 129036578,
       "fuelmul": 0.012,
       "fuelpower": 2.90,
       "grp": "fsd",
@@ -710,6 +713,7 @@
     {
       "class": 8,
       "cost": 20515650,
+      "edID": 129036577,
       "fuelmul": 0.012,
       "fuelpower": 2.90,
       "grp": "fsd",
@@ -729,6 +733,7 @@
     {
       "class": 8,
       "cost": 6838550,
+      "edID": 129036576,
       "fuelmul": 0.008,
       "fuelpower": 2.90,
       "grp": "fsd",
