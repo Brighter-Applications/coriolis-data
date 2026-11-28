@@ -425,7 +425,7 @@
       "symbol": "Hpt_Slugshot_Gimbal_Small",
       "thermload": 0.4,
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Double Screaming Fragment Cannon"
     },
     {
       "ammo": 192,
@@ -479,7 +479,7 @@
       "symbol": "Hpt_Slugshot_Gimbal_Large",
       "thermload": 1.4,
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Double Screaming Fragment Cannon"
     }
   ]
 }

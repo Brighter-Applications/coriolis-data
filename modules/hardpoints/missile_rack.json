@@ -439,7 +439,7 @@
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Lockdown Seeker Missile Rack"
     },
     {
       "ammo": 36,
@@ -489,7 +489,7 @@
       "symbol": "Hpt_BasicMissileRack_Fixed_Large",
       "thermload": 3.6,
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Lockdown Seeker Missile Rack"
     },
     {
       "ammo": 18,
@@ -541,7 +541,7 @@
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Lightweight Thermal Seeker Missile Rack"
     },
     {
       "ammo": 18,
@@ -593,7 +593,7 @@
       "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Drag Seeker Missile Rack"
     },
     {
       "ammo": 36,
@@ -644,7 +644,7 @@
       "symbol": "Hpt_BasicMissileRack_Fixed_Large",
       "thermload": 3.6,
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Exposing Missiles"
     }
   ]
 }

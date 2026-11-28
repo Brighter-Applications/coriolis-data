@@ -712,10 +712,10 @@
       "ship": [
         "explorer_nx"
       ],
-      "symbol": "Int_Hyperdrive_Overcharge_Size8_Class5_Overchargebooster_MkII",
+      "symbol": "Int_Hyperdrive_Overcharge_Size8_Class5_OverchargeBooster_MkII",
       "thermload": 50,
       "ukDiscript": "Faster-than-light capable ship drive, featuring experimental overcharge capabilities, necessary for supercruise travel and hyperspace jumps between star systems.",
-      "ukName": "MkII Frame Shift Drive (SCO)"
+      "ukName": "Mk II Supercharge Optimised Frame Shift Drive (SCO)"
     },
     {
       "boot": 10,

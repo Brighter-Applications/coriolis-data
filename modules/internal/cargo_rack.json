@@ -298,7 +298,7 @@
       "rating": "E",
       "symbol": "Int_CargoRack_Size5_Class1",
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Extended Cargo Rack"
     },
     {
       "cargo": 64,
@@ -327,7 +327,7 @@
       "rating": "E",
       "symbol": "Int_CargoRack_Size6_Class1",
       "ukDiscript": null,
-      "ukName": null
+      "ukName": "Extended Cargo Rack"
     }
   ]
 }

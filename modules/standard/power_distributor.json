@@ -1136,7 +1136,7 @@
       "syscap": 35,
       "sysrate": 3.2,
       "ukDiscript": null,
-      "ukName": null,
+      "ukName": "Support Focused Power Distributor",
       "wepcap": 50,
       "weprate": 5.2
     },
@@ -1172,7 +1172,7 @@
       "syscap": 29,
       "sysrate": 2.5,
       "ukDiscript": null,
-      "ukName": null,
+      "ukName": "Balanced Power Distributor",
       "wepcap": 41,
       "weprate": 4.3
     },
@@ -1208,7 +1208,7 @@
       "syscap": 23,
       "sysrate": 1.9,
       "ukDiscript": null,
-      "ukName": null,
+      "ukName": "Support Focused Power Distributor",
       "wepcap": 32,
       "weprate": 3.5
     },
@@ -1244,7 +1244,7 @@
       "syscap": 17,
       "sysrate": 1.4,
       "ukDiscript": null,
-      "ukName": null,
+      "ukName": "Support Focused Power Distributor",
       "wepcap": 24,
       "weprate": 2.6
     },
@@ -1280,7 +1280,7 @@
       "syscap": 18,
       "sysrate": 1.3,
       "ukDiscript": null,
-      "ukName": null,
+      "ukName": "Support Focused Power Distributor",
       "wepcap": 24,
       "weprate": 2.8
     },
@@ -1316,7 +1316,7 @@
       "syscap": 14,
       "sysrate": 1,
       "ukDiscript": null,
-      "ukName": null,
+      "ukName": "Support Focused Power Distributor",
       "wepcap": 18,
       "weprate": 2.1
     },
