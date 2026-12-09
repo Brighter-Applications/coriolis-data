@@ -39,8 +39,14 @@
       }
     },
     "modifications": [
-      "integrity",
-      "power"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      }
     ]
   },
   "bh": {
@@ -222,12 +228,30 @@
       }
     },
     "modifications": [
-      "causres",
-      "explres",
-      "hullboost",
-      "kinres",
-      "mass",
-      "thermres"
+      {
+        "feature": "causres",
+        "fDevName": null
+      },
+      {
+        "feature": "explres",
+        "fDevName": "ExplosiveResistance"
+      },
+      {
+        "feature": "hullboost",
+        "fDevName": "DefenceModifierHealthMultiplier"
+      },
+      {
+        "feature": "kinres",
+        "fDevName": "KineticResistance"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "thermres",
+        "fDevName": "ThermicResistance"
+      }
     ],
     "specials": [
       "special_armour_kinetic",
@@ -499,18 +523,54 @@
       }
     },
     "modifications": [
-      "damage",
-      "damagedist",
-      "distdraw",
-      "falloff",
-      "fallofffromrange",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "thermload"
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_concordant_sequence",
@@ -688,17 +748,50 @@
       }
     },
     "modifications": [
-      "brokenregen",
-      "distdraw",
-      "explres",
-      "integrity",
-      "kinres",
-      "mass",
-      "optmass",
-      "optmul",
-      "power",
-      "regen",
-      "thermres"
+      {
+        "feature": "brokenregen",
+        "fDevName": "BrokenRegenRate"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "EnergyPerRegen"
+      },
+      {
+        "feature": "explres",
+        "fDevName": "ExplosiveResistance"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "kinres",
+        "fDevName": "KineticResistance"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "optmass",
+        "fDevName": "ShieldGenOptimalMass"
+      },
+      {
+        "feature": "optmul",
+        "fDevName": "ShieldGenStrength"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "regen",
+        "fDevName": "RegenRate"
+      },
+      {
+        "feature": "thermres",
+        "fDevName": "ThermicResistance"
+      }
     ],
     "specials": [
       "special_shield_regenerative",
@@ -1003,23 +1096,74 @@
       }
     },
     "modifications": [
-      "ammo",
-      "clip",
-      "damage",
-      "damagedist",
-      "distdraw",
-      "falloff",
-      "fallofffromrange",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "reload",
-      "rof",
-      "shotspeed",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "shotspeed",
+        "fDevName": "ShotSpeed"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_auto_loader",
@@ -1168,9 +1312,18 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      }
     ]
   },
   "ch": {
@@ -1289,11 +1442,26 @@
       }
     },
     "modifications": [
-      "ammo",
-      "integrity",
-      "mass",
-      "power",
-      "reload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      }
     ]
   },
   "cr": {
@@ -1307,20 +1475,19 @@
       }
     },
     "modifications": [
-      "cargo"
+      {
+        "feature": "cargo",
+        "fDevName": "CargoCapacity"
+      }
     ]
   },
   "crl": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "rpl": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "cs": {
     "blueprints": {
@@ -1686,12 +1853,30 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power",
-      "angle",
-      "range",
-      "scantime"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "angle",
+        "fDevName": "MaxAngle"
+      },
+      {
+        "feature": "range",
+        "fDevName": "ScannerRange"
+      },
+      {
+        "feature": "scantime",
+        "fDevName": "ScannerTimeToScan"
+      }
     ]
   },
   "csl": {
@@ -1810,18 +1995,31 @@
       }
     },
     "modifications": [
-      "ammo",
-      "integrity",
-      "mass",
-      "power",
-      "reload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      }
     ]
   },
   "dc": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "ec": {
     "blueprints": {
@@ -1929,9 +2127,18 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      }
     ]
   },
   "fc": {
@@ -2197,25 +2404,82 @@
       }
     },
     "modifications": [
-      "ammo",
-      "burst",
-      "burstrof",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "reload",
-      "rof",
-      "shotspeed",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "burst",
+        "fDevName": "weapon_burst_size"
+      },
+      {
+        "feature": "burstrof",
+        "fDevName": "weapon_burst_rof"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "shotspeed",
+        "fDevName": "ShotSpeed"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_corrosive_shell",
@@ -2231,16 +2495,12 @@
     ]
   },
   "rfl": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "fh": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "fi": {
     "blueprints": {
@@ -2320,12 +2580,30 @@
       }
     },
     "modifications": [
-      "boot",
-      "facinglimit",
-      "integrity",
-      "mass",
-      "power",
-      "ranget"
+      {
+        "feature": "boot",
+        "fDevName": "BootTime"
+      },
+      {
+        "feature": "facinglimit",
+        "fDevName": "FSDInterdictorFacingLimit"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "ranget",
+        "fDevName": "FSDInterdictorRange"
+      }
     ]
   },
   "fs": {
@@ -2404,9 +2682,18 @@
       }
     },
     "modifications": [
-      "integrity",
-      "power",
-      "rate"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "rate",
+        "fDevName": "FuelScoopRate"
+      }
     ]
   },
   "fsd": {
@@ -2557,13 +2844,34 @@
       }
     },
     "modifications": [
-      "boot",
-      "integrity",
-      "mass",
-      "maxfuel",
-      "optmass",
-      "power",
-      "thermload"
+      {
+        "feature": "boot",
+        "fDevName": "BootTime"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "maxfuel",
+        "fDevName": "FSDMaxFuelPerJump"
+      },
+      {
+        "feature": "optmass",
+        "fDevName": "FSDOptimalMass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "FSDHeatRate"
+      }
     ],
     "specials": [
       "special_fsd_fuelcapacity",
@@ -2574,10 +2882,8 @@
     ]
   },
   "ft": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "fx": {
     "blueprints": {
@@ -2712,9 +3018,18 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      }
     ]
   },
   "hb": {
@@ -2850,9 +3165,18 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      }
     ]
   },
   "hr": {
@@ -3034,13 +3358,34 @@
       }
     },
     "modifications": [
-      "hullboost",
-      "hullreinforcement",
-      "causres",
-      "explres",
-      "kinres",
-      "mass",
-      "thermres"
+      {
+        "feature": "hullboost",
+        "fDevName": "DefenceModifierHealthMultiplier"
+      },
+      {
+        "feature": "hullreinforcement",
+        "fDevName": "DefenceModifierHealthAddition"
+      },
+      {
+        "feature": "causres",
+        "fDevName": null
+      },
+      {
+        "feature": "explres",
+        "fDevName": "ExplosiveResistance"
+      },
+      {
+        "feature": "kinres",
+        "fDevName": "KineticResistance"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "thermres",
+        "fDevName": "ThermicResistance"
+      }
     ],
     "specials": [
       "special_hullreinforcement_thermic",
@@ -3165,11 +3510,26 @@
       }
     },
     "modifications": [
-      "ammo",
-      "integrity",
-      "mass",
-      "power",
-      "reload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      }
     ]
   },
   "kw": {
@@ -3434,12 +3794,30 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power",
-      "angle",
-      "range",
-      "scantime"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "angle",
+        "fDevName": "MaxAngle"
+      },
+      {
+        "feature": "range",
+        "fDevName": "ScannerRange"
+      },
+      {
+        "feature": "scantime",
+        "fDevName": "ScannerTimeToScan"
+      }
     ]
   },
   "ls": {
@@ -3557,10 +3935,22 @@
       }
     },
     "modifications": [
-      "boot",
-      "integrity",
-      "mass",
-      "power"
+      {
+        "feature": "boot",
+        "fDevName": "BootTime"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      }
     ]
   },
   "mc": {
@@ -3863,23 +4253,74 @@
       }
     },
     "modifications": [
-      "ammo",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "reload",
-      "rof",
-      "shotspeed",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "shotspeed",
+        "fDevName": "ShotSpeed"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_auto_loader",
@@ -4195,23 +4636,74 @@
       }
     },
     "modifications": [
-      "ammo",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "reload",
-      "rof",
-      "shotspeed",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "shotspeed",
+        "fDevName": "ShotSpeed"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_auto_loader",
@@ -4228,28 +4720,44 @@
     ]
   },
   "axmc": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "axmce": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "ml": {
-    "blueprints": {
-    },
+    "blueprints": [],
     "modifications": [
-      "integrity",
-      "power",
-      "damage",
-      "distdraw",
-      "thermload",
-      "range",
-      "falloff"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      }
     ]
   },
   "mr": {
@@ -4404,21 +4912,66 @@
       }
     },
     "modifications": [
-      "ammo",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "reload",
-      "rof",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials_S": [
       "special_drag_munitions",
@@ -4451,187 +5004,6 @@
           "1": {
             "engineers": [
               "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "2": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "3": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "4": {
-            "engineers": [
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "5": {
-            "engineers": [
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          }
-        }
-      },
-      "Weapon_LightWeight": {
-        "grades": {
-          "1": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "2": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "3": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "4": {
-            "engineers": [
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "5": {
-            "engineers": [
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          }
-        }
-      },
-      "Weapon_RapidFire": {
-        "grades": {
-          "1": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "2": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "3": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "4": {
-            "engineers": [
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "5": {
-            "engineers": [
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          }
-        }
-      },
-      "Weapon_Sturdy": {
-        "grades": {
-          "1": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "2": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "3": {
-            "engineers": [
-              "Juri Ishmaak",
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "4": {
-            "engineers": [
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          },
-          "5": {
-            "engineers": [
-              "Liz Ryder",
-              "Petra Olmanova"
-            ]
-          }
-        }
-      }
-    },
-    "modifications": [
-      "ammo",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "reload",
-      "rof",
-      "thermload"
-    ],
-    "specials_D": [
-      "special_emissive_munitions",
-      "special_fsd_interrupt",
-      "special_overload_munitions",
-      "special_thermal_cascade",
-      "special_weapon_damage",
-      "special_weapon_efficient",
-      "special_weapon_rateoffire",
-      "special_weapon_toughened",
-      "special_weapon_lightweight",
-      "special_penetrator_munitions"
-    ]
-  },
-  "amr": {
-    "blueprints": {
-      "Weapon_HighCapacity": {
-        "grades": {
-          "1": {
-            "engineers": [
-              "Juri Ishmaak",
               "Liz Ryder"
             ]
           },
@@ -4757,21 +5129,66 @@
       }
     },
     "modifications": [
-      "ammo",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "reload",
-      "rof",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials_D": [
       "special_emissive_munitions",
@@ -4787,30 +5204,32 @@
     ]
   },
   "axmr": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "axmre": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "ews": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "mrp": {
-    "blueprints": {
-    },
+    "blueprints": [],
     "modifications": [
-      "mass",
-      "integrity",
-      "protection"
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "protection",
+        "fDevName": null
+      }
     ]
   },
   "nl": {
@@ -4965,21 +5384,66 @@
       }
     },
     "modifications": [
-      "ammo",
-      "boot",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "reload",
-      "rof",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "boot",
+        "fDevName": "BootTime"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_ion_disruptor",
@@ -4996,64 +5460,44 @@
     ]
   },
   "gpc": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "gpl": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "gsrp": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "gfsb": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "ghrp": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "gmrp": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "tbsc": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "gsc": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "gpp": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "ggc": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "pa": {
     "blueprints": {
@@ -5347,23 +5791,74 @@
       }
     },
     "modifications": [
-      "ammo",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "reload",
-      "shotspeed",
-      "rof",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "shotspeed",
+        "fDevName": "ShotSpeed"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_blinding_shell",
@@ -5381,10 +5876,8 @@
     ]
   },
   "pas": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "pc": {
     "blueprints": {
@@ -5519,34 +6012,35 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      }
     ]
   },
   "pce": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "pci": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "pcm": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "pcq": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "pd": {
     "blueprints": {
@@ -5792,16 +6286,46 @@
       }
     },
     "modifications": [
-      "boot",
-      "engcap",
-      "engrate",
-      "integrity",
-      "mass",
-      "power",
-      "syscap",
-      "sysrate",
-      "wepcap",
-      "weprate"
+      {
+        "feature": "boot",
+        "fDevName": "BootTime"
+      },
+      {
+        "feature": "engcap",
+        "fDevName": "EnginesCapacity"
+      },
+      {
+        "feature": "engrate",
+        "fDevName": "EnginesRecharge"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "syscap",
+        "fDevName": "SystemsCapacity"
+      },
+      {
+        "feature": "sysrate",
+        "fDevName": "SystemsRecharge"
+      },
+      {
+        "feature": "wepcap",
+        "fDevName": "WeaponsCapacity"
+      },
+      {
+        "feature": "weprate",
+        "fDevName": "WeaponsRecharge"
+      }
     ],
     "specials": [
       "special_powerdistributor_capacity",
@@ -6156,19 +6680,58 @@
       }
     },
     "modifications": [
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "rof",
-      "thermload"
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_concordant_sequence",
@@ -6299,11 +6862,26 @@
       }
     },
     "modifications": [
-      "ammo",
-      "integrity",
-      "mass",
-      "power",
-      "reload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      }
     ]
   },
   "pp": {
@@ -6427,10 +7005,22 @@
       }
     },
     "modifications": [
-      "eff",
-      "integrity",
-      "mass",
-      "pgen"
+      {
+        "feature": "eff",
+        "fDevName": "HeatEfficiency"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "pgen",
+        "fDevName": "PowerCapacity"
+      }
     ],
     "specials": [
       "special_powerplant_highcharge",
@@ -6603,17 +7193,50 @@
       }
     },
     "modifications": [
-      "brokenregen",
-      "distdraw",
-      "explres",
-      "integrity",
-      "kinres",
-      "mass",
-      "optmass",
-      "optmul",
-      "power",
-      "regen",
-      "thermres"
+      {
+        "feature": "brokenregen",
+        "fDevName": "BrokenRegenRate"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "EnergyPerRegen"
+      },
+      {
+        "feature": "explres",
+        "fDevName": "ExplosiveResistance"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "kinres",
+        "fDevName": "KineticResistance"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "optmass",
+        "fDevName": "ShieldGenOptimalMass"
+      },
+      {
+        "feature": "optmul",
+        "fDevName": "ShieldGenStrength"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "regen",
+        "fDevName": "RegenRate"
+      },
+      {
+        "feature": "thermres",
+        "fDevName": "ThermicResistance"
+      }
     ],
     "specials": [
       "special_shield_regenerative",
@@ -6627,10 +7250,8 @@
     ]
   },
   "pv": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "rf": {
     "blueprints": {
@@ -6672,8 +7293,14 @@
       }
     },
     "modifications": [
-      "integrity",
-      "power"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      }
     ]
   },
   "rg": {
@@ -6865,22 +7492,70 @@
       }
     },
     "modifications": [
-      "ammo",
-      "clip",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "reload",
-      "rof",
-      "thermload"
+      {
+        "feature": "ammo",
+        "fDevName": "AmmoMaximum"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "reload",
+        "fDevName": "ReloadTime"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_feedback_cascade",
@@ -7080,11 +7755,26 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power",
-      "range",
-      "angle"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "Range"
+      },
+      {
+        "feature": "angle",
+        "fDevName": "SensorTargetScanAngle"
+      }
     ]
   },
   "sb": {
@@ -7281,13 +7971,34 @@
       }
     },
     "modifications": [
-      "explres",
-      "integrity",
-      "kinres",
-      "mass",
-      "power",
-      "shieldboost",
-      "thermres"
+      {
+        "feature": "explres",
+        "fDevName": "ExplosiveResistance"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "kinres",
+        "fDevName": "KineticResistance"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "shieldboost",
+        "fDevName": "DefenceModifierShieldMultiplier"
+      },
+      {
+        "feature": "thermres",
+        "fDevName": "ThermicResistance"
+      }
     ],
     "specials": [
       "special_shieldbooster_thermic",
@@ -7299,16 +8010,12 @@
     ]
   },
   "sfn": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "sc": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "scb": {
     "blueprints": {
@@ -7370,15 +8077,42 @@
       }
     },
     "modifications": [
-      "boot",
-      "clip",
-      "duration",
-      "integrity",
-      "mass",
-      "power",
-      "shieldreinforcement",
-      "spinup",
-      "thermload"
+      {
+        "feature": "boot",
+        "fDevName": "BootTime"
+      },
+      {
+        "feature": "clip",
+        "fDevName": "AmmoClipSize"
+      },
+      {
+        "feature": "duration",
+        "fDevName": "ShieldBankDuration"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "shieldreinforcement",
+        "fDevName": "ShieldBankReinforcement"
+      },
+      {
+        "feature": "spinup",
+        "fDevName": "ShieldBankSpinUp"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ShieldBankHeat"
+      }
     ],
     "specials": [
       "special_shieldcell_gradual",
@@ -7552,17 +8286,50 @@
       }
     },
     "modifications": [
-      "brokenregen",
-      "distdraw",
-      "explres",
-      "integrity",
-      "kinres",
-      "mass",
-      "optmass",
-      "optmul",
-      "power",
-      "regen",
-      "thermres"
+      {
+        "feature": "brokenregen",
+        "fDevName": "BrokenRegenRate"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "EnergyPerRegen"
+      },
+      {
+        "feature": "explres",
+        "fDevName": "ExplosiveResistance"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "kinres",
+        "fDevName": "KineticResistance"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "optmass",
+        "fDevName": "ShieldGenOptimalMass"
+      },
+      {
+        "feature": "optmul",
+        "fDevName": "ShieldGenStrength"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "regen",
+        "fDevName": "RegenRate"
+      },
+      {
+        "feature": "thermres",
+        "fDevName": "ThermicResistance"
+      }
     ],
     "specials": [
       "special_shield_regenerative",
@@ -7639,18 +8406,31 @@
       }
     },
     "modifications": [
-      "mass",
-      "angle",
-      "range",
-      "scanrate",
-      "proberadius"
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "angle",
+        "fDevName": "MaxAngle"
+      },
+      {
+        "feature": "range",
+        "fDevName": "ScannerRange"
+      },
+      {
+        "feature": "scanrate",
+        "fDevName": "DSS_RateMult"
+      },
+      {
+        "feature": "proberadius",
+        "fDevName": "DSS_PatchRadius"
+      }
     ]
   },
   "xs": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "t": {
     "blueprints": {
@@ -7788,12 +8568,30 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "optmass",
-      "optmul",
-      "power",
-      "thermload"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "optmass",
+        "fDevName": "EngineOptimalMass"
+      },
+      {
+        "feature": "optmul",
+        "fDevName": "EngineOptPerformance"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "EngineHeatRate"
+      }
     ],
     "specials": [
       "special_engine_cooled",
@@ -7881,19 +8679,58 @@
       }
     },
     "modifications": [
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "rof",
-      "thermload"
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_mass_lock_munition",
@@ -7908,10 +8745,8 @@
     ]
   },
   "ntp": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "ul": {
     "blueprints": {
@@ -8250,21 +9085,66 @@
       }
     },
     "modifications": [
-      "burst",
-      "burstrof",
-      "damage",
-      "damagedist",
-      "falloff",
-      "fallofffromrange",
-      "distdraw",
-      "integrity",
-      "jitter",
-      "mass",
-      "piercing",
-      "power",
-      "range",
-      "rof",
-      "thermload"
+      {
+        "feature": "burst",
+        "fDevName": "weapon_burst_size"
+      },
+      {
+        "feature": "burstrof",
+        "fDevName": "weapon_burst_rof"
+      },
+      {
+        "feature": "damage",
+        "fDevName": "Damage"
+      },
+      {
+        "feature": "damagedist",
+        "fDevName": null
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      },
+      {
+        "feature": "fallofffromrange",
+        "fDevName": "DamageFalloffRange"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "jitter",
+        "fDevName": "Jitter"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "piercing",
+        "fDevName": "ArmourPenetration"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "rof",
+        "fDevName": "RateOfFire"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      }
     ],
     "specials": [
       "special_concordant_sequence",
@@ -8541,79 +9421,99 @@
       }
     },
     "modifications": [
-      "integrity",
-      "mass",
-      "power",
-      "angle",
-      "range",
-      "scantime"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "mass",
+        "fDevName": "Mass"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "angle",
+        "fDevName": "MaxAngle"
+      },
+      {
+        "feature": "range",
+        "fDevName": "ScannerRange"
+      },
+      {
+        "feature": "scantime",
+        "fDevName": "ScannerTimeToScan"
+      }
     ]
   },
   "tbem": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "tbrfl": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "dtl": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "mahr": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "pwa": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "scl": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "sdm": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "abl": {
-    "blueprints": {
-    },
+    "blueprints": [],
     "modifications": [
-      "integrity",
-      "power",
-      "distdraw",
-      "thermload",
-      "range",
-      "shotspeed",
-      "falloff"
+      {
+        "feature": "integrity",
+        "fDevName": "Integrity"
+      },
+      {
+        "feature": "power",
+        "fDevName": "PowerDraw"
+      },
+      {
+        "feature": "distdraw",
+        "fDevName": "DistributorDraw"
+      },
+      {
+        "feature": "thermload",
+        "fDevName": "ThermalLoad"
+      },
+      {
+        "feature": "range",
+        "fDevName": "MaximumRange"
+      },
+      {
+        "feature": "shotspeed",
+        "fDevName": "ShotSpeed"
+      },
+      {
+        "feature": "falloff",
+        "fDevName": null
+      }
     ]
   },
   "mh": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   },
   "mm": {
-    "blueprints": {
-    },
-    "modifications": [
-    ]
+    "blueprints": [],
+    "modifications": []
   }
 }
