@@ -1,10 +1,14 @@
 {
   "sfn": [
     {
+      "activepower": 0.25,
       "class": 0,
+      "cooldown": 10,
       "cost": 63000,
-      "edID": 128771884,
+      "duration": 1,
       "eddbID": 1622,
+      "edID": 128771884,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
       "grp": "sfn",
       "id": "Sn",
       "integrity": 35,
@@ -12,30 +16,32 @@
       "name": "Shutdown Field Neutraliser",
       "passive": 1,
       "power": 0.2,
-      "activepower": 0.25,
-      "rating": "F",
-      "cooldown": 10,
-      "duration": 1,
       "range": 3000,
-      "symbol": "Hpt_AntiUnknownShutdown_Tiny"
+      "rating": "F",
+      "symbol": "Hpt_AntiUnknownShutdown_Tiny",
+      "ukDiscript": null,
+      "ukName": "Shutdown Field Neutraliser"
     },
     {
+      "activepower": 0.33,
       "class": 0,
+      "cooldown": 10,
       "cost": 150000,
+      "duration": 1,
+      "edID": 129022663,
+      "entitlement": "?",
       "grp": "sfn",
       "id": "4E",
-      "edID": 129022663,
       "integrity": 70,
       "mass": 3,
       "name": "Thargoid Pulse Neutraliser",
       "passive": 1,
       "power": 0.4,
-      "activepower": 0.33,
-      "rating": "E",
-      "cooldown": 10,
-      "duration": 1,
       "range": 0,
-      "symbol": "Hpt_AntiUnknownShutdown_Tiny_V2"
+      "rating": "E",
+      "symbol": "Hpt_AntiUnknownShutdown_Tiny_V2",
+      "ukDiscript": null,
+      "ukName": "Thargoid Pulse Neutraliser"
     }
   ]
 }

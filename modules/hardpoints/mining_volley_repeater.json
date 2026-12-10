@@ -1,33 +1,39 @@
 {
   "mvr": [
-        {
-        "breachdmg": 0.3,
-        "breachmax": 0.2,
-        "shotspeed": 167,
-        "breachmin": 0.1,
-        "class": 3,
-        "cost": 149910,
-        "damage": 0.3,
-        "damagedist": {
-            "T": 1
-        },
-        "distdraw": 0.3,
-        "edID": 129036137,
-        "falloff": 500,
-        "fireint": 0.05,
-        "grp": "mvr",
-        "id": "7V",
-        "integrity": 61,
-        "mass": 8,
-        "mount": "F",
-        "ship": ["type_11_prospector", "anaconda2"],
-        "piercing": 18,
-        "power": 1.50,
-        "range": 500,
-        "rating": "C",
-        "thermload": 0.4,
-        "name": "Mining Volley Repeater",
-        "symbol": "Hpt_MiningToolV2_Fixed_Large"
-        }
-    ]
+    {
+      "breachdmg": 0.3,
+      "breachmax": 0.2,
+      "breachmin": 0.1,
+      "class": 3,
+      "cost": 149910,
+      "damage": 0.3,
+      "damagedist": {
+        "T": 1
+      },
+      "distdraw": 0.3,
+      "edID": 129036137,
+      "entitlement": "",
+      "falloff": 500,
+      "fireint": 0.05,
+      "grp": "mvr",
+      "id": "7V",
+      "integrity": 61,
+      "mass": 8,
+      "mount": "F",
+      "name": "Mining Volley Repeater",
+      "piercing": 18,
+      "power": 1.5,
+      "range": 500,
+      "rating": "C",
+      "ship": [
+        "type_11_prospector",
+        "anaconda2"
+      ],
+      "shotspeed": 167,
+      "symbol": "Hpt_MiningToolV2_Fixed_Large",
+      "thermload": 0.4,
+      "ukDiscript": null,
+      "ukName": "Mining Volley Repeater"
+    }
+  ]
 }

@@ -13,22 +13,26 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128666724,
       "eddbID": 1326,
-      "fireint": 2.0,
+      "edID": 128666724,
+      "entitlement": "",
+      "fireint": 2,
       "grp": "mr",
       "id": "2d",
       "integrity": 40,
       "mass": 2,
       "missile": "D",
       "mount": "F",
+      "name": "Missile Rack",
       "piercing": 60,
       "power": 0.4,
       "rating": "B",
       "reload": 5,
       "shotspeed": 750,
+      "symbol": "Hpt_DumbfireMissileRack_Fixed_Small",
       "thermload": 3.6,
-      "symbol": "Hpt_DumbfireMissileRack_Fixed_Small"
+      "ukDiscript": null,
+      "ukName": "Missile Rack"
     },
     {
       "ammo": 6,
@@ -43,23 +47,27 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128049492,
       "eddbID": 878,
+      "edID": 128049492,
+      "entitlement": "",
       "fireint": 3,
       "grp": "mr",
       "id": "2e",
       "integrity": 40,
       "mass": 2,
       "missile": "S",
-      "special": "Seeker",
       "mount": "F",
+      "name": "Missile Rack",
       "piercing": 60,
       "power": 0.6,
       "rating": "B",
       "reload": 12,
       "shotspeed": 625,
+      "special": "Seeker",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Small",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Small"
+      "ukDiscript": null,
+      "ukName": "Seeker Missile Rack"
     },
     {
       "ammo": 48,
@@ -74,10 +82,11 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128666725,
       "eddbID": 1327,
+      "edID": 128666725,
+      "entitlement": "",
       "eps": 0.12,
-      "fireint": 2.0,
+      "fireint": 2,
       "grp": "mr",
       "hps": 1.8,
       "id": "2f",
@@ -85,13 +94,16 @@
       "mass": 4,
       "missile": "D",
       "mount": "F",
+      "name": "Missile Rack",
       "piercing": 60,
       "power": 1.2,
       "rating": "B",
       "reload": 5,
       "shotspeed": 750,
+      "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Missile Rack"
     },
     {
       "ammo": 18,
@@ -106,8 +118,9 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128049493,
       "eddbID": 879,
+      "edID": 128049493,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -116,15 +129,18 @@
       "integrity": 51,
       "mass": 4,
       "missile": "S",
-      "special": "Seeker",
       "mount": "F",
+      "name": "Missile Rack",
       "piercing": 60,
       "power": 1.2,
       "rating": "B",
       "reload": 12,
       "shotspeed": 625,
+      "special": "Seeker",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Seeker Missile Rack"
     },
     {
       "ammo": 48,
@@ -140,25 +156,28 @@
       },
       "distdraw": 0.24,
       "eddbID": 1559,
-      "grp": "mr",
       "edID": 128732552,
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200100",
       "fireint": 3,
+      "grp": "mr",
       "id": "1z",
       "integrity": 51,
       "mass": 4,
       "missile": "D",
       "mount": "F",
       "name": "Rocket Propelled FSD Disruptor",
-      "special": "Grom/Containment",
       "piercing": 60,
       "power": 1.2,
-      "pp": "Yuri Grom",
       "powerplay": "True",
+      "pp": "Yuri Grom",
       "rating": "B",
       "reload": 5,
       "shotspeed": 750,
+      "special": "Grom\/Containment",
+      "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium_Lasso",
       "thermload": 3.6,
-      "symbol": "Hpt_DumbfireMissileRack_Fixed_Medium_Lasso"
+      "ukDiscript": null,
+      "ukName": "Rocket Propelled FSD Disruptor"
     },
     {
       "ammo": 120,
@@ -173,8 +192,9 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128671344,
       "eddbID": 1480,
+      "edID": 128671344,
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200080",
       "eps": 1.92,
       "fireint": 0.5,
       "grp": "mr",
@@ -187,15 +207,17 @@
       "name": "Pack-Hound",
       "piercing": 60,
       "power": 1.2,
-      "pp": "Li Yong-Rui",
       "powerplay": "True",
+      "pp": "Li Yong-Rui",
       "rating": "B",
       "reload": 5,
       "roundspershot": 4,
       "shotspeed": 600,
-      "thermload": 3.6,
       "special": "Pack-Hound",
-      "symbol": "Hpt_DrunkMissileRack_Fixed_Medium"
+      "symbol": "Hpt_DrunkMissileRack_Fixed_Medium",
+      "thermload": 3.6,
+      "ukDiscript": null,
+      "ukName": "Pack-Hound Missile Rack"
     },
     {
       "ammo": 96,
@@ -210,22 +232,26 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128891602,
       "eddbID": 1657,
-      "fireint": 2.0,
+      "edID": 128891602,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
+      "fireint": 2,
       "grp": "mr",
       "id": "yI",
       "integrity": 64,
       "mass": 8,
       "missile": "D",
       "mount": "F",
+      "name": "Missile Rack",
       "piercing": 60,
       "power": 1.62,
       "rating": "A",
       "reload": 5,
       "shotspeed": 750,
+      "symbol": "Hpt_DumbfireMissileRack_Fixed_Large",
       "thermload": 3.6,
-      "symbol": "Hpt_DumbfireMissileRack_Fixed_Large"
+      "ukDiscript": null,
+      "ukName": "Missile Rack"
     },
     {
       "ammo": 36,
@@ -240,23 +266,27 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128049494,
       "eddbID": 1656,
+      "edID": 128049494,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
       "fireint": 3,
       "grp": "mr",
       "id": "yJ",
       "integrity": 64,
       "mass": 8,
       "missile": "S",
-      "special": "Seeker",
       "mount": "F",
+      "name": "Missile Rack",
       "piercing": 60,
       "power": 1.62,
       "rating": "A",
       "reload": 12,
       "shotspeed": 625,
+      "special": "Seeker",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Large",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Large"
+      "ukDiscript": null,
+      "ukName": "Seeker Missile Rack"
     },
     {
       "ammo": 18,
@@ -271,6 +301,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -279,25 +311,32 @@
       "integrity": 51,
       "mass": 0.57,
       "missile": "S",
-      "special": "V1 Seeker (HCap+LW+TC)",
+      "mount": "F",
       "name": "V1 Seek (HCap+LW+TC)",
+      "piercing": 60,
+      "power": 1.2,
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": false,
-        "blueprints": ["Weapon_HighCapacity", "Weapon_LightWeight"],
+        "blueprints": [
+          "Weapon_HighCapacity",
+          "Weapon_LightWeight"
+        ],
         "grade": 5,
-        "experimentalEffects": ["special_thermal_cascade"],
+        "experimentalEffects": [
+          "special_thermal_cascade"
+        ],
         "canApplyExperimental": true,
         "description": "This module has been pre-engineered with Grade 5 High Cap, Lightweight modifications and Thermal Cascade Experimental Effect."
       },
-      "mount": "F",
-      "piercing": 60,
-      "power": 1.2,
       "rating": "B",
       "reload": 12,
       "shotspeed": 625,
+      "special": "V1 Seeker (HCap+LW+TC)",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 18,
@@ -312,6 +351,8 @@
         "E": 1
       },
       "distdraw": 0.34,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 5.2,
       "grp": "mr",
@@ -320,26 +361,33 @@
       "integrity": 51,
       "mass": 6.25,
       "missile": "S",
-      "special": "Seeker (HCap+RF+Drag)",
+      "mount": "F",
       "name": "Seek (HCap+RF+Drag)",
+      "piercing": 60,
+      "power": 1.2,
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": false,
-        "blueprints": ["Weapon_HighCapacity", "Weapon_RapidFire"],
+        "blueprints": [
+          "Weapon_HighCapacity",
+          "Weapon_RapidFire"
+        ],
         "grade": 1,
-        "experimentalEffects": ["special_drag_munitions"],
+        "experimentalEffects": [
+          "special_drag_munitions"
+        ],
         "canApplyExperimental": true,
         "description": "This module has been pre-engineered with Grade 5 High Cap, Rapid Fire modifications and Drag Munitions Experimental Effect.",
         "availability": "CG"
       },
-      "mount": "F",
-      "piercing": 60,
-      "power": 1.2,
       "rating": "B",
       "reload": 34.28,
       "shotspeed": 625,
+      "special": "Seeker (HCap+RF+Drag)",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 18,
@@ -354,6 +402,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": 129045436,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -361,29 +411,35 @@
       "id": "zG",
       "integrity": 51,
       "mass": 4,
-      "mercModule": true,
       "mercCoin": 800,
+      "mercModule": true,
       "missile": "S",
-      "special": "Lockdown Seeker",
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_LockdownSeeker"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_fsd_interrupt"],
-        "description": "Pre-engineered Lockdown Seeker Missile Rack with FSD Interrupt effect. Increased mass, integrity, power draw and armour piercing with reduced rate of fire for FSD disruption capability.",
-        "availability": "MercCoin"
-      },
       "name": "Lockdown Seeker",
       "piercing": 60,
       "power": 1.2,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_LockdownSeeker"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_fsd_interrupt"
+        ],
+        "description": "Pre-engineered Lockdown Seeker Missile Rack with FSD Interrupt effect. Increased mass, integrity, power draw and armour piercing with reduced rate of fire for FSD disruption capability.",
+        "availability": "MercCoin"
+      },
       "rating": "B",
       "reload": 12,
       "shotspeed": 625,
+      "special": "Lockdown Seeker",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Lockdown Seeker Missile Rack"
     },
     {
       "ammo": 36,
@@ -398,34 +454,42 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": 129045437,
+      "entitlement": "",
       "fireint": 3,
       "grp": "mr",
       "id": "zH",
       "integrity": 64,
       "mass": 8,
-      "mercModule": true,
       "mercCoin": 900,
+      "mercModule": true,
       "missile": "S",
-      "special": "Lockdown Seeker",
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_LockdownSeeker"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_fsd_interrupt"],
-        "description": "Pre-engineered Lockdown Seeker Missile Rack with FSD Interrupt effect. Increased mass, integrity, power draw and armour piercing with reduced rate of fire for FSD disruption capability.",
-        "availability": "MercCoin"
-      },
       "name": "Lockdown Seeker",
       "piercing": 60,
       "power": 1.62,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_LockdownSeeker"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_fsd_interrupt"
+        ],
+        "description": "Pre-engineered Lockdown Seeker Missile Rack with FSD Interrupt effect. Increased mass, integrity, power draw and armour piercing with reduced rate of fire for FSD disruption capability.",
+        "availability": "MercCoin"
+      },
       "rating": "A",
       "reload": 12,
       "shotspeed": 625,
+      "special": "Lockdown Seeker",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Large",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Large"
+      "ukDiscript": null,
+      "ukName": "Lockdown Seeker Missile Rack"
     },
     {
       "ammo": 18,
@@ -440,6 +504,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": 129045435,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -447,29 +513,35 @@
       "id": "zI",
       "integrity": 51,
       "mass": 4,
-      "mercModule": true,
       "mercCoin": 800,
+      "mercModule": true,
       "missile": "S",
-      "special": "L/W Thermal Seeker",
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_LightweightThermalSeeker"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_thermal_cascade"],
-        "description": "Pre-engineered Lightweight Thermal Seeker Missile Rack with Thermal Cascade effect. Reduced mass, integrity and power draw with improved rate of fire and ammo capacity.",
-        "availability": "MercCoin"
-      },
       "name": "Lightweight Thermal Seeker",
       "piercing": 60,
       "power": 1.2,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_LightweightThermalSeeker"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_thermal_cascade"
+        ],
+        "description": "Pre-engineered Lightweight Thermal Seeker Missile Rack with Thermal Cascade effect. Reduced mass, integrity and power draw with improved rate of fire and ammo capacity.",
+        "availability": "MercCoin"
+      },
       "rating": "B",
       "reload": 12,
       "shotspeed": 625,
+      "special": "L\/W Thermal Seeker",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Lightweight Thermal Seeker Missile Rack"
     },
     {
       "ammo": 18,
@@ -484,6 +556,8 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edID": 129045434,
+      "entitlement": "",
       "eps": 0.07,
       "fireint": 3,
       "grp": "mr",
@@ -491,29 +565,35 @@
       "id": "zJ",
       "integrity": 51,
       "mass": 4,
-      "mercModule": true,
       "mercCoin": 800,
+      "mercModule": true,
       "missile": "S",
-      "special": "Drag Seeker",
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_DragSeeker"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_drag_munitions"],
-        "description": "Pre-engineered Drag Seeker Missile Rack with Drag Munitions effect. Increased mass, power draw and distributor draw with improved rate of fire, clip size and ammo capacity for engine disruption.",
-        "availability": "MercCoin"
-      },
       "name": "Drag Seeker",
       "piercing": 60,
       "power": 1.2,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_DragSeeker"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_drag_munitions"
+        ],
+        "description": "Pre-engineered Drag Seeker Missile Rack with Drag Munitions effect. Increased mass, power draw and distributor draw with improved rate of fire, clip size and ammo capacity for engine disruption.",
+        "availability": "MercCoin"
+      },
       "rating": "B",
       "reload": 12,
       "shotspeed": 625,
+      "special": "Drag Seeker",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Drag Seeker Missile Rack"
     },
     {
       "ammo": 36,
@@ -528,35 +608,43 @@
         "E": 1
       },
       "distdraw": 0.24,
+      "edId": "129046190",
+      "edID": 129046190,
+      "entitlement": "",
       "fireint": 3,
       "grp": "mr",
-      "edId": "129046190",
       "id": "8S",
       "integrity": 64,
       "mass": 8,
-      "mercModule": true,
       "mercCoin": 800,
+      "mercModule": true,
       "missile": "S",
-      "special": "Exposing Seeker",
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_ExposingSeeker"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_drag"],
-        "description": "Pre-engineered Exposing Seeker Missile Rack with Drag effect.",
-        "availability": "MercCoin"
-      },
       "name": "Lockdown Seeker",
       "piercing": 60,
       "power": 1.62,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_ExposingSeeker"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_drag"
+        ],
+        "description": "Pre-engineered Exposing Seeker Missile Rack with Drag effect.",
+        "availability": "MercCoin"
+      },
       "rating": "A",
       "reload": 12,
       "shotspeed": 625,
+      "special": "Exposing Seeker",
+      "symbol": "Hpt_BasicMissileRack_Fixed_Large",
       "thermload": 3.6,
-      "symbol": "Hpt_BasicMissileRack_Fixed_Large"
+      "ukDiscript": null,
+      "ukName": "Exposing Missiles"
     }
   ]
 }

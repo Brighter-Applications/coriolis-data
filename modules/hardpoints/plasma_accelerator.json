@@ -15,8 +15,9 @@
         "T": 0.2
       },
       "distdraw": 8.65,
-      "edID": 128049465,
       "eddbID": 873,
+      "edID": 128049465,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 3.03,
       "grp": "pa",
@@ -24,14 +25,17 @@
       "integrity": 51,
       "mass": 4,
       "mount": "F",
+      "name": "Plasma Accelerator",
       "piercing": 100,
       "power": 1.43,
       "range": 3500,
       "rating": "C",
       "reload": 6,
       "shotspeed": 875,
+      "symbol": "Hpt_PlasmaAccelerator_Fixed_Medium",
       "thermload": 15.6,
-      "symbol": "Hpt_PlasmaAccelerator_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Plasma Accelerator"
     },
     {
       "ammo": 100,
@@ -48,8 +52,9 @@
         "T": 0.2
       },
       "distdraw": 13.6,
-      "edID": 128049466,
       "eddbID": 874,
+      "edID": 128049466,
+      "entitlement": "",
       "falloff": 2000,
       "fireint": 3.45,
       "grp": "pa",
@@ -57,14 +62,17 @@
       "integrity": 64,
       "mass": 8,
       "mount": "F",
+      "name": "Plasma Accelerator",
       "piercing": 100,
       "power": 1.97,
       "range": 3500,
       "rating": "B",
       "reload": 6,
       "shotspeed": 875,
+      "symbol": "Hpt_PlasmaAccelerator_Fixed_Large",
       "thermload": 21.75,
-      "symbol": "Hpt_PlasmaAccelerator_Fixed_Large"
+      "ukDiscript": null,
+      "ukName": "Plasma Accelerator"
     },
     {
       "ammo": 300,
@@ -81,8 +89,9 @@
         "T": 0.2
       },
       "distdraw": 5.5,
-      "edID": 128671339,
       "eddbID": 1482,
+      "edID": 128671339,
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200050",
       "falloff": 2000,
       "fireint": 1.25,
       "grp": "pa",
@@ -91,17 +100,19 @@
       "mass": 8,
       "mount": "F",
       "name": "Advanced Plasma Acc",
-      "special": "Advanced",
       "piercing": 100,
       "power": 1.97,
-      "pp": "Denton Patreus",
       "powerplay": "True",
+      "pp": "Denton Patreus",
       "range": 3500,
       "rating": "B",
       "reload": 6,
       "shotspeed": 875,
+      "special": "Advanced",
+      "symbol": "Hpt_PlasmaAccelerator_Fixed_Large_Advanced",
       "thermload": 11,
-      "symbol": "Hpt_PlasmaAccelerator_Fixed_Large_Advanced"
+      "ukDiscript": null,
+      "ukName": "Advanced Plasma Accelerator"
     },
     {
       "ammo": 100,
@@ -118,23 +129,27 @@
         "T": 0.2
       },
       "distdraw": 21.04,
-      "edID": 128049467,
       "eddbID": 875,
+      "edID": 128049467,
+      "entitlement": "",
       "falloff": 2000,
-      "fireint": 4.0,
+      "fireint": 4,
       "grp": "pa",
       "id": "2c",
       "integrity": 80,
       "mass": 16,
       "mount": "F",
+      "name": "Plasma Accelerator",
       "piercing": 100,
       "power": 2.63,
       "range": 3500,
       "rating": "A",
       "reload": 6,
       "shotspeed": 875,
+      "symbol": "Hpt_PlasmaAccelerator_Fixed_Huge",
       "thermload": 29.5,
-      "symbol": "Hpt_PlasmaAccelerator_Fixed_Huge"
+      "ukDiscript": null,
+      "ukName": "Plasma Accelerator"
     },
     {
       "ammo": 0,
@@ -152,9 +167,10 @@
         "K": 0.2,
         "T": 0.2
       },
-      "engineering": "False",
       "distdraw": 0.92,
       "edID": 129040538,
+      "engineering": "False",
+      "entitlement": "",
       "falloff": 2500,
       "fireint": 0.406,
       "grp": "pa",
@@ -169,8 +185,10 @@
       "rating": "B",
       "reload": 5,
       "shotspeed": 1200,
+      "symbol": "Hpt_MkIIPlasmaShockAutocannon_Fixed_Large",
       "thermload": 1.7,
-      "symbol": "Hpt_MkIIPlasmaShockAutocannon_Fixed_Large"
+      "ukDiscript": null,
+      "ukName": "Mk II Plasma Shock Accelerator"
     }
   ]
 }

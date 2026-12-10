@@ -3,8 +3,9 @@
     {
       "class": 1,
       "cost": 250000,
-      "edID": 128666634,
       "eddbID": 1245,
+      "edID": 128666634,
+      "entitlement": "",
       "grp": "ss",
       "id": "2i",
       "mass": 0,
@@ -13,54 +14,64 @@
       "proberadius": 0.2,
       "rating": "I",
       "symbol": "Int_DetailedSurfaceScanner_Tiny",
-      "ukName": "Surface Scanner",
-      "ukDiscript": "Advanced stellar body scanner used during exploration."
+      "ukDiscript": "Advanced stellar body scanner used during exploration.",
+      "ukName": "Detailed Surface Scanner"
     },
     {
       "class": 1,
       "cost": 0,
+      "edID": null,
+      "entitlement": "",
       "grp": "ss",
       "id": "5V",
       "mass": 0,
       "name": "Detailed Surface Scanner V1",
       "power": 0,
-      "proberadius": 0.2,
-      "rating": "I",
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": false,
-        "blueprints": ["Sensor_Expanded"],
+        "blueprints": [
+          "Sensor_Expanded"
+        ],
         "grade": 1,
         "canApplyExperimental": false,
         "description": "This module has been pre-engineered with Grade 5 Expanded Probe Radius modifications."
       },
+      "proberadius": 0.2,
+      "rating": "I",
       "symbol": "Int_DetailedSurfaceScanner_Tiny",
-      "ukName": "Detailed Surface Scanner V1",
-      "ukDiscript": "Advanced stellar body scanner used during exploration."
+      "ukDiscript": "Advanced stellar body scanner used during exploration.",
+      "ukName": "Detailed Surface Scanner V1"
     },
     {
       "class": 1,
       "cost": 0,
+      "edID": 129045445,
+      "entitlement": "",
       "grp": "ss",
       "id": "zS",
       "mass": 0,
-      "mercModule": true,
       "mercCoin": 350,
+      "mercModule": true,
       "name": "Long Range DSS",
       "power": 0,
-      "proberadius": 0.2,
-      "rating": "I",
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": true,
-        "blueprints": ["Sensor_LongRangeDSS"],
+        "blueprints": [
+          "Sensor_LongRangeDSS"
+        ],
         "grade": 1,
         "canApplyExperimental": false,
         "experimentalEffects": [],
         "description": "Pre-engineered Long Range Detailed Surface Scanner. Increased probe radius at the cost of increased mass and power draw.",
         "availability": "MercCoin"
       },
-      "symbol": "Int_DetailedSurfaceScanner_Tiny"
+      "proberadius": 0.2,
+      "rating": "I",
+      "symbol": "Int_DetailedSurfaceScanner_Tiny",
+      "ukDiscript": null,
+      "ukName": "Long Range Detailed Surface Scanner"
     }
   ]
 }

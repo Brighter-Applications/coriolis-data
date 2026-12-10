@@ -14,20 +14,24 @@
         "T": 0.5
       },
       "distdraw": 0,
-      "edID": 128049500,
       "eddbID": 880,
-      "fireint": 1.0,
+      "edID": 128049500,
+      "entitlement": "",
+      "fireint": 1,
       "grp": "nl",
       "id": "2j",
       "integrity": 40,
       "mass": 2,
       "mount": "F",
+      "name": "Mine Launcher",
       "piercing": 60,
       "power": 0.4,
       "rating": "I",
       "reload": 2,
+      "symbol": "Hpt_MineLauncher_Fixed_Small",
       "thermload": 5,
-      "symbol": "Hpt_MineLauncher_Fixed_Small"
+      "ukDiscript": null,
+      "ukName": "Mine Launcher"
     },
     {
       "ammo": 36,
@@ -43,9 +47,10 @@
         "T": 0.5
       },
       "distdraw": 0,
-      "edID": 128671448,
       "eddbID": 1523,
-      "fireint": 1.0,
+      "edID": 128671448,
+      "entitlement": "",
+      "fireint": 1,
       "grp": "nl",
       "id": "kp",
       "integrity": 40,
@@ -56,8 +61,10 @@
       "power": 0.4,
       "rating": "I",
       "reload": 2,
+      "symbol": "Hpt_MineLauncher_Fixed_Small_Impulse",
       "thermload": 5,
-      "symbol": "Hpt_MineLauncher_Fixed_Small_Impulse"
+      "ukDiscript": null,
+      "ukName": "Shock Mine Launcher"
     },
     {
       "ammo": 72,
@@ -73,20 +80,24 @@
         "T": 0.5
       },
       "distdraw": 0,
-      "edID": 128049501,
       "eddbID": 881,
-      "fireint": 1.0,
+      "edID": 128049501,
+      "entitlement": "",
+      "fireint": 1,
       "grp": "nl",
       "id": "2k",
       "integrity": 51,
       "mass": 4,
       "mount": "F",
+      "name": "Mine Launcher",
       "piercing": 60,
       "power": 0.4,
       "rating": "I",
       "reload": 6.6,
+      "symbol": "Hpt_MineLauncher_Fixed_Medium",
       "thermload": 7.5,
-      "symbol": "Hpt_MineLauncher_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Mine Launcher"
     }
   ]
 }

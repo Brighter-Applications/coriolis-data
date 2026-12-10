@@ -1,5 +1,6 @@
 module.exports = {
   standard: {
+    bh: require('./standard/bulkhead').bh,
     pp: require('./standard/power_plant').pp,
     t: require('./standard/thrusters').t,
     fsd: require('./standard/frame_shift_drive').fsd,

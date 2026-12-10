@@ -11,8 +11,9 @@
       "damagedist": {
         "K": 1
       },
-      "edID": 128049522,
       "eddbID": 887,
+      "edID": 128049522,
+      "entitlement": "",
       "fireint": 0.2,
       "grp": "po",
       "id": "03",
@@ -26,8 +27,10 @@
       "rating": "I",
       "reload": 0.4,
       "shotspeed": 1000,
+      "symbol": "Hpt_PlasmaPointDefence_Turret_Tiny",
       "thermload": 0.1,
-      "symbol": "Hpt_PlasmaPointDefence_Turret_Tiny"
+      "ukDiscript": null,
+      "ukName": "Point Defence"
     }
   ]
 }

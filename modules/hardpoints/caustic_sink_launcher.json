@@ -8,8 +8,9 @@
       "cost": 50000,
       "distdraw": 2,
       "edID": 129019262,
+      "entitlement": "?",
       "eps": 0.4,
-      "fireint": 5.0,
+      "fireint": 5,
       "grp": "csl",
       "id": "4A",
       "integrity": 45,
@@ -19,7 +20,9 @@
       "power": 0.6,
       "rating": "I",
       "reload": 10,
-      "symbol": "Hpt_CausticSinkLauncher_Turret_Tiny"
+      "symbol": "Hpt_CausticSinkLauncher_Turret_Tiny",
+      "ukDiscript": null,
+      "ukName": "Caustic Sink Launcher"
     }
   ]
 }

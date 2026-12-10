@@ -9,10 +9,11 @@
       "distdraw": 2,
       "drain": 100,
       "duration": 10,
-      "edID": 128049519,
       "eddbID": 886,
+      "edID": 128049519,
+      "entitlement": "",
       "eps": 0.4,
-      "fireint": 5.0,
+      "fireint": 5,
       "grp": "hs",
       "id": "02",
       "integrity": 20,
@@ -22,7 +23,9 @@
       "power": 0.2,
       "rating": "I",
       "reload": 10,
-      "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny"
+      "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny",
+      "ukDiscript": null,
+      "ukName": "Heat Sink Launcher"
     },
     {
       "ammo": 3,
@@ -33,26 +36,32 @@
       "distdraw": 2,
       "drain": 100,
       "duration": 10,
+      "edID": null,
+      "entitlement": "",
       "eps": 0.4,
-      "fireint": 5.0,
+      "fireint": 5,
       "grp": "hs",
       "id": "5W",
       "integrity": 20,
       "mass": 0.65,
       "name": "Heat Sink Launcher (Sirius)",
+      "passive": 1,
+      "power": 0.2,
       "preEngineered": {
         "reengineerable": false,
         "gradeChangeable": false,
-        "blueprints": ["Misc_HeatSinkCapacity"],
+        "blueprints": [
+          "Misc_HeatSinkCapacity"
+        ],
         "grade": 1,
         "canApplyExperimental": false,
         "description": "This module has been pre-engineered with Grade 1 Expanded Heat Sink Capacity modifications."
       },
-      "passive": 1,
-      "power": 0.2,
       "rating": "I",
       "reload": 10,
-      "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny"
+      "symbol": "Hpt_HeatSinkLauncher_Turret_Tiny",
+      "ukDiscript": null,
+      "ukName": null
     }
   ]
 }

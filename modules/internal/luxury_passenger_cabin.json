@@ -3,30 +3,34 @@
     {
       "class": 5,
       "cost": 1658100,
-      "edID": 128727925,
       "eddbID": 1575,
+      "edID": 128727925,
+      "entitlement": "",
       "grp": "pcq",
       "id": "mm",
       "mass": 20,
+      "name": "Luxury Passenger Cabin",
       "passengers": 4,
       "rating": "B",
       "symbol": "Int_PassengerCabin_Size5_Class4",
-      "ukName": "LC Passenger Cabin",
-      "ukDiscript": "Luxury Class Passenger Cabin."
+      "ukDiscript": "Luxury Class Passenger Cabin.",
+      "ukName": "Luxury Class Passenger Cabin"
     },
     {
       "class": 6,
       "cost": 4974290,
-      "edID": 128727929,
       "eddbID": 1576,
+      "edID": 128727929,
+      "entitlement": "",
       "grp": "pcq",
       "id": "mn",
       "mass": 40,
+      "name": "Luxury Passenger Cabin",
       "passengers": 8,
       "rating": "B",
       "symbol": "Int_PassengerCabin_Size6_Class4",
-      "ukName": "LC Passenger Cabin",
-      "ukDiscript": "Luxury Class Passenger Cabin."
+      "ukDiscript": "Luxury Class Passenger Cabin.",
+      "ukName": "Luxury Class Passenger Cabin"
     }
   ]
 }

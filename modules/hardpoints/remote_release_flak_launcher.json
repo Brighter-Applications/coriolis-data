@@ -13,22 +13,26 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128785626,
       "eddbID": 1620,
+      "edID": 128785626,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
       "falloff": 100000,
-      "fireint": 2.0,
+      "fireint": 2,
       "grp": "rfl",
       "id": "x8",
       "integrity": 51,
       "mass": 4,
       "mount": "F",
+      "name": "Remote Release Flak Launcher",
       "piercing": 60,
       "power": 1.2,
       "rating": "B",
       "reload": 2,
       "shotspeed": 550,
+      "symbol": "Hpt_FlakMortar_Fixed_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_FlakMortar_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Remote Release Flak Launcher"
     },
     {
       "ammo": 32,
@@ -43,22 +47,26 @@
         "E": 1
       },
       "distdraw": 0.24,
-      "edID": 128793058,
       "eddbID": 1621,
+      "edID": 128793058,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
       "falloff": 100000,
-      "fireint": 2.0,
+      "fireint": 2,
       "grp": "rfl",
       "id": "x9",
       "integrity": 51,
       "mass": 4,
       "mount": "T",
+      "name": "Remote Release Flak Launcher",
       "piercing": 60,
       "power": 1.2,
       "rating": "B",
       "reload": 2,
       "shotspeed": 550,
+      "symbol": "Hpt_FlakMortar_Turret_Medium",
       "thermload": 3.6,
-      "symbol": "Hpt_FlakMortar_Turret_Medium"
+      "ukDiscript": null,
+      "ukName": "Remote Release Flak Launcher"
     }
   ]
 }

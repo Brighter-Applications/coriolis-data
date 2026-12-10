@@ -1,36 +1,38 @@
 {
-    "pas": [
-        {
-          "class": 1,
-          "cost": 500,
-          "edID": 128672317,
-          "eddbID": 0,
-          "grp": "pas",
-          "id": "4C",
-          "mass": 0,
-          "name": "Planetary Approach Suite (Horizons)",
-          "special": "PAS (Horizons)",
-          "power": 0,
-          "rating": "I",
-          "symbol": "Int_PlanetApproachSuite",
-          "ukName": "Planetary Approach Suite (Horizons)",
-          "ukDiscript": "Assistant for planetary approach and landing."
-        },
-        {
-          "class": 1,
-          "cost": 500,
-          "edID": 128975719,
-          "eddbID": 0,
-          "grp": "pas",
-          "id": "4F",
-          "mass": 0,
-          "name": "Advanced Planetary Approach Suite (Odyssey)",
-          "special": "Adv PAS (Odyssey)",
-          "power": 0,
-          "rating": "I",
-          "symbol": "int_planetapproachsuite_advanced",
-          "ukName": "Advanced Planetary Approach Suite (Odyssey)",
-          "ukDiscript": "Advanced assistant for planetary approach and landing."
-        }
-    ]
-  }
+  "pas": [
+    {
+      "class": 1,
+      "cost": 500,
+      "eddbID": 0,
+      "edID": 128672317,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
+      "grp": "pas",
+      "id": "4C",
+      "mass": 0,
+      "name": "Planetary Approach Suite (Horizons)",
+      "power": 0,
+      "rating": "I",
+      "special": "PAS (Horizons)",
+      "symbol": "Int_PlanetApproachSuite",
+      "ukDiscript": "Assistant for planetary approach and landing.",
+      "ukName": "Planetary Approach Suite"
+    },
+    {
+      "class": 1,
+      "cost": 500,
+      "eddbID": 0,
+      "edID": 128975719,
+      "entitlement": "ELITE_HORIZONS_V_PLANETARY_LANDINGS",
+      "grp": "pas",
+      "id": "4F",
+      "mass": 0,
+      "name": "Advanced Planetary Approach Suite (Odyssey)",
+      "power": 0,
+      "rating": "I",
+      "special": "Adv PAS (Odyssey)",
+      "symbol": "Int_PlanetApproachSuite_Advanced",
+      "ukDiscript": "Advanced assistant for planetary approach and landing.",
+      "ukName": "Advanced Planetary Approach Suite"
+    }
+  ]
+}

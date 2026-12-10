@@ -6,8 +6,9 @@
       "class": 0,
       "cooldown": 10,
       "cost": 12500,
-      "edID": 128049516,
       "eddbID": 885,
+      "edID": 128049516,
+      "entitlement": "",
       "grp": "ec",
       "id": "01",
       "integrity": 20,
@@ -17,8 +18,10 @@
       "range": 3000,
       "rating": "F",
       "reload": 10,
+      "symbol": "Hpt_ElectronicCountermeasure_Tiny",
       "thermload": 4,
-      "symbol": "Hpt_ElectronicCountermeasure_Tiny"
+      "ukDiscript": null,
+      "ukName": "Electronic Countermeasure"
     }
   ]
 }

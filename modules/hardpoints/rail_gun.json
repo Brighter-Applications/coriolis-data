@@ -12,12 +12,13 @@
       "cost": 51600,
       "damage": 23.25,
       "damagedist": {
-        "T": 0.66666666666666666666666666666667,
-        "K": 0.33333333333333333333333333333333
+        "T": 0.6666666666666666,
+        "K": 0.3333333333333333
       },
       "distdraw": 2.69,
-      "edID": 128049488,
       "eddbID": 876,
+      "edID": 128049488,
+      "entitlement": "",
       "falloff": 1000,
       "fireint": 0.63,
       "grp": "rg",
@@ -25,13 +26,16 @@
       "integrity": 40,
       "mass": 2,
       "mount": "F",
+      "name": "Rail Gun",
       "piercing": 100,
       "power": 1.15,
       "range": 3000,
       "rating": "D",
       "reload": 1,
+      "symbol": "Hpt_Railgun_Fixed_Small",
       "thermload": 12,
-      "symbol": "Hpt_Railgun_Fixed_Small"
+      "ukDiscript": null,
+      "ukName": "Rail Gun"
     },
     {
       "ammo": 80,
@@ -45,12 +49,13 @@
       "cost": 412800,
       "damage": 41.5,
       "damagedist": {
-        "T": 0.66666666666666666666666666666667,
-        "K": 0.33333333333333333333333333333333
+        "T": 0.6666666666666666,
+        "K": 0.3333333333333333
       },
       "distdraw": 5.11,
-      "edID": 128049489,
       "eddbID": 877,
+      "edID": 128049489,
+      "entitlement": "",
       "falloff": 1000,
       "fireint": 0.83,
       "grp": "rg",
@@ -58,13 +63,16 @@
       "integrity": 51,
       "mass": 4,
       "mount": "F",
+      "name": "Rail Gun",
       "piercing": 100,
       "power": 1.63,
       "range": 3000,
       "rating": "B",
       "reload": 1,
+      "symbol": "Hpt_Railgun_Fixed_Medium",
       "thermload": 20,
-      "symbol": "Hpt_Railgun_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Rail Gun"
     },
     {
       "ammo": 240,
@@ -80,12 +88,13 @@
       "cost": 619200,
       "damage": 31.4,
       "damagedist": {
-        "T": 0.66666666666666666666666666666667,
-        "K": 0.33333333333333333333333333333333
+        "T": 0.6666666666666666,
+        "K": 0.3333333333333333
       },
       "distdraw": 2,
-      "edID": 128671341,
       "eddbID": 1484,
+      "edID": 128671341,
+      "entitlement": "ELITE_SPECIFIC_V_POWER_200010",
       "falloff": 1000,
       "fireint": 0.001,
       "grp": "rg",
@@ -94,16 +103,18 @@
       "mass": 4,
       "mount": "F",
       "name": "Imperial Hammer",
-      "special": "Hammer",
       "piercing": 100,
       "power": 1.63,
-      "pp": "Arissa Lavigny-Duval",
       "powerplay": "True",
+      "pp": "Arissa Lavigny-Duval",
       "range": 3000,
       "rating": "B",
       "reload": 1.2,
+      "special": "Hammer",
+      "symbol": "Hpt_Railgun_Fixed_Medium_Burst",
       "thermload": 11,
-      "symbol": "Hpt_Railgun_Fixed_Medium_Burst"
+      "ukDiscript": null,
+      "ukName": "Imperial Hammer Rail Gun"
     },
     {
       "ammo": 80,
@@ -117,10 +128,12 @@
       "cost": 0,
       "damage": 41.5,
       "damagedist": {
-        "T": 0.66666666666666666666666666666667,
-        "K": 0.33333333333333333333333333333333
+        "T": 0.6666666666666666,
+        "K": 0.3333333333333333
       },
       "distdraw": 5.11,
+      "edID": null,
+      "entitlement": "",
       "falloff": 1000,
       "fireint": 0.36,
       "grp": "rg",
@@ -128,24 +141,31 @@
       "integrity": 51,
       "mass": 4,
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": false,
-        "blueprints": ["Weapon_HighCapacity", "Weapon_LongRange"],
-        "grade": 5,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_feedback_cascade"],
-        "description": "This module has been pre-engineered with Grade 5 High Cap & Long Range modifications, and Feedback Cascade Experimental Effect.",
-        "availability": "CG"
-      },
       "name": "Railgun (HCap+LR+FCasc)",
       "piercing": 100,
       "power": 2.6895,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": false,
+        "blueprints": [
+          "Weapon_HighCapacity",
+          "Weapon_LongRange"
+        ],
+        "grade": 5,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_feedback_cascade"
+        ],
+        "description": "This module has been pre-engineered with Grade 5 High Cap & Long Range modifications, and Feedback Cascade Experimental Effect.",
+        "availability": "CG"
+      },
       "range": 3000,
       "rating": "B",
       "reload": 1.25,
+      "symbol": "Hpt_Railgun_Fixed_Medium",
       "thermload": 20,
-      "symbol": "Hpt_Railgun_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": null
     },
     {
       "ammo": 88,
@@ -157,39 +177,47 @@
       "class": 2,
       "clip": 1,
       "cost": 0,
-      "damage": 39.0,
+      "damage": 39,
       "damagedist": {
-        "T": 0.66666666666666666666666666666667,
-        "K": 0.33333333333333333333333333333333
+        "T": 0.6666666666666666,
+        "K": 0.3333333333333333
       },
       "distdraw": 5.11,
+      "edID": 129044375,
+      "entitlement": "",
       "falloff": 1320,
       "fireint": 0.769,
       "grp": "rg",
       "id": "zA",
       "integrity": 51,
       "mass": 4.9,
-      "mercModule": true,
       "mercCoin": 950,
+      "mercModule": true,
       "mount": "F",
-      "preEngineered": {
-        "reengineerable": false,
-        "gradeChangeable": true,
-        "blueprints": ["Weapon_EnduringFeedback"],
-        "grade": 1,
-        "canApplyExperimental": false,
-        "experimentalEffects": ["special_feedback_cascade"],
-        "description": "Pre-engineered Enduring Feedback Rail Gun with Feedback Cascade effect. Increased mass, power draw and reduced damage to improve reload time, heat generation, range and ammo capacity.",
-        "availability": "MercCoin"
-      },
       "name": "Enduring Feedback",
       "piercing": 100,
       "power": 1.77,
+      "preEngineered": {
+        "reengineerable": false,
+        "gradeChangeable": true,
+        "blueprints": [
+          "Weapon_EnduringFeedback"
+        ],
+        "grade": 1,
+        "canApplyExperimental": false,
+        "experimentalEffects": [
+          "special_feedback_cascade"
+        ],
+        "description": "Pre-engineered Enduring Feedback Rail Gun with Feedback Cascade effect. Increased mass, power draw and reduced damage to improve reload time, heat generation, range and ammo capacity.",
+        "availability": "MercCoin"
+      },
       "range": 3300,
       "rating": "B",
       "reload": 1,
+      "symbol": "Hpt_Railgun_Fixed_Medium",
       "thermload": 19.2,
-      "symbol": "Hpt_Railgun_Fixed_Medium"
+      "ukDiscript": null,
+      "ukName": "Enduring Feedback Rail Gun"
     }
   ]
 }

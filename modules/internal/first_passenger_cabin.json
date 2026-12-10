@@ -3,44 +3,50 @@
     {
       "class": 4,
       "cost": 170590,
-      "edID": 128727924,
       "eddbID": 1572,
+      "edID": 128727924,
+      "entitlement": "",
       "grp": "pcm",
       "id": "mj",
       "mass": 10,
+      "name": "First Class Passenger Cabin",
       "passengers": 3,
       "rating": "C",
       "symbol": "Int_PassengerCabin_Size4_Class3",
-      "ukName": "FC Passenger Cabin",
-      "ukDiscript": "First Class Passenger Cabin."
+      "ukDiscript": "First Class Passenger Cabin.",
+      "ukName": "First Class Passenger Cabin"
     },
     {
       "class": 5,
       "cost": 340530,
-      "edID": 128734695,
       "eddbID": 1573,
+      "edID": 128734695,
+      "entitlement": "",
       "grp": "pcm",
       "id": "mk",
       "mass": 20,
+      "name": "First Class Passenger Cabin",
       "passengers": 6,
       "rating": "C",
       "symbol": "Int_PassengerCabin_Size5_Class3",
-      "ukName": "FC Passenger Cabin",
-      "ukDiscript": "First Class Passenger Cabin."
+      "ukDiscript": "First Class Passenger Cabin.",
+      "ukName": "First Class Passenger Cabin"
     },
     {
       "class": 6,
       "cost": 552700,
-      "edID": 128727928,
       "eddbID": 1574,
+      "edID": 128727928,
+      "entitlement": "",
       "grp": "pcm",
       "id": "ml",
       "mass": 40,
+      "name": "First Class Passenger Cabin",
       "passengers": 12,
       "rating": "C",
       "symbol": "Int_PassengerCabin_Size6_Class3",
-      "ukName": "FC Passenger Cabin",
-      "ukDiscript": "First Class Passenger Cabin."
+      "ukDiscript": "First Class Passenger Cabin.",
+      "ukName": "First Class Passenger Cabin"
     }
   ]
 }
