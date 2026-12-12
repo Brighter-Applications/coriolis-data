@@ -9,7 +9,7 @@
       "hullCost": 10947,
       "speed": 240,
       "boost": 350,
-      "minthrust": 75.0,
+      "minthrust": 75,
       "boostEnergy": 8,
       "boostInt": 4.5,
       "baseShieldStrength": 80,
