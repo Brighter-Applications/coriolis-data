@@ -2,6 +2,8 @@
   "mamba": {
     "edID": 128915979,
     "eddbID": 38,
+    "fdShipKey": "mamba",
+    "retailCost": 55867040,
     "properties": {
       "name": "Mamba",
       "manufacturer": "Zorgon Peterson",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.5
     },
-    "retailCost": 55867040,
     "bulkheads": [
       {
         "id": "1A",
@@ -170,7 +171,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "mamba"
+    }
   }
 }

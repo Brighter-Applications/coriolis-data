@@ -2,6 +2,8 @@
   "vulture": {
     "edID": 128049309,
     "eddbID": 23,
+    "fdShipKey": "vulture",
+    "retailCost": 4925615,
     "properties": {
       "name": "Vulture",
       "manufacturer": "Core Dynamics",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.57
     },
-    "retailCost": 4925615,
     "bulkheads": [
       {
         "id": "B8",
@@ -176,7 +177,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "vulture"
+    }
   }
 }

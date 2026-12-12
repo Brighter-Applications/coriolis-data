@@ -1,6 +1,11 @@
 {
   "imperial_corsair": {
     "edID": 129031321,
+    "fdShipKey": "corsair",
+    "retailCost": 79304750,
+    "requirements": {
+      "empireRank": 0
+    },
     "properties": {
       "name": "Corsair",
       "manufacturer": "Gutamaya",
@@ -24,10 +29,6 @@
       "yaw": 10,
       "crew": 2,
       "reserveFuelCapacity": 0.41
-    },
-    "retailCost": 79304750,
-    "requirements": {
-      "empireRank": 0
     },
     "bulkheads": [
       {
@@ -173,7 +174,6 @@
         "",
         "4F"
       ]
-    },
-    "fdShipKey": "corsair"
+    }
   }
 }

@@ -2,6 +2,8 @@
   "fer_de_lance": {
     "edID": 128049351,
     "eddbID": 11,
+    "fdShipKey": "ferdelance",
+    "retailCost": 51567040,
     "properties": {
       "name": "Fer-de-Lance",
       "manufacturer": "Zorgon Peterson",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.67
     },
-    "retailCost": 51567040,
     "bulkheads": [
       {
         "id": "Bd",
@@ -170,7 +171,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "ferdelance"
+    }
   }
 }

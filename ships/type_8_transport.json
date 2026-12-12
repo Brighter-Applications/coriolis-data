@@ -1,6 +1,8 @@
 {
   "type_8_transport": {
     "edID": 129030534,
+    "fdShipKey": "type8",
+    "retailCost": 38453970,
     "properties": {
       "name": "Type-8 Transporter",
       "manufacturer": "Lakon",
@@ -25,7 +27,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.52
     },
-    "retailCost": 38453970,
     "bulkheads": [
       {
         "id": "7H",
@@ -166,7 +167,6 @@
         "3w",
         "4F"
       ]
-    },
-    "fdShipKey": "type8"
+    }
   }
 }

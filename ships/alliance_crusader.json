@@ -2,6 +2,11 @@
   "alliance_crusader": {
     "edID": 128816581,
     "eddbID": 36,
+    "fdShipKey": "typex_2",
+    "retailCost": 22866341,
+    "requirements": {
+      "horizons": true
+    },
     "properties": {
       "name": "Alliance Crusader",
       "manufacturer": "Lakon",
@@ -26,10 +31,6 @@
       "yaw": 16,
       "crew": 4,
       "reserveFuelCapacity": 0.77
-    },
-    "retailCost": 22866341,
-    "requirements": {
-      "horizons": true
     },
     "bulkheads": [
       {
@@ -215,7 +216,6 @@
         "",
         "4F"
       ]
-    },
-    "fdShipKey": "typex_2"
+    }
   }
 }

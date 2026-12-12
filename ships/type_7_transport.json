@@ -2,6 +2,8 @@
   "type_7_transport": {
     "edID": 128049297,
     "eddbID": 20,
+    "fdShipKey": "type7",
+    "retailCost": 17472252,
     "properties": {
       "name": "Type-7 Transporter",
       "manufacturer": "Lakon",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.52
     },
-    "retailCost": 17472252,
     "bulkheads": [
       {
         "id": "7C",
@@ -176,7 +177,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "type7"
+    }
   }
 }

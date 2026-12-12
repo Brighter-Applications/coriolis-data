@@ -2,6 +2,8 @@
   "type_9_heavy": {
     "edID": 128049333,
     "eddbID": 21,
+    "fdShipKey": "type9",
+    "retailCost": 76555842,
     "properties": {
       "name": "Type-9 Heavy",
       "manufacturer": "Lakon",
@@ -27,7 +29,6 @@
       "crew": 4,
       "reserveFuelCapacity": 0.77
     },
-    "retailCost": 76555842,
     "bulkheads": [
       {
         "id": "7M",
@@ -177,7 +178,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "type9"
+    }
   }
 }

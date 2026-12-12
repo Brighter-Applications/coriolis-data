@@ -2,6 +2,8 @@
   "anaconda": {
     "edID": 128049363,
     "eddbID": 2,
+    "fdShipKey": "anaconda",
+    "retailCost": 146969451,
     "properties": {
       "name": "Anaconda",
       "manufacturer": "Faulcon DeLacy",
@@ -27,7 +29,6 @@
       "crew": 4,
       "reserveFuelCapacity": 1.07
     },
-    "retailCost": 146969451,
     "bulkheads": [
       {
         "id": "bT",
@@ -207,7 +208,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "anaconda"
+    }
   }
 }

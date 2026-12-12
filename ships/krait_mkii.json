@@ -2,6 +2,8 @@
   "krait_mkii": {
     "edID": 128816567,
     "eddbID": 35,
+    "fdShipKey": "krait_mkii",
+    "retailCost": 45814205,
     "properties": {
       "name": "Krait Mk II",
       "manufacturer": "Faulcon DeLacy",
@@ -27,7 +29,6 @@
       "crew": 3,
       "reserveFuelCapacity": 0.63
     },
-    "retailCost": 45814205,
     "bulkheads": [
       {
         "id": "2T",
@@ -173,7 +174,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "krait_mkii"
+    }
   }
 }

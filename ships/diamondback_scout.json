@@ -2,6 +2,8 @@
   "diamondback": {
     "edID": 128671217,
     "eddbID": 6,
+    "fdShipKey": "diamondback",
+    "retailCost": 564329,
     "properties": {
       "name": "Diamondback Scout",
       "manufacturer": "Lakon",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.49
     },
-    "retailCost": 564329,
     "bulkheads": [
       {
         "id": "b5",
@@ -164,7 +165,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "diamondback"
+    }
   }
 }

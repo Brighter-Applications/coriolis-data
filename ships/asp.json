@@ -2,6 +2,8 @@
   "asp": {
     "edID": 128049303,
     "eddbID": 3,
+    "fdShipKey": "asp",
+    "retailCost": 6661154,
     "properties": {
       "name": "Asp Explorer",
       "manufacturer": "Lakon",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.63
     },
-    "retailCost": 6661154,
     "bulkheads": [
       {
         "id": "BH",
@@ -172,7 +173,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "asp"
+    }
   }
 }

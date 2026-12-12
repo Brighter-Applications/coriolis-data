@@ -2,6 +2,11 @@
   "imperial_clipper": {
     "edID": 128049315,
     "eddbID": 13,
+    "fdShipKey": "empire_trader",
+    "retailCost": 22295860,
+    "requirements": {
+      "empireRank": 7
+    },
     "properties": {
       "name": "Imperial Clipper",
       "manufacturer": "Gutamaya",
@@ -25,10 +30,6 @@
       "yaw": 18,
       "crew": 2,
       "reserveFuelCapacity": 0.74
-    },
-    "retailCost": 22295860,
-    "requirements": {
-      "empireRank": 7
     },
     "bulkheads": [
       {
@@ -175,7 +176,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "empire_trader"
+    }
   }
 }

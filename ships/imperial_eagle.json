@@ -2,6 +2,8 @@
   "imperial_eagle": {
     "edID": 128672138,
     "eddbID": 15,
+    "fdShipKey": "empire_eagle",
+    "retailCost": 110830,
     "properties": {
       "name": "Imperial Eagle",
       "manufacturer": "Gutamaya",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.37
     },
-    "retailCost": 110830,
     "bulkheads": [
       {
         "id": "bu",
@@ -170,7 +171,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "empire_eagle"
+    }
   }
 }

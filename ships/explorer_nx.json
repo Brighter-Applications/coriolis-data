@@ -1,6 +1,8 @@
 {
   "explorer_nx": {
     "edID": 129036570,
+    "fdShipKey": "explorer_nx",
+    "retailCost": 194861290,
     "properties": {
       "name": "Caspian Explorer",
       "manufacturer": "Zorgon Peterson",
@@ -28,7 +30,6 @@
       "crew": 4,
       "reserveFuelCapacity": 1.14
     },
-    "retailCost": 194861290,
     "bulkheads": [
       {
         "id": "6W",
@@ -203,7 +204,6 @@
         "3x",
         "4F"
       ]
-    },
-    "fdShipKey": "explorer_nx"
+    }
   }
 }

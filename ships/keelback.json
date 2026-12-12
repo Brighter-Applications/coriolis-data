@@ -2,6 +2,8 @@
   "keelback": {
     "edID": 128672269,
     "eddbID": 27,
+    "fdShipKey": "independant_trader",
+    "retailCost": 3126154,
     "properties": {
       "name": "Keelback",
       "manufacturer": "Lakon",
@@ -27,7 +29,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.39
     },
-    "retailCost": 3126154,
     "bulkheads": [
       {
         "id": "cb",
@@ -165,7 +166,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "independant_trader"
+    }
   }
 }

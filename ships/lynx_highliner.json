@@ -1,6 +1,8 @@
 {
   "lynx_highliner": {
     "edID": 129041442,
+    "fdShipKey": "mediumtransport01",
+    "retailCost": 69289468,
     "properties": {
       "name": "Lynx Highliner",
       "manufacturer": "Zorgon Peterson",
@@ -25,7 +27,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.75
     },
-    "retailCost": 69289468,
     "bulkheads": [
       {
         "id": "7Z",
@@ -194,7 +195,6 @@
         "3w",
         "3x"
       ]
-    },
-    "fdShipKey": "mediumtransport01"
+    }
   }
 }

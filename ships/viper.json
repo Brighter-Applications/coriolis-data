@@ -2,6 +2,8 @@
   "viper": {
     "edID": 128049273,
     "eddbID": 22,
+    "fdShipKey": "viper",
+    "retailCost": 142931,
     "properties": {
       "name": "Viper",
       "manufacturer": "Faulcon DeLacy",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.41
     },
-    "retailCost": 142931,
     "bulkheads": [
       {
         "id": "B3",
@@ -174,7 +175,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "viper"
+    }
   }
 }

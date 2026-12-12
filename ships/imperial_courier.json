@@ -2,6 +2,11 @@
   "imperial_courier": {
     "edID": 128671223,
     "eddbID": 14,
+    "fdShipKey": "empire_courier",
+    "retailCost": 2542931,
+    "requirements": {
+      "empireRank": 3
+    },
     "properties": {
       "name": "Imperial Courier",
       "manufacturer": "Gutamaya",
@@ -25,10 +30,6 @@
       "yaw": 16,
       "crew": 1,
       "reserveFuelCapacity": 0.41
-    },
-    "retailCost": 2542931,
-    "requirements": {
-      "empireRank": 3
     },
     "bulkheads": [
       {
@@ -169,7 +170,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "empire_courier"
+    }
   }
 }

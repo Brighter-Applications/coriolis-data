@@ -2,6 +2,11 @@
   "dolphin": {
     "edID": 128049291,
     "eddbID": 31,
+    "fdShipKey": "dolphin",
+    "retailCost": 1337323,
+    "requirements": {
+      "horizons": true
+    },
     "properties": {
       "name": "Dolphin",
       "manufacturer": "Saud Kruger",
@@ -26,10 +31,6 @@
       "yaw": 20,
       "crew": 1,
       "reserveFuelCapacity": 0.5
-    },
-    "retailCost": 1337323,
-    "requirements": {
-      "horizons": true
     },
     "bulkheads": [
       {
@@ -168,7 +169,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "dolphin"
+    }
   }
 }

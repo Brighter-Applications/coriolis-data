@@ -2,6 +2,8 @@
   "orca": {
     "edID": 128049327,
     "eddbID": 16,
+    "fdShipKey": "orca",
+    "retailCost": 48539887,
     "properties": {
       "name": "Orca",
       "manufacturer": "Saud Kruger",
@@ -27,7 +29,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.79
     },
-    "retailCost": 48539887,
     "bulkheads": [
       {
         "id": "BM",
@@ -169,7 +170,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "orca"
+    }
   }
 }

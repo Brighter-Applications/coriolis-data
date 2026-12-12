@@ -2,6 +2,11 @@
   "federal_corvette": {
     "edID": 128049369,
     "eddbID": 25,
+    "fdShipKey": "federation_corvette",
+    "retailCost": 187969450,
+    "requirements": {
+      "federationRank": 12
+    },
     "properties": {
       "name": "Federal Corvette",
       "manufacturer": "Core Dynamics",
@@ -26,10 +31,6 @@
       "yaw": 8,
       "crew": 4,
       "reserveFuelCapacity": 1.13
-    },
-    "retailCost": 187969450,
-    "requirements": {
-      "federationRank": 12
     },
     "bulkheads": [
       {
@@ -220,7 +221,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "federation_corvette"
+    }
   }
 }

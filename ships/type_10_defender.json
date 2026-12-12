@@ -2,6 +2,8 @@
   "type_10_defender": {
     "edID": 128785619,
     "eddbID": 32,
+    "fdShipKey": "type9_military",
+    "retailCost": 124755342,
     "properties": {
       "name": "Type-10 Defender",
       "manufacturer": "Lakon",
@@ -27,7 +29,6 @@
       "crew": 4,
       "reserveFuelCapacity": 0.77
     },
-    "retailCost": 124755342,
     "bulkheads": [
       {
         "id": "1Q",
@@ -218,7 +219,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "type9_military"
+    }
   }
 }

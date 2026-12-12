@@ -2,6 +2,8 @@
   "python_nx": {
     "edID": 129030464,
     "eddbID": 0,
+    "fdShipKey": "python_nx",
+    "retailCost": 67527359,
     "properties": {
       "name": "Python Mk II",
       "manufacturer": "Faulcon DeLacy",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.83
     },
-    "retailCost": 67527359,
     "bulkheads": [
       {
         "id": "77",
@@ -172,7 +173,6 @@
         0,
         0
       ]
-    },
-    "fdShipKey": "python_nx"
+    }
   }
 }

@@ -2,6 +2,8 @@
   "adder": {
     "edID": 128049267,
     "eddbID": 1,
+    "fdShipKey": "adder",
+    "retailCost": 87808,
     "properties": {
       "name": "Adder",
       "manufacturer": "Zorgon Peterson",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.36
     },
-    "retailCost": 87808,
     "bulkheads": [
       {
         "id": "BC",
@@ -160,7 +161,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "adder"
+    }
   }
 }

@@ -2,6 +2,8 @@
   "python": {
     "edID": 128049339,
     "eddbID": 17,
+    "fdShipKey": "python",
+    "retailCost": 56978179,
     "properties": {
       "name": "Python",
       "manufacturer": "Faulcon DeLacy",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.83
     },
-    "retailCost": 56978179,
     "bulkheads": [
       {
         "id": "bO",
@@ -174,7 +175,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "python"
+    }
   }
 }

@@ -1,6 +1,8 @@
 {
   "anaconda2": {
     "edID": 129046025,
+    "fdShipKey": "anacondamkii",
+    "retailCost": 384958850,
     "properties": {
       "name": "Anaconda Mk II",
       "manufacturer": "Faulcon DeLacy",
@@ -28,7 +30,6 @@
       "crew": 4,
       "reserveFuelCapacity": 1.08
     },
-    "retailCost": 384958850,
     "bulkheads": [
       {
         "id": "bT",
@@ -247,7 +248,6 @@
         "3x",
         "4F"
       ]
-    },
-    "fdShipKey": "anacondamkii"
+    }
   }
 }

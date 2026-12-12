@@ -2,6 +2,8 @@
   "diamondback_explorer": {
     "edID": 128671831,
     "eddbID": 5,
+    "fdShipKey": "diamondbackxl",
+    "retailCost": 1894760,
     "properties": {
       "name": "Diamondback Explorer",
       "manufacturer": "Lakon",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.52
     },
-    "retailCost": 1894760,
     "bulkheads": [
       {
         "id": "ba",
@@ -166,7 +167,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "diamondbackxl"
+    }
   }
 }

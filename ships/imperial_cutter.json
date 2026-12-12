@@ -2,6 +2,11 @@
   "imperial_cutter": {
     "edID": 128049375,
     "eddbID": 26,
+    "fdShipKey": "cutter",
+    "retailCost": 208969451,
+    "requirements": {
+      "empireRank": 12
+    },
     "properties": {
       "name": "Imperial Cutter",
       "manufacturer": "Gutamaya",
@@ -26,10 +31,6 @@
       "yaw": 8,
       "crew": 4,
       "reserveFuelCapacity": 1.16
-    },
-    "retailCost": 208969451,
-    "requirements": {
-      "empireRank": 12
     },
     "bulkheads": [
       {
@@ -218,7 +219,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "cutter"
+    }
   }
 }

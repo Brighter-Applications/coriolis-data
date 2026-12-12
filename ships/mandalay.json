@@ -1,6 +1,8 @@
 {
   "mandalay": {
     "edID": 129030680,
+    "fdShipKey": "mandalay",
+    "retailCost": 17639220,
     "properties": {
       "name": "Mandalay",
       "manufacturer": "Zorgon Peterson",
@@ -25,7 +27,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.52
     },
-    "retailCost": 17639220,
     "bulkheads": [
       {
         "id": "Bs",
@@ -170,7 +171,6 @@
         "3w",
         "4F"
       ]
-    },
-    "fdShipKey": "mandalay"
+    }
   }
 }

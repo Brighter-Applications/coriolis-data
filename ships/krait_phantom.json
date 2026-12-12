@@ -2,6 +2,8 @@
   "krait_phantom": {
     "edID": 128839281,
     "eddbID": 37,
+    "fdShipKey": "krait_light",
+    "retailCost": 37472252,
     "properties": {
       "name": "Krait Phantom",
       "manufacturer": "Faulcon DeLacy",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.63
     },
-    "retailCost": 37472252,
     "bulkheads": [
       {
         "id": "3B",
@@ -170,7 +171,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "krait_light"
+    }
   }
 }

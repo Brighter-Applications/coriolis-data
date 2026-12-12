@@ -2,6 +2,8 @@
   "viper_mk_iv": {
     "edID": 128672255,
     "eddbID": 28,
+    "fdShipKey": "viper_mkiv",
+    "retailCost": 437931,
     "properties": {
       "name": "Viper Mk IV",
       "manufacturer": "Faulcon DeLacy",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.46
     },
-    "retailCost": 437931,
     "bulkheads": [
       {
         "id": "c6",
@@ -178,7 +179,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "viper_mkiv"
+    }
   }
 }

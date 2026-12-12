@@ -2,6 +2,8 @@
   "asp_scout": {
     "edID": 128672276,
     "eddbID": 24,
+    "fdShipKey": "asp_scout",
+    "retailCost": 3961154,
     "properties": {
       "name": "Asp Scout",
       "manufacturer": "Lakon",
@@ -26,7 +28,6 @@
       "crew": 2,
       "reserveFuelCapacity": 0.47
     },
-    "retailCost": 3961154,
     "bulkheads": [
       {
         "id": "c1",
@@ -164,7 +165,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "asp_scout"
+    }
   }
 }

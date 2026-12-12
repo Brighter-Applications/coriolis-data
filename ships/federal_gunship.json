@@ -2,6 +2,11 @@
   "federal_gunship": {
     "edID": 128672152,
     "eddbID": 10,
+    "fdShipKey": "federation_gunship",
+    "retailCost": 35814210,
+    "requirements": {
+      "federationRank": 7
+    },
     "properties": {
       "name": "Federal Gunship",
       "manufacturer": "Core Dynamics",
@@ -26,10 +31,6 @@
       "yaw": 18,
       "crew": 2,
       "reserveFuelCapacity": 0.82
-    },
-    "retailCost": 35814210,
-    "requirements": {
-      "federationRank": 7
     },
     "bulkheads": [
       {
@@ -216,7 +217,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "federation_gunship"
+    }
   }
 }

@@ -2,6 +2,8 @@
   "eagle": {
     "edID": 128049255,
     "eddbID": 7,
+    "fdShipKey": "eagle",
+    "retailCost": 44800,
     "properties": {
       "name": "Eagle",
       "manufacturer": "Core Dynamics",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.34
     },
-    "retailCost": 44800,
     "bulkheads": [
       {
         "id": "bY",
@@ -170,7 +171,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "eagle"
+    }
   }
 }

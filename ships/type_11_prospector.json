@@ -1,6 +1,8 @@
 {
   "type_11_prospector": {
     "edID": 129036130,
+    "fdShipKey": "lakonminer",
+    "retailCost": 67861850,
     "properties": {
       "name": "Type-11 Prospector",
       "manufacturer": "Lakon",
@@ -28,7 +30,6 @@
       "crew": 3,
       "reserveFuelCapacity": 0.77
     },
-    "retailCost": 67861850,
     "bulkheads": [
       {
         "id": "Bx",
@@ -242,7 +243,6 @@
         "3w",
         "4F"
       ]
-    },
-    "fdShipKey": "lakonminer"
+    }
   }
 }

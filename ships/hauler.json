@@ -2,6 +2,8 @@
   "hauler": {
     "edID": 128049261,
     "eddbID": 12,
+    "fdShipKey": "hauler",
+    "retailCost": 52720,
     "properties": {
       "name": "Hauler",
       "manufacturer": "Zorgon Peterson",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.25
     },
-    "retailCost": 52720,
     "bulkheads": [
       {
         "id": "Bi",
@@ -154,7 +155,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "hauler"
+    }
   }
 }

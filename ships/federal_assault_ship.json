@@ -2,6 +2,11 @@
   "federal_assault_ship": {
     "edID": 128672145,
     "eddbID": 8,
+    "fdShipKey": "federation_dropship_mkii",
+    "retailCost": 19814210,
+    "requirements": {
+      "federationRank": 5
+    },
     "properties": {
       "name": "Federal Assault Ship",
       "manufacturer": "Core Dynamics",
@@ -25,10 +30,6 @@
       "yaw": 19,
       "crew": 2,
       "reserveFuelCapacity": 0.72
-    },
-    "retailCost": 19814210,
-    "requirements": {
-      "federationRank": 5
     },
     "bulkheads": [
       {
@@ -197,7 +198,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "federation_dropship_mkii"
+    }
   }
 }

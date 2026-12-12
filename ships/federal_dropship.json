@@ -2,6 +2,11 @@
   "federal_dropship": {
     "edID": 128049321,
     "eddbID": 9,
+    "fdShipKey": "federation_dropship",
+    "retailCost": 14314210,
+    "requirements": {
+      "federationRank": 3
+    },
     "properties": {
       "name": "Federal Dropship",
       "manufacturer": "Core Dynamics",
@@ -25,10 +30,6 @@
       "yaw": 14,
       "crew": 2,
       "reserveFuelCapacity": 0.83
-    },
-    "retailCost": 14314210,
-    "requirements": {
-      "federationRank": 3
     },
     "bulkheads": [
       {
@@ -203,7 +204,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "federation_dropship"
+    }
   }
 }

@@ -1,6 +1,8 @@
 {
   "panthermkii": {
     "edID": 129034269,
+    "fdShipKey": "panthermkii",
+    "retailCost": 301348586,
     "properties": {
       "name": "Panther Clipper Mk II",
       "manufacturer": "Zorgon Peterson",
@@ -28,7 +30,6 @@
       "vesselHangarsMkII": true,
       "vehicleHangarsMkII": true
     },
-    "retailCost": 301348586,
     "bulkheads": [
       {
         "id": "72",
@@ -199,7 +200,6 @@
         "3w",
         "4F"
       ]
-    },
-    "fdShipKey": "panthermkii"
+    }
   }
 }

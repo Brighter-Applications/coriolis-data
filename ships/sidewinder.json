@@ -2,6 +2,8 @@
   "sidewinder": {
     "edID": 128049249,
     "eddbID": 18,
+    "fdShipKey": "sidewinder",
+    "retailCost": 32000,
     "properties": {
       "name": "Sidewinder",
       "manufacturer": "Faulcon DeLacy",
@@ -26,7 +28,6 @@
       "crew": 1,
       "reserveFuelCapacity": 0.3
     },
-    "retailCost": 32000,
     "bulkheads": [
       {
         "id": "b0",
@@ -156,7 +157,6 @@
         0,
         "4F"
       ]
-    },
-    "fdShipKey": "sidewinder"
+    }
   }
 }
